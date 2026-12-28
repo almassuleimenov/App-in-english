@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "work-001",
+    "word": "employee",
+    "partOfSpeech": "noun",
+    "translation": "сотрудник",
+    "transcription": "/ɪmˈplɔɪiː/",
+    "example": "Every new employee receives two weeks of training.",
+    "exampleTranslation": "Каждый новый сотрудник проходит двухнедельное обучение за счёт компании.",
+    "level": "B1"
+  },
+  {
+    "id": "work-002",
+    "word": "employer",
+    "partOfSpeech": "noun",
+    "translation": "работодатель",
+    "transcription": "/ɪmˈplɔɪə/",
+    "example": "The hospital is the largest employer in the town.",
+    "exampleTranslation": "Больница — самый крупный работодатель в городе.",
+    "level": "B1"
+  },
+  {
+    "id": "work-003",
+    "word": "unemployment",
+    "partOfSpeech": "noun",
+    "translation": "безработица",
+    "transcription": "/ˌʌnɪmˈplɔɪmənt/",
+    "example": "Unemployment among young men rose after the mine closed.",
+    "exampleTranslation": "После закрытия шахты безработица среди молодых мужчин выросла.",
+    "level": "B2"
+  },
+  {
+    "id": "work-004",
+    "word": "job satisfaction",
+    "partOfSpeech": "noun",
+    "translation": "удовлетворённость работой",
+    "transcription": "/ˈdʒɒb ˌsætɪsˌfækʃn/",
+    "example": "For many nurses, job satisfaction matters more than a high salary.",
+    "exampleTranslation": "Для многих медсестёр удовлетворение от работы важнее высокой зарплаты.",
+    "level": "B2"
+  },
+  {
+    "id": "work-005",
+    "word": "job security",
+    "partOfSpeech": "noun",
+    "translation": "гарантия занятости",
+    "transcription": "/ˈdʒɒb sɪˌkjʊərəti/",
+    "example": "Government posts offer good job security but modest pay.",
+    "exampleTranslation": "Государственные должности дают стабильность, но скромную оплату.",
+    "level": "B2"
+  },
+  {
+    "id": "work-006",
+    "word": "salary",
+    "partOfSpeech": "noun",
+    "translation": "зарплата (оклад)",
+    "transcription": "/ˈsæləri/",
+    "example": "Her starting salary was lower than she had expected.",
+    "exampleTranslation": "Её начальная зарплата оказалась ниже, чем она ожидала.",
+    "level": "B1"
+  },
+  {
+    "id": "work-007",
+    "word": "minimum wage",
+    "partOfSpeech": "noun",
+    "translation": "минимальная оплата труда",
+    "transcription": "/ˌmɪnɪməm ˈweɪdʒ/",
+    "example": "The minimum wage will increase slightly from the first of April.",
+    "exampleTranslation": "С первого апреля минимальная оплата труда немного вырастет.",
+    "level": "B2"
+  },
+  {
+    "id": "work-008",
+    "word": "promotion",
+    "partOfSpeech": "noun",
+    "translation": "повышение (по службе)",
+    "transcription": "/prəˈməʊʃn/",
+    "example": "He was offered a promotion after only six months.",
+    "exampleTranslation": "Уже через полгода ему предложили повышение по службе.",
+    "level": "B2"
+  },
+  {
+    "id": "work-009",
+    "word": "colleague",
+    "partOfSpeech": "noun",
+    "translation": "коллега",
+    "transcription": "/ˈkɒliːɡ/",
+    "example": "A colleague offered to finish the report for me.",
+    "exampleTranslation": "Коллега предложил закончить отчёт за меня в пятницу.",
+    "level": "B1"
+  },
+  {
+    "id": "work-010",
+    "word": "career prospects",
+    "partOfSpeech": "noun",
+    "translation": "карьерные перспективы",
+    "transcription": "/kəˈrɪə ˌprɒspekts/",
+    "example": "Learning a second language can improve your career prospects.",
+    "exampleTranslation": "Знание второго языка может улучшить ваши карьерные перспективы.",
+    "level": "B2"
+  },
+  {
+    "id": "work-011",
+    "word": "apply for",
+    "partOfSpeech": "phrasal verb",
+    "translation": "подавать заявление на",
+    "transcription": "/əˈplaɪ fɔː/",
+    "example": "More than ninety people decided to apply for the position.",
+    "exampleTranslation": "Подать заявление на эту должность решили больше девяноста человек.",
+    "level": "B1"
+  },
+  {
+    "id": "work-012",
+    "word": "job interview",
+    "partOfSpeech": "noun",
+    "translation": "собеседование",
+    "transcription": "/ˈdʒɒb ˌɪntəvjuː/",
+    "example": "Arrive ten minutes early for your job interview.",
+    "exampleTranslation": "Приходите на собеседование на десять минут раньше назначенного времени.",
+    "level": "B1"
+  },
+  {
+    "id": "work-013",
+    "word": "job vacancy",
+    "partOfSpeech": "noun",
+    "translation": "вакансия",
+    "transcription": "/ˈdʒɒb ˌveɪkənsi/",
+    "example": "The job vacancy was advertised in the local newspaper.",
+    "exampleTranslation": "Объявление о вакансии напечатали в местной газете.",
+    "level": "B2"
+  },
+  {
+    "id": "work-014",
+    "word": "recruit",
+    "partOfSpeech": "verb",
+    "translation": "набирать (персонал)",
+    "transcription": "/rɪˈkruːt/",
+    "example": "The company plans to recruit fifty engineers this spring.",
+    "exampleTranslation": "Этой весной компания планирует набрать пятьдесят инженеров.",
+    "level": "B2"
+  },
+  {
+    "id": "work-015",
+    "word": "resign",
+    "partOfSpeech": "verb",
+    "translation": "уволиться, уйти в отставку",
+    "transcription": "/rɪˈzaɪn/",
+    "example": "The director was forced to resign after the scandal.",
+    "exampleTranslation": "После скандала директору пришлось уйти в отставку.",
+    "level": "B2"
+  },
+  {
+    "id": "work-016",
+    "word": "redundancy",
+    "partOfSpeech": "noun",
+    "translation": "сокращение (штата)",
+    "transcription": "/rɪˈdʌndənsi/",
+    "example": "Two hundred workers are facing redundancy at the steel plant.",
+    "exampleTranslation": "На сталелитейном заводе двум сотням рабочих грозит сокращение.",
+    "level": "C1"
+  },
+  {
+    "id": "work-017",
+    "word": "dismiss",
+    "partOfSpeech": "verb",
+    "translation": "увольнять",
+    "transcription": "/dɪsˈmɪs/",
+    "example": "An employer cannot dismiss staff without a good reason.",
+    "exampleTranslation": "Работодатель не может увольнять людей без веской причины.",
+    "level": "B2"
+  },
+  {
+    "id": "work-018",
+    "word": "retire",
+    "partOfSpeech": "verb",
+    "translation": "уйти на пенсию",
+    "transcription": "/rɪˈtaɪə/",
+    "example": "My uncle hopes to retire before he is sixty.",
+    "exampleTranslation": "Мой дядя надеется выйти на пенсию до шестидесяти лет.",
+    "level": "B1"
+  },
+  {
+    "id": "work-019",
+    "word": "pension",
+    "partOfSpeech": "noun",
+    "translation": "пенсия",
+    "transcription": "/ˈpenʃn/",
+    "example": "It is difficult to live on a state pension alone.",
+    "exampleTranslation": "На одну государственную пенсию прожить трудно.",
+    "level": "B2"
+  },
+  {
+    "id": "work-020",
+    "word": "overtime",
+    "partOfSpeech": "noun",
+    "translation": "сверхурочная работа",
+    "transcription": "/ˈəʊvətaɪm/",
+    "example": "Staff are paid double for overtime on Sundays.",
+    "exampleTranslation": "За сверхурочную работу по воскресеньям сотрудникам платят вдвойне.",
+    "level": "B2"
+  },
+  {
+    "id": "work-021",
+    "word": "shift work",
+    "partOfSpeech": "noun",
+    "translation": "сменная работа",
+    "transcription": "/ˈʃɪft wɜːk/",
+    "example": "Shift work can disturb both sleep and family life.",
+    "exampleTranslation": "Сменная работа может нарушать и сон, и семейную жизнь.",
+    "level": "B2"
+  },
+  {
+    "id": "work-022",
+    "word": "flexible working hours",
+    "partOfSpeech": "noun",
+    "translation": "гибкий график работы",
+    "transcription": "/ˌfleksəbl ˈwɜːkɪŋ ˌaʊəz/",
+    "example": "Parents of small children value flexible working hours.",
+    "exampleTranslation": "Родители маленьких детей особенно ценят гибкий график работы.",
+    "level": "B2"
+  },
+  {
+    "id": "work-023",
+    "word": "remote working",
+    "partOfSpeech": "noun",
+    "translation": "удалённая работа",
+    "transcription": "/rɪˌməʊt ˈwɜːkɪŋ/",
+    "example": "Remote working has reduced traffic in the city centre.",
+    "exampleTranslation": "Благодаря удалённой работе в центре города стало меньше машин.",
+    "level": "B2"
+  },
+  {
+    "id": "work-024",
+    "word": "part-time",
+    "partOfSpeech": "adjective",
+    "translation": "с частичной занятостью",
+    "transcription": "/ˌpɑːt ˈtaɪm/",
+    "example": "She has a part-time job in a flower shop.",
+    "exampleTranslation": "У неё подработка в цветочном магазине недалеко от дома.",
+    "level": "B1"
+  },
+  {
+    "id": "work-025",
+    "word": "self-employed",
+    "partOfSpeech": "adjective",
+    "translation": "работающий на себя",
+    "transcription": "/ˌself ɪmˈplɔɪd/",
+    "example": "Self-employed people must organise their own pension and holidays.",
+    "exampleTranslation": "Те, кто работает на себя, сами заботятся о своей пенсии и отпуске.",
+    "level": "B2"
+  },
+  {
+    "id": "work-026",
+    "word": "entrepreneur",
+    "partOfSpeech": "noun",
+    "translation": "предприниматель",
+    "transcription": "/ˌɒntrəprəˈnɜː/",
+    "example": "The young entrepreneur borrowed money from her parents to open a café.",
+    "exampleTranslation": "Молодая предпринимательница заняла у родителей деньги на открытие кафе.",
+    "level": "B2"
+  },
+  {
+    "id": "work-027",
+    "word": "start-up",
+    "partOfSpeech": "noun",
+    "translation": "стартап",
+    "transcription": "/ˈstɑːt ʌp/",
+    "example": "He left a safe job to join a small start-up.",
+    "exampleTranslation": "Он ушёл со стабильной работы в небольшой стартап.",
+    "level": "B2"
+  },
+  {
+    "id": "work-028",
+    "word": "workforce",
+    "partOfSpeech": "noun",
+    "translation": "рабочая сила, персонал",
+    "transcription": "/ˈwɜːkfɔːs/",
+    "example": "Women now make up almost half of the workforce.",
+    "exampleTranslation": "Сейчас женщины составляют почти половину рабочей силы страны.",
+    "level": "B2"
+  },
+  {
+    "id": "work-029",
+    "word": "workload",
+    "partOfSpeech": "noun",
+    "translation": "рабочая нагрузка",
+    "transcription": "/ˈwɜːkləʊd/",
+    "example": "Teachers often complain about their heavy workload during exams.",
+    "exampleTranslation": "Учителя часто жалуются на большую нагрузку во время экзаменов.",
+    "level": "B2"
+  },
+  {
+    "id": "work-030",
+    "word": "deadline",
+    "partOfSpeech": "noun",
+    "translation": "крайний срок",
+    "transcription": "/ˈdedlaɪn/",
+    "example": "We worked all weekend in order to meet the deadline.",
+    "exampleTranslation": "Чтобы уложиться в срок, мы работали все выходные.",
+    "level": "B1"
+  },
+  {
+    "id": "work-031",
+    "word": "teamwork",
+    "partOfSpeech": "noun",
+    "translation": "командная работа",
+    "transcription": "/ˈtiːmwɜːk/",
+    "example": "Good teamwork is essential in a busy restaurant kitchen.",
+    "exampleTranslation": "На загруженной кухне ресторана без слаженной командной работы не обойтись.",
+    "level": "B1"
+  },
+  {
+    "id": "work-032",
+    "word": "leadership",
+    "partOfSpeech": "noun",
+    "translation": "руководство, лидерство",
+    "transcription": "/ˈliːdəʃɪp/",
+    "example": "The course develops leadership and communication skills in managers.",
+    "exampleTranslation": "Курс развивает у менеджеров лидерские и коммуникативные навыки.",
+    "level": "B2"
+  },
+  {
+    "id": "work-033",
+    "word": "supervisor",
+    "partOfSpeech": "noun",
+    "translation": "начальник, руководитель",
+    "transcription": "/ˈsuːpəvaɪzə/",
+    "example": "Ask your supervisor before you leave work early.",
+    "exampleTranslation": "Спросите начальника, прежде чем уйти с работы пораньше.",
+    "level": "B2"
+  },
+  {
+    "id": "work-034",
+    "word": "trade union",
+    "partOfSpeech": "noun",
+    "translation": "профсоюз",
+    "transcription": "/ˌtreɪd ˈjuːniən/",
+    "example": "The trade union is demanding better pay for bus drivers.",
+    "exampleTranslation": "Профсоюз требует повысить зарплату водителям автобусов.",
+    "level": "B2"
+  },
+  {
+    "id": "work-035",
+    "word": "strike",
+    "partOfSpeech": "noun",
+    "translation": "забастовка",
+    "transcription": "/straɪk/",
+    "example": "Thousands of passengers were affected by the rail strike.",
+    "exampleTranslation": "От забастовки железнодорожников пострадали тысячи пассажиров.",
+    "level": "B2"
+  },
+  {
+    "id": "work-036",
+    "word": "industrial action",
+    "partOfSpeech": "noun",
+    "translation": "забастовки, акции протеста работников",
+    "transcription": "/ɪnˌdʌstriəl ˈækʃn/",
+    "example": "Postal workers voted for industrial action over low pay.",
+    "exampleTranslation": "Почтовые работники проголосовали за забастовку из-за низкой оплаты.",
+    "level": "C1"
+  },
+  {
+    "id": "work-037",
+    "word": "negotiate",
+    "partOfSpeech": "verb",
+    "translation": "вести переговоры, договариваться",
+    "transcription": "/nɪˈɡəʊʃieɪt/",
+    "example": "Try to negotiate a higher salary before you sign anything.",
+    "exampleTranslation": "Прежде чем что-либо подписывать, попробуйте договориться о более высокой зарплате.",
+    "level": "B2"
+  },
+  {
+    "id": "work-038",
+    "word": "contract",
+    "partOfSpeech": "noun",
+    "translation": "договор, контракт",
+    "transcription": "/ˈkɒntrækt/",
+    "example": "Read the contract carefully before you agree to the terms.",
+    "exampleTranslation": "Внимательно прочитайте договор, прежде чем соглашаться на условия.",
+    "level": "B1"
+  },
+  {
+    "id": "work-039",
+    "word": "occupational hazard",
+    "partOfSpeech": "noun",
+    "translation": "профессиональный риск",
+    "transcription": "/ˌɒkjuˌpeɪʃənl ˈhæzəd/",
+    "example": "Back pain is an occupational hazard for lorry drivers.",
+    "exampleTranslation": "Боль в спине — профессиональный риск водителей грузовиков.",
+    "level": "C1"
+  },
+  {
+    "id": "work-040",
+    "word": "white-collar",
+    "partOfSpeech": "adjective",
+    "translation": "офисный, «беловоротничковый»",
+    "transcription": "/ˌwaɪt ˈkɒlə/",
+    "example": "White-collar jobs are no longer safe from automation.",
+    "exampleTranslation": "Офисные рабочие места больше не защищены от автоматизации.",
+    "level": "C1"
+  },
+  {
+    "id": "work-041",
+    "word": "manual labour",
+    "partOfSpeech": "noun",
+    "translation": "физический труд",
+    "transcription": "/ˌmænjuəl ˈleɪbə/",
+    "example": "Building work involves long hours of manual labour.",
+    "exampleTranslation": "Работа на стройке — это долгие часы физического труда.",
+    "level": "B2"
+  },
+  {
+    "id": "work-042",
+    "word": "skilled worker",
+    "partOfSpeech": "noun",
+    "translation": "квалифицированный рабочий",
+    "transcription": "/ˌskɪld ˈwɜːkə/",
+    "example": "A skilled worker can earn more than many graduates.",
+    "exampleTranslation": "Квалифицированный рабочий может зарабатывать больше многих выпускников вузов.",
+    "level": "B2"
+  },
+  {
+    "id": "work-043",
+    "word": "labour market",
+    "partOfSpeech": "noun",
+    "translation": "рынок труда",
+    "transcription": "/ˈleɪbə ˌmɑːkɪt/",
+    "example": "The labour market has changed completely in one generation.",
+    "exampleTranslation": "За одно поколение рынок труда изменился до неузнаваемости.",
+    "level": "B2"
+  },
+  {
+    "id": "work-044",
+    "word": "glass ceiling",
+    "partOfSpeech": "noun",
+    "translation": "стеклянный потолок",
+    "transcription": "/ˌɡlɑːs ˈsiːlɪŋ/",
+    "example": "She broke through the glass ceiling to become the bank's president.",
+    "exampleTranslation": "Она пробила стеклянный потолок и стала президентом банка.",
+    "level": "C1"
+  },
+  {
+    "id": "work-045",
+    "word": "gender pay gap",
+    "partOfSpeech": "noun",
+    "translation": "разрыв в оплате труда мужчин и женщин",
+    "transcription": "/ˌdʒendə ˈpeɪ ɡæp/",
+    "example": "New rules force large firms to publish their gender pay gap.",
+    "exampleTranslation": "Новые правила обязывают крупные фирмы публиковать разрыв в оплате мужчин и женщин.",
+    "level": "C1"
+  },
+  {
+    "id": "work-046",
+    "word": "discrimination",
+    "partOfSpeech": "noun",
+    "translation": "дискриминация",
+    "transcription": "/dɪˌskrɪmɪˈneɪʃn/",
+    "example": "The company was taken to court for age discrimination.",
+    "exampleTranslation": "На компанию подали в суд за дискриминацию по возрасту.",
+    "level": "B2"
+  },
+  {
+    "id": "work-047",
+    "word": "incentive",
+    "partOfSpeech": "noun",
+    "translation": "стимул, поощрение",
+    "transcription": "/ɪnˈsentɪv/",
+    "example": "A small bonus is a powerful incentive to work harder.",
+    "exampleTranslation": "Небольшая премия — сильный стимул работать усерднее.",
+    "level": "C1"
+  },
+  {
+    "id": "work-048",
+    "word": "motivate",
+    "partOfSpeech": "verb",
+    "translation": "мотивировать",
+    "transcription": "/ˈməʊtɪveɪt/",
+    "example": "Good managers know how to motivate their team without shouting.",
+    "exampleTranslation": "Хорошие руководители умеют мотивировать команду без крика.",
+    "level": "B2"
+  },
+  {
+    "id": "work-049",
+    "word": "productivity",
+    "partOfSpeech": "noun",
+    "translation": "производительность",
+    "transcription": "/ˌprɒdʌkˈtɪvəti/",
+    "example": "Short breaks during the day can increase productivity.",
+    "exampleTranslation": "Короткие перерывы в течение дня могут повысить производительность труда.",
+    "level": "B2"
+  },
+  {
+    "id": "work-050",
+    "word": "efficiency",
+    "partOfSpeech": "noun",
+    "translation": "эффективность",
+    "transcription": "/ɪˈfɪʃnsi/",
+    "example": "The new layout improved the efficiency of the whole factory.",
+    "exampleTranslation": "Новая планировка повысила эффективность работы всей фабрики.",
+    "level": "B2"
+  },
+  {
+    "id": "work-051",
+    "word": "profit",
+    "partOfSpeech": "noun",
+    "translation": "прибыль",
+    "transcription": "/ˈprɒfɪt/",
+    "example": "The bakery made a profit for the first time last year.",
+    "exampleTranslation": "В прошлом году пекарня впервые получила прибыль.",
+    "level": "B2"
+  },
+  {
+    "id": "work-052",
+    "word": "turnover",
+    "partOfSpeech": "noun",
+    "translation": "оборот (компании)",
+    "transcription": "/ˈtɜːnəʊvə/",
+    "example": "The firm has an annual turnover of two million pounds.",
+    "exampleTranslation": "Годовой оборот компании составляет два миллиона фунтов.",
+    "level": "C1"
+  },
+  {
+    "id": "work-053",
+    "word": "revenue",
+    "partOfSpeech": "noun",
+    "translation": "доход, выручка",
+    "transcription": "/ˈrevənjuː/",
+    "example": "Advertising is the newspaper's main source of revenue.",
+    "exampleTranslation": "Главный источник дохода газеты — это реклама на её страницах.",
+    "level": "C1"
+  },
+  {
+    "id": "work-054",
+    "word": "investment",
+    "partOfSpeech": "noun",
+    "translation": "вложение, инвестиция",
+    "transcription": "/ɪnˈvestmənt/",
+    "example": "Foreign investment has created thousands of jobs in the region.",
+    "exampleTranslation": "Иностранные инвестиции создали в регионе тысячи рабочих мест.",
+    "level": "B2"
+  },
+  {
+    "id": "work-055",
+    "word": "shareholder",
+    "partOfSpeech": "noun",
+    "translation": "акционер",
+    "transcription": "/ˈʃeəhəʊldə/",
+    "example": "Each shareholder has the right to vote at the meeting.",
+    "exampleTranslation": "Каждый акционер имеет право голосовать на собрании.",
+    "level": "C1"
+  },
+  {
+    "id": "work-056",
+    "word": "bankruptcy",
+    "partOfSpeech": "noun",
+    "translation": "банкротство",
+    "transcription": "/ˈbæŋkrʌptsi/",
+    "example": "Rising costs drove the family firm into bankruptcy.",
+    "exampleTranslation": "Рост расходов довёл семейную фирму до банкротства.",
+    "level": "C1"
+  },
+  {
+    "id": "work-057",
+    "word": "economic growth",
+    "partOfSpeech": "noun",
+    "translation": "экономический рост",
+    "transcription": "/ˌiːkənɒmɪk ˈɡrəʊθ/",
+    "example": "Economic growth slowed to its lowest level in ten years.",
+    "exampleTranslation": "Экономический рост замедлился до самого низкого уровня за десять лет.",
+    "level": "B2"
+  },
+  {
+    "id": "work-058",
+    "word": "recession",
+    "partOfSpeech": "noun",
+    "translation": "экономический спад",
+    "transcription": "/rɪˈseʃn/",
+    "example": "During the recession, many small shops had to close.",
+    "exampleTranslation": "Во время экономического спада многим небольшим магазинам пришлось закрыться.",
+    "level": "B2"
+  },
+  {
+    "id": "work-059",
+    "word": "inflation",
+    "partOfSpeech": "noun",
+    "translation": "инфляция",
+    "transcription": "/ɪnˈfleɪʃn/",
+    "example": "Wages have not risen as quickly as inflation.",
+    "exampleTranslation": "Зарплаты росли не так быстро, как инфляция.",
+    "level": "B2"
+  },
+  {
+    "id": "work-060",
+    "word": "competition",
+    "partOfSpeech": "noun",
+    "translation": "конкуренция",
+    "transcription": "/ˌkɒmpəˈtɪʃn/",
+    "example": "Fierce competition between airlines keeps ticket prices low.",
+    "exampleTranslation": "Жёсткая конкуренция между авиакомпаниями удерживает низкие цены на билеты.",
+    "level": "B1"
+  },
+  {
+    "id": "work-061",
+    "word": "competitive",
+    "partOfSpeech": "adjective",
+    "translation": "конкурентный, конкурентоспособный",
+    "transcription": "/kəmˈpetətɪv/",
+    "example": "The market for design jobs is extremely competitive.",
+    "exampleTranslation": "На рынке вакансий для дизайнеров очень высокая конкуренция.",
+    "level": "B2"
+  },
+  {
+    "id": "work-062",
+    "word": "globalisation",
+    "partOfSpeech": "noun",
+    "translation": "глобализация",
+    "transcription": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+    "example": "Globalisation allows small producers to sell their goods abroad.",
+    "exampleTranslation": "Глобализация позволяет мелким производителям продавать товары за границу.",
+    "level": "C1"
+  },
+  {
+    "id": "work-063",
+    "word": "multinational company",
+    "partOfSpeech": "noun",
+    "translation": "транснациональная компания",
+    "transcription": "/ˌmʌltiˌnæʃnəl ˈkʌmpəni/",
+    "example": "He works in the legal department of a multinational company.",
+    "exampleTranslation": "Он работает в юридическом отделе транснациональной компании.",
+    "level": "C1"
+  },
+  {
+    "id": "work-064",
+    "word": "outsource",
+    "partOfSpeech": "verb",
+    "translation": "передавать на аутсорсинг",
+    "transcription": "/ˈaʊtsɔːs/",
+    "example": "Many firms outsource their customer service to other countries.",
+    "exampleTranslation": "Многие фирмы передают обслуживание клиентов в другие страны.",
+    "level": "C1"
+  },
+  {
+    "id": "work-065",
+    "word": "import",
+    "partOfSpeech": "verb",
+    "translation": "импортировать",
+    "transcription": "/ɪmˈpɔːt/",
+    "example": "The country has to import most of its wheat.",
+    "exampleTranslation": "Стране приходится импортировать большую часть пшеницы.",
+    "level": "B2"
+  },
+  {
+    "id": "work-066",
+    "word": "export",
+    "partOfSpeech": "verb",
+    "translation": "экспортировать",
+    "transcription": "/ɪkˈspɔːt/",
+    "example": "Local growers export roses to more than twenty countries.",
+    "exampleTranslation": "Местные цветоводы экспортируют розы более чем в двадцать стран.",
+    "level": "B2"
+  },
+  {
+    "id": "work-067",
+    "word": "supply chain",
+    "partOfSpeech": "noun",
+    "translation": "цепочка поставок",
+    "transcription": "/səˈplaɪ tʃeɪn/",
+    "example": "A strike at the port damaged the entire supply chain.",
+    "exampleTranslation": "Забастовка в порту нарушила всю цепочку поставок.",
+    "level": "C1"
+  },
+  {
+    "id": "work-068",
+    "word": "marketing campaign",
+    "partOfSpeech": "noun",
+    "translation": "маркетинговая кампания",
+    "transcription": "/ˈmɑːkɪtɪŋ kæmˌpeɪn/",
+    "example": "The marketing campaign was aimed at people over fifty.",
+    "exampleTranslation": "Маркетинговая кампания была рассчитана на людей старше пятидесяти.",
+    "level": "B2"
+  },
+  {
+    "id": "work-069",
+    "word": "target market",
+    "partOfSpeech": "noun",
+    "translation": "целевой рынок",
+    "transcription": "/ˌtɑːɡɪt ˈmɑːkɪt/",
+    "example": "Students are the main target market for cheap furniture.",
+    "exampleTranslation": "Главный целевой рынок недорогой мебели — это студенты вузов.",
+    "level": "B2"
+  },
+  {
+    "id": "work-070",
+    "word": "small business",
+    "partOfSpeech": "noun",
+    "translation": "малый бизнес, небольшое предприятие",
+    "transcription": "/ˌsmɔːl ˈbɪznəs/",
+    "example": "Running a small business leaves little time for holidays.",
+    "exampleTranslation": "Управление небольшим предприятием почти не оставляет времени на отпуск.",
+    "level": "B1"
+  },
+  {
+    "id": "work-071",
+    "word": "set up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "основать, открыть",
+    "transcription": "/set ʌp/",
+    "example": "Two sisters set up the company in their garage.",
+    "exampleTranslation": "Две сестры основали эту компанию у себя в гараже.",
+    "level": "B2"
+  },
+  {
+    "id": "work-072",
+    "word": "take over",
+    "partOfSpeech": "phrasal verb",
+    "translation": "взять на себя управление",
+    "transcription": "/teɪk ˈəʊvə/",
+    "example": "Her daughter will take over the business next year.",
+    "exampleTranslation": "В следующем году управление бизнесом возьмёт на себя её дочь.",
+    "level": "B2"
+  },
+  {
+    "id": "work-073",
+    "word": "lay off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "сокращать, увольнять",
+    "transcription": "/leɪ ɒf/",
+    "example": "The factory was forced to lay off a third of its staff.",
+    "exampleTranslation": "Фабрике пришлось сократить треть сотрудников.",
+    "level": "C1"
+  },
+  {
+    "id": "work-074",
+    "word": "take on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "нанимать; брать на себя",
+    "transcription": "/teɪk ɒn/",
+    "example": "Hotels usually take on extra staff for the summer.",
+    "exampleTranslation": "На лето гостиницы обычно нанимают дополнительный персонал.",
+    "level": "B2"
+  },
+  {
+    "id": "work-075",
+    "word": "go out of business",
+    "partOfSpeech": "phrase",
+    "translation": "разориться, закрыться",
+    "transcription": "/ɡəʊ aʊt əv ˈbɪznəs/",
+    "example": "Many bookshops go out of business because of online sales.",
+    "exampleTranslation": "Многие книжные магазины закрываются из-за онлайн-продаж.",
+    "level": "B2"
+  },
+  {
+    "id": "work-076",
+    "word": "earn a living",
+    "partOfSpeech": "phrase",
+    "translation": "зарабатывать на жизнь",
+    "transcription": "/ɜːn ə ˈlɪvɪŋ/",
+    "example": "It is hard to earn a living as an artist.",
+    "exampleTranslation": "Художнику трудно зарабатывать себе на жизнь одним творчеством.",
+    "level": "B2"
+  },
+  {
+    "id": "work-077",
+    "word": "make ends meet",
+    "partOfSpeech": "phrase",
+    "translation": "сводить концы с концами",
+    "transcription": "/meɪk endz miːt/",
+    "example": "She works two jobs just to make ends meet.",
+    "exampleTranslation": "Она работает на двух работах, чтобы сводить концы с концами.",
+    "level": "C1"
+  },
+  {
+    "id": "work-078",
+    "word": "work experience",
+    "partOfSpeech": "noun",
+    "translation": "опыт работы",
+    "transcription": "/ˈwɜːk ɪkˌspɪəriəns/",
+    "example": "Students need work experience as well as good marks.",
+    "exampleTranslation": "Студентам нужны не только хорошие оценки, но и опыт работы.",
+    "level": "B1"
+  },
+  {
+    "id": "work-079",
+    "word": "internship",
+    "partOfSpeech": "noun",
+    "translation": "стажировка",
+    "transcription": "/ˈɪntɜːnʃɪp/",
+    "example": "His summer internship led to a permanent job.",
+    "exampleTranslation": "Летняя стажировка обернулась для него постоянной работой в компании.",
+    "level": "B2"
+  },
+  {
+    "id": "work-080",
+    "word": "apprenticeship",
+    "partOfSpeech": "noun",
+    "translation": "профессиональное ученичество",
+    "transcription": "/əˈprentɪʃɪp/",
+    "example": "She completed an apprenticeship with a local electrician.",
+    "exampleTranslation": "Она прошла профессиональное обучение у местного электрика.",
+    "level": "C1"
+  },
+  {
+    "id": "work-081",
+    "word": "transferable skills",
+    "partOfSpeech": "noun",
+    "translation": "универсальные навыки",
+    "transcription": "/trænsˌfɜːrəbl ˈskɪlz/",
+    "example": "Voluntary work gives young people a range of transferable skills.",
+    "exampleTranslation": "Волонтёрская работа даёт молодым людям целый набор универсальных навыков.",
+    "level": "C1"
+  },
+  {
+    "id": "work-082",
+    "word": "adaptable",
+    "partOfSpeech": "adjective",
+    "translation": "легко приспосабливающийся",
+    "transcription": "/əˈdæptəbl/",
+    "example": "Employers look for people who are adaptable and keen to learn.",
+    "exampleTranslation": "Работодатели ищут людей, которые легко приспосабливаются и хотят учиться.",
+    "level": "C1"
+  },
+  {
+    "id": "work-083",
+    "word": "hard-working",
+    "partOfSpeech": "adjective",
+    "translation": "трудолюбивый",
+    "transcription": "/ˌhɑːd ˈwɜːkɪŋ/",
+    "example": "The most hard-working student in the class got the job.",
+    "exampleTranslation": "Работу получил самый трудолюбивый студент группы.",
+    "level": "B1"
+  },
+  {
+    "id": "work-084",
+    "word": "punctual",
+    "partOfSpeech": "adjective",
+    "translation": "пунктуальный",
+    "transcription": "/ˈpʌŋktʃuəl/",
+    "example": "Nurses must be punctual because patients depend on them.",
+    "exampleTranslation": "Медсёстры должны быть пунктуальны, ведь от них зависят пациенты.",
+    "level": "B2"
+  },
+  {
+    "id": "work-085",
+    "word": "demanding",
+    "partOfSpeech": "adjective",
+    "translation": "требующий больших усилий",
+    "transcription": "/dɪˈmɑːndɪŋ/",
+    "example": "Teaching teenagers is demanding but very rewarding work.",
+    "exampleTranslation": "Учить подростков — трудная, но очень благодарная работа.",
+    "level": "B2"
+  },
+  {
+    "id": "work-086",
+    "word": "well-paid",
+    "partOfSpeech": "adjective",
+    "translation": "хорошо оплачиваемый",
+    "transcription": "/ˌwel ˈpeɪd/",
+    "example": "He gave up a well-paid job to become a gardener.",
+    "exampleTranslation": "Он бросил хорошо оплачиваемую работу, чтобы стать садовником.",
+    "level": "B1"
+  },
+  {
+    "id": "work-087",
+    "word": "repetitive",
+    "partOfSpeech": "adjective",
+    "translation": "однообразный",
+    "transcription": "/rɪˈpetətɪv/",
+    "example": "Repetitive tasks are the first to be given to machines.",
+    "exampleTranslation": "Однообразные задачи передают машинам в первую очередь.",
+    "level": "B2"
+  },
+  {
+    "id": "work-088",
+    "word": "burnout",
+    "partOfSpeech": "noun",
+    "translation": "профессиональное выгорание",
+    "transcription": "/ˈbɜːnaʊt/",
+    "example": "Doctors who never rest are at risk of burnout.",
+    "exampleTranslation": "Врачам, которые никогда не отдыхают, грозит профессиональное выгорание.",
+    "level": "C1"
+  },
+  {
+    "id": "work-089",
+    "word": "absenteeism",
+    "partOfSpeech": "noun",
+    "translation": "частое отсутствие на работе",
+    "transcription": "/ˌæbsənˈtiːɪzəm/",
+    "example": "Free breakfasts at the office reduced absenteeism by a fifth.",
+    "exampleTranslation": "Бесплатные завтраки в офисе сократили число невыходов на работу на пятую часть.",
+    "level": "C1"
+  },
+  {
+    "id": "work-090",
+    "word": "annual leave",
+    "partOfSpeech": "noun",
+    "translation": "ежегодный отпуск",
+    "transcription": "/ˌænjuəl ˈliːv/",
+    "example": "Full-time staff are entitled to five weeks of annual leave.",
+    "exampleTranslation": "Сотрудникам на полной ставке положено пять недель ежегодного отпуска.",
+    "level": "B2"
+  },
+  {
+    "id": "work-091",
+    "word": "headquarters",
+    "partOfSpeech": "noun",
+    "translation": "головной офис, штаб-квартира",
+    "transcription": "/ˌhedˈkwɔːtəz/",
+    "example": "The company moved its headquarters from London to Dublin.",
+    "exampleTranslation": "Компания перенесла свою штаб-квартиру из Лондона в Дублин.",
+    "level": "B2"
+  },
+  {
+    "id": "work-092",
+    "word": "department",
+    "partOfSpeech": "noun",
+    "translation": "отдел",
+    "transcription": "/dɪˈpɑːtmənt/",
+    "example": "She runs the sales department of a large publisher.",
+    "exampleTranslation": "Она руководит отделом продаж в крупном издательстве.",
+    "level": "B1"
+  },
+  {
+    "id": "work-093",
+    "word": "open-plan office",
+    "partOfSpeech": "noun",
+    "translation": "офис с открытой планировкой",
+    "transcription": "/ˌəʊpən plæn ˈɒfɪs/",
+    "example": "It can be hard to concentrate in an open-plan office.",
+    "exampleTranslation": "В офисе с открытой планировкой бывает трудно сосредоточиться.",
+    "level": "B2"
+  },
+  {
+    "id": "work-094",
+    "word": "office politics",
+    "partOfSpeech": "noun",
+    "translation": "интриги в коллективе",
+    "transcription": "/ˌɒfɪs ˈpɒlətɪks/",
+    "example": "She prefers to stay out of office politics.",
+    "exampleTranslation": "Она предпочитает держаться подальше от интриг в коллективе.",
+    "level": "C1"
+  },
+  {
+    "id": "work-095",
+    "word": "delegate",
+    "partOfSpeech": "verb",
+    "translation": "поручать, делегировать",
+    "transcription": "/ˈdelɪɡeɪt/",
+    "example": "A busy manager has to delegate routine tasks to others.",
+    "exampleTranslation": "Занятому руководителю приходится поручать рутинные задачи другим.",
+    "level": "C1"
+  },
+  {
+    "id": "work-096",
+    "word": "collaborate",
+    "partOfSpeech": "verb",
+    "translation": "сотрудничать",
+    "transcription": "/kəˈlæbəreɪt/",
+    "example": "Designers and engineers collaborate closely on every product.",
+    "exampleTranslation": "Дизайнеры и инженеры тесно сотрудничают над каждым продуктом компании.",
+    "level": "B2"
+  },
+  {
+    "id": "work-097",
+    "word": "allocate",
+    "partOfSpeech": "verb",
+    "translation": "выделять, распределять",
+    "transcription": "/ˈæləkeɪt/",
+    "example": "The board decided to allocate more money to staff training.",
+    "exampleTranslation": "Правление решило выделить больше денег на обучение персонала.",
+    "level": "C1"
+  },
+  {
+    "id": "work-098",
+    "word": "corporate responsibility",
+    "partOfSpeech": "noun",
+    "translation": "корпоративная ответственность",
+    "transcription": "/ˌkɔːpərət rɪˌspɒnsəˈbɪləti/",
+    "example": "Customers expect large brands to show corporate responsibility.",
+    "exampleTranslation": "Покупатели ждут, что крупные бренды будут вести бизнес ответственно.",
+    "level": "C1"
+  },
+  {
+    "id": "work-099",
+    "word": "workplace",
+    "partOfSpeech": "noun",
+    "translation": "рабочее место",
+    "transcription": "/ˈwɜːkpleɪs/",
+    "example": "A friendly workplace helps firms to keep their best people.",
+    "exampleTranslation": "Дружелюбная обстановка на работе помогает фирмам удерживать лучших сотрудников.",
+    "level": "B2"
+  },
+  {
+    "id": "work-100",
+    "word": "gig economy",
+    "partOfSpeech": "noun",
+    "translation": "экономика разовых заказов",
+    "transcription": "/ˈɡɪɡ ɪˌkɒnəmi/",
+    "example": "Couriers in the gig economy rarely receive sick pay.",
+    "exampleTranslation": "Курьеры, работающие по разовым заказам, редко получают оплату больничных.",
+    "level": "C1"
+  }
+]

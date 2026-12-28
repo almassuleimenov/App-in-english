@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "health-001",
+    "word": "balanced diet",
+    "partOfSpeech": "noun",
+    "translation": "сбалансированное питание",
+    "transcription": "/ˌbælənst ˈdaɪət/",
+    "example": "A balanced diet includes plenty of vegetables, fruit and whole grains.",
+    "exampleTranslation": "Сбалансированное питание включает много овощей, фруктов и цельных злаков.",
+    "level": "B1"
+  },
+  {
+    "id": "health-002",
+    "word": "obesity",
+    "partOfSpeech": "noun",
+    "translation": "ожирение",
+    "transcription": "/əʊˈbiːsəti/",
+    "example": "Childhood obesity has doubled in this country since the nineties.",
+    "exampleTranslation": "С девяностых годов детское ожирение в этой стране выросло вдвое.",
+    "level": "B2"
+  },
+  {
+    "id": "health-003",
+    "word": "overweight",
+    "partOfSpeech": "adjective",
+    "translation": "с избыточным весом",
+    "transcription": "/ˌəʊvəˈweɪt/",
+    "example": "Doctors warn that overweight adults face a higher risk of diabetes.",
+    "exampleTranslation": "Врачи предупреждают, что у взрослых с избыточным весом выше риск диабета.",
+    "level": "B1"
+  },
+  {
+    "id": "health-004",
+    "word": "sedentary lifestyle",
+    "partOfSpeech": "noun",
+    "translation": "малоподвижный образ жизни",
+    "transcription": "/ˈsedntri ˌlaɪfstaɪl/",
+    "example": "Office workers often suffer from the effects of a sedentary lifestyle.",
+    "exampleTranslation": "Офисные работники часто страдают от последствий малоподвижного образа жизни.",
+    "level": "C1"
+  },
+  {
+    "id": "health-005",
+    "word": "physical activity",
+    "partOfSpeech": "noun",
+    "translation": "физическая активность",
+    "transcription": "/ˌfɪzɪkl ækˈtɪvəti/",
+    "example": "Even light physical activity can improve your mood within minutes.",
+    "exampleTranslation": "Даже лёгкая физическая активность за считаные минуты улучшает настроение.",
+    "level": "B1"
+  },
+  {
+    "id": "health-006",
+    "word": "mental health",
+    "partOfSpeech": "noun",
+    "translation": "психическое здоровье",
+    "transcription": "/ˌmentl ˈhelθ/",
+    "example": "Employers are beginning to take mental health more seriously.",
+    "exampleTranslation": "Работодатели начинают серьёзнее относиться к психическому здоровью.",
+    "level": "B2"
+  },
+  {
+    "id": "health-007",
+    "word": "well-being",
+    "partOfSpeech": "noun",
+    "translation": "благополучие, хорошее самочувствие",
+    "transcription": "/ˈwel ˌbiːɪŋ/",
+    "example": "Access to green space has a clear effect on well-being.",
+    "exampleTranslation": "Доступ к зелёным зонам заметно влияет на самочувствие.",
+    "level": "B2"
+  },
+  {
+    "id": "health-008",
+    "word": "life expectancy",
+    "partOfSpeech": "noun",
+    "translation": "продолжительность жизни",
+    "transcription": "/ˈlaɪf ɪkˌspektənsi/",
+    "example": "Life expectancy in Japan is among the highest in the world.",
+    "exampleTranslation": "Продолжительность жизни в Японии одна из самых высоких в мире.",
+    "level": "B2"
+  },
+  {
+    "id": "health-009",
+    "word": "infectious disease",
+    "partOfSpeech": "noun",
+    "translation": "инфекционное заболевание",
+    "transcription": "/ɪnˌfekʃəs dɪˈziːz/",
+    "example": "Clean water reduces the spread of infectious disease.",
+    "exampleTranslation": "Чистая вода сокращает распространение инфекционных заболеваний среди населения.",
+    "level": "B2"
+  },
+  {
+    "id": "health-010",
+    "word": "chronic illness",
+    "partOfSpeech": "noun",
+    "translation": "хроническое заболевание",
+    "transcription": "/ˌkrɒnɪk ˈɪlnəs/",
+    "example": "Living with a chronic illness affects the whole family.",
+    "exampleTranslation": "Жизнь с хроническим заболеванием сказывается на всей семье.",
+    "level": "C1"
+  },
+  {
+    "id": "health-011",
+    "word": "heart disease",
+    "partOfSpeech": "noun",
+    "translation": "болезни сердца",
+    "transcription": "/ˈhɑːt dɪˌziːz/",
+    "example": "Smoking greatly increases the risk of heart disease.",
+    "exampleTranslation": "Курение значительно повышает риск болезней сердца.",
+    "level": "B2"
+  },
+  {
+    "id": "health-012",
+    "word": "high blood pressure",
+    "partOfSpeech": "noun",
+    "translation": "высокое давление",
+    "transcription": "/ˌhaɪ ˈblʌd ˌpreʃə/",
+    "example": "People with high blood pressure should avoid salty food.",
+    "exampleTranslation": "Людям с высоким давлением следует избегать солёной пищи.",
+    "level": "B2"
+  },
+  {
+    "id": "health-013",
+    "word": "diabetes",
+    "partOfSpeech": "noun",
+    "translation": "диабет",
+    "transcription": "/ˌdaɪəˈbiːtiːz/",
+    "example": "He controls his diabetes with careful eating and regular exercise.",
+    "exampleTranslation": "Он контролирует диабет с помощью правильного питания и регулярных упражнений.",
+    "level": "B2"
+  },
+  {
+    "id": "health-014",
+    "word": "epidemic",
+    "partOfSpeech": "noun",
+    "translation": "эпидемия",
+    "transcription": "/ˌepɪˈdemɪk/",
+    "example": "The flu epidemic closed schools across the region for a week.",
+    "exampleTranslation": "Из-за эпидемии гриппа школы по всему региону закрыли на неделю.",
+    "level": "B2"
+  },
+  {
+    "id": "health-015",
+    "word": "outbreak",
+    "partOfSpeech": "noun",
+    "translation": "вспышка (болезни)",
+    "transcription": "/ˈaʊtbreɪk/",
+    "example": "An outbreak of measles was reported in two nursery schools.",
+    "exampleTranslation": "В двух детских садах зафиксировали вспышку кори.",
+    "level": "C1"
+  },
+  {
+    "id": "health-016",
+    "word": "vaccination",
+    "partOfSpeech": "noun",
+    "translation": "вакцинация",
+    "transcription": "/ˌvæksɪˈneɪʃn/",
+    "example": "Vaccination has almost eliminated polio throughout the world.",
+    "exampleTranslation": "Вакцинация почти полностью избавила мир от полиомиелита.",
+    "level": "B2"
+  },
+  {
+    "id": "health-017",
+    "word": "immune system",
+    "partOfSpeech": "noun",
+    "translation": "иммунная система",
+    "transcription": "/ɪˈmjuːn ˌsɪstəm/",
+    "example": "Lack of sleep weakens the immune system over time.",
+    "exampleTranslation": "Недосып со временем ослабляет иммунную систему.",
+    "level": "B2"
+  },
+  {
+    "id": "health-018",
+    "word": "prevention",
+    "partOfSpeech": "noun",
+    "translation": "профилактика, предупреждение",
+    "transcription": "/prɪˈvenʃn/",
+    "example": "Prevention costs far less than treatment in most cases.",
+    "exampleTranslation": "В большинстве случаев профилактика обходится гораздо дешевле лечения.",
+    "level": "B2"
+  },
+  {
+    "id": "health-019",
+    "word": "treatment",
+    "partOfSpeech": "noun",
+    "translation": "лечение",
+    "transcription": "/ˈtriːtmənt/",
+    "example": "The treatment lasts six weeks and has few side effects.",
+    "exampleTranslation": "Лечение длится шесть недель и почти не даёт побочных эффектов.",
+    "level": "B1"
+  },
+  {
+    "id": "health-020",
+    "word": "side effect",
+    "partOfSpeech": "noun",
+    "translation": "побочный эффект",
+    "transcription": "/ˈsaɪd ɪˌfekt/",
+    "example": "Tiredness is a common side effect of this medicine.",
+    "exampleTranslation": "Усталость — частый побочный эффект этого лекарства.",
+    "level": "B2"
+  },
+  {
+    "id": "health-021",
+    "word": "symptom",
+    "partOfSpeech": "noun",
+    "translation": "симптом",
+    "transcription": "/ˈsɪmptəm/",
+    "example": "A high temperature is usually the first symptom of the infection.",
+    "exampleTranslation": "Высокая температура обычно первый симптом этой инфекции.",
+    "level": "B2"
+  },
+  {
+    "id": "health-022",
+    "word": "diagnose",
+    "partOfSpeech": "verb",
+    "translation": "ставить диагноз",
+    "transcription": "/ˈdaɪəɡnəʊz/",
+    "example": "The condition is difficult to diagnose in young children.",
+    "exampleTranslation": "Это заболевание трудно диагностировать у маленьких детей.",
+    "level": "B2"
+  },
+  {
+    "id": "health-023",
+    "word": "prescription",
+    "partOfSpeech": "noun",
+    "translation": "рецепт (на лекарство)",
+    "transcription": "/prɪˈskrɪpʃn/",
+    "example": "These tablets are only available on prescription from a doctor.",
+    "exampleTranslation": "Эти таблетки продаются только по рецепту врача.",
+    "level": "B2"
+  },
+  {
+    "id": "health-024",
+    "word": "surgery",
+    "partOfSpeech": "noun",
+    "translation": "операция, хирургия",
+    "transcription": "/ˈsɜːdʒəri/",
+    "example": "She is recovering at home after surgery on her knee.",
+    "exampleTranslation": "Она восстанавливается дома после операции на колене.",
+    "level": "B2"
+  },
+  {
+    "id": "health-025",
+    "word": "emergency services",
+    "partOfSpeech": "noun",
+    "translation": "экстренные службы",
+    "transcription": "/ɪˈmɜːdʒənsi ˌsɜːvɪsɪz/",
+    "example": "The emergency services arrived within ten minutes of the call.",
+    "exampleTranslation": "Экстренные службы приехали через десять минут после звонка.",
+    "level": "B2"
+  },
+  {
+    "id": "health-026",
+    "word": "healthcare system",
+    "partOfSpeech": "noun",
+    "translation": "система здравоохранения",
+    "transcription": "/ˈhelθkeə ˌsɪstəm/",
+    "example": "An ageing population puts great pressure on the healthcare system.",
+    "exampleTranslation": "Стареющее население создаёт большую нагрузку на систему здравоохранения.",
+    "level": "B2"
+  },
+  {
+    "id": "health-027",
+    "word": "medical care",
+    "partOfSpeech": "noun",
+    "translation": "медицинская помощь",
+    "transcription": "/ˈmedɪkl keə/",
+    "example": "Everyone should receive basic medical care whatever their income.",
+    "exampleTranslation": "Базовую медицинскую помощь должен получать каждый, независимо от дохода.",
+    "level": "B1"
+  },
+  {
+    "id": "health-028",
+    "word": "health insurance",
+    "partOfSpeech": "noun",
+    "translation": "медицинская страховка",
+    "transcription": "/ˈhelθ ɪnˌʃʊərəns/",
+    "example": "Without health insurance, a broken leg can cost thousands.",
+    "exampleTranslation": "Без медицинской страховки перелом ноги может обойтись в тысячи.",
+    "level": "B2"
+  },
+  {
+    "id": "health-029",
+    "word": "general practitioner",
+    "partOfSpeech": "noun",
+    "translation": "терапевт, врач общей практики",
+    "transcription": "/ˌdʒenrəl prækˈtɪʃənə/",
+    "example": "Your general practitioner can refer you to a specialist.",
+    "exampleTranslation": "Ваш терапевт может направить вас к специалисту.",
+    "level": "B2"
+  },
+  {
+    "id": "health-030",
+    "word": "waiting list",
+    "partOfSpeech": "noun",
+    "translation": "лист ожидания, очередь",
+    "transcription": "/ˈweɪtɪŋ lɪst/",
+    "example": "There is a six-month waiting list for this operation.",
+    "exampleTranslation": "Очередь на эту операцию составляет полгода.",
+    "level": "B2"
+  },
+  {
+    "id": "health-031",
+    "word": "physical fitness",
+    "partOfSpeech": "noun",
+    "translation": "физическая форма",
+    "transcription": "/ˌfɪzɪkl ˈfɪtnəs/",
+    "example": "Firefighters must maintain a high level of physical fitness.",
+    "exampleTranslation": "Пожарные должны поддерживать отличную физическую форму.",
+    "level": "B2"
+  },
+  {
+    "id": "health-032",
+    "word": "work out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "тренироваться",
+    "transcription": "/wɜːk aʊt/",
+    "example": "I try to work out three times a week before breakfast.",
+    "exampleTranslation": "Я стараюсь тренироваться три раза в неделю до завтрака.",
+    "level": "B1"
+  },
+  {
+    "id": "health-033",
+    "word": "take up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "начать заниматься чем-либо",
+    "transcription": "/teɪk ʌp/",
+    "example": "My father decided to take up swimming after he retired.",
+    "exampleTranslation": "Выйдя на пенсию, мой отец решил заняться плаванием.",
+    "level": "B1"
+  },
+  {
+    "id": "health-034",
+    "word": "give up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "бросить (привычку)",
+    "transcription": "/ɡɪv ʌp/",
+    "example": "It took him three attempts to give up smoking.",
+    "exampleTranslation": "Ему понадобилось три попытки, чтобы бросить курить.",
+    "level": "B1"
+  },
+  {
+    "id": "health-035",
+    "word": "get rid of",
+    "partOfSpeech": "phrase",
+    "translation": "избавиться от",
+    "transcription": "/ɡet rɪd əv/",
+    "example": "Drinking tea with honey helped me to get rid of my cough.",
+    "exampleTranslation": "Чай с мёдом помог мне избавиться от кашля.",
+    "level": "B1"
+  },
+  {
+    "id": "health-036",
+    "word": "get over",
+    "partOfSpeech": "phrasal verb",
+    "translation": "оправиться от (болезни)",
+    "transcription": "/ɡet ˈəʊvə/",
+    "example": "It took her a month to get over the virus.",
+    "exampleTranslation": "Чтобы оправиться от вируса, ей понадобился месяц.",
+    "level": "B2"
+  },
+  {
+    "id": "health-037",
+    "word": "come down with",
+    "partOfSpeech": "phrasal verb",
+    "translation": "заболеть, слечь с",
+    "transcription": "/kʌm daʊn wɪð/",
+    "example": "Half the team came down with flu before the final.",
+    "exampleTranslation": "Половина команды слегла с гриппом перед финалом.",
+    "level": "C1"
+  },
+  {
+    "id": "health-038",
+    "word": "in good shape",
+    "partOfSpeech": "phrase",
+    "translation": "в хорошей форме",
+    "transcription": "/ɪn ɡʊd ʃeɪp/",
+    "example": "Cycling to work keeps her in good shape all year.",
+    "exampleTranslation": "Поездки на работу на велосипеде круглый год помогают ей быть в хорошей форме.",
+    "level": "B1"
+  },
+  {
+    "id": "health-039",
+    "word": "addiction",
+    "partOfSpeech": "noun",
+    "translation": "зависимость",
+    "transcription": "/əˈdɪkʃn/",
+    "example": "The clinic treats addiction to alcohol and other substances.",
+    "exampleTranslation": "Клиника лечит зависимость от алкоголя и других веществ.",
+    "level": "B2"
+  },
+  {
+    "id": "health-040",
+    "word": "addictive",
+    "partOfSpeech": "adjective",
+    "translation": "вызывающий привыкание",
+    "transcription": "/əˈdɪktɪv/",
+    "example": "Sugar can be just as addictive as some drugs.",
+    "exampleTranslation": "Сахар может вызывать такое же привыкание, как некоторые наркотики.",
+    "level": "B2"
+  },
+  {
+    "id": "health-041",
+    "word": "passive smoking",
+    "partOfSpeech": "noun",
+    "translation": "пассивное курение",
+    "transcription": "/ˌpæsɪv ˈsməʊkɪŋ/",
+    "example": "Children suffer most from the effects of passive smoking at home.",
+    "exampleTranslation": "От пассивного курения дома больше всего страдают дети.",
+    "level": "B2"
+  },
+  {
+    "id": "health-042",
+    "word": "stress-related",
+    "partOfSpeech": "adjective",
+    "translation": "вызванный стрессом",
+    "transcription": "/ˈstres rɪˌleɪtɪd/",
+    "example": "Many people take time off because of stress-related illness.",
+    "exampleTranslation": "Многие берут больничный из-за болезней, вызванных стрессом.",
+    "level": "B2"
+  },
+  {
+    "id": "health-043",
+    "word": "anxiety",
+    "partOfSpeech": "noun",
+    "translation": "тревога, тревожность",
+    "transcription": "/æŋˈzaɪəti/",
+    "example": "Breathing exercises can reduce anxiety before an important exam.",
+    "exampleTranslation": "Дыхательные упражнения могут снизить тревогу перед важным экзаменом.",
+    "level": "B2"
+  },
+  {
+    "id": "health-044",
+    "word": "depression",
+    "partOfSpeech": "noun",
+    "translation": "депрессия",
+    "transcription": "/dɪˈpreʃn/",
+    "example": "Regular contact with friends can protect older people against depression.",
+    "exampleTranslation": "Регулярное общение с друзьями может защитить пожилых от депрессии.",
+    "level": "B2"
+  },
+  {
+    "id": "health-045",
+    "word": "insomnia",
+    "partOfSpeech": "noun",
+    "translation": "бессонница",
+    "transcription": "/ɪnˈsɒmniə/",
+    "example": "Looking at bright screens late at night can cause insomnia.",
+    "exampleTranslation": "Яркий экран поздно вечером может вызвать бессонницу.",
+    "level": "C1"
+  },
+  {
+    "id": "health-046",
+    "word": "fatigue",
+    "partOfSpeech": "noun",
+    "translation": "усталость, утомление",
+    "transcription": "/fəˈtiːɡ/",
+    "example": "Long shifts lead to fatigue and mistakes among nurses.",
+    "exampleTranslation": "Длинные смены приводят к усталости и ошибкам медсестёр.",
+    "level": "C1"
+  },
+  {
+    "id": "health-047",
+    "word": "allergy",
+    "partOfSpeech": "noun",
+    "translation": "аллергия",
+    "transcription": "/ˈælədʒi/",
+    "example": "She carries medicine because of a serious allergy to nuts.",
+    "exampleTranslation": "Из-за серьёзной аллергии на орехи она носит с собой лекарство.",
+    "level": "B1"
+  },
+  {
+    "id": "health-048",
+    "word": "nutritious",
+    "partOfSpeech": "adjective",
+    "translation": "питательный",
+    "transcription": "/njuˈtrɪʃəs/",
+    "example": "Lentils are cheap, filling and extremely nutritious for growing children.",
+    "exampleTranslation": "Чечевица дешёвая, сытная и очень питательная для растущих детей.",
+    "level": "B2"
+  },
+  {
+    "id": "health-049",
+    "word": "nutrient",
+    "partOfSpeech": "noun",
+    "translation": "питательное вещество",
+    "transcription": "/ˈnjuːtriənt/",
+    "example": "Iron is a nutrient that many teenage girls lack.",
+    "exampleTranslation": "Железо — питательное вещество, которого не хватает многим девочкам-подросткам.",
+    "level": "B2"
+  },
+  {
+    "id": "health-050",
+    "word": "vitamin deficiency",
+    "partOfSpeech": "noun",
+    "translation": "нехватка витаминов",
+    "transcription": "/ˈvɪtəmɪn dɪˌfɪʃnsi/",
+    "example": "Pale skin may be a sign of vitamin deficiency.",
+    "exampleTranslation": "Бледная кожа может быть признаком нехватки витаминов.",
+    "level": "C1"
+  },
+  {
+    "id": "health-051",
+    "word": "processed food",
+    "partOfSpeech": "noun",
+    "translation": "продукты глубокой переработки",
+    "transcription": "/ˌprəʊsest ˈfuːd/",
+    "example": "Cheap processed food usually contains too much salt and sugar.",
+    "exampleTranslation": "В дешёвых переработанных продуктах обычно слишком много соли и сахара.",
+    "level": "B2"
+  },
+  {
+    "id": "health-052",
+    "word": "fast food",
+    "partOfSpeech": "noun",
+    "translation": "фастфуд",
+    "transcription": "/ˌfɑːst ˈfuːd/",
+    "example": "Teenagers who eat fast food daily tend to gain weight.",
+    "exampleTranslation": "Подростки, которые ежедневно едят фастфуд, как правило, набирают вес.",
+    "level": "B1"
+  },
+  {
+    "id": "health-053",
+    "word": "malnutrition",
+    "partOfSpeech": "noun",
+    "translation": "недоедание, неполноценное питание",
+    "transcription": "/ˌmælnjuˈtrɪʃn/",
+    "example": "Malnutrition remains a leading cause of child death in poor regions.",
+    "exampleTranslation": "В бедных регионах недоедание остаётся одной из главных причин детской смертности.",
+    "level": "C1"
+  },
+  {
+    "id": "health-054",
+    "word": "eating disorder",
+    "partOfSpeech": "noun",
+    "translation": "расстройство пищевого поведения",
+    "transcription": "/ˈiːtɪŋ dɪsˌɔːdə/",
+    "example": "Support from relatives is vital for anyone with an eating disorder.",
+    "exampleTranslation": "Человеку с расстройством пищевого поведения очень важна поддержка близких.",
+    "level": "B2"
+  },
+  {
+    "id": "health-055",
+    "word": "alternative medicine",
+    "partOfSpeech": "noun",
+    "translation": "нетрадиционная медицина",
+    "transcription": "/ɔːlˌtɜːnətɪv ˈmedsn/",
+    "example": "Some patients turn to alternative medicine when ordinary treatment fails.",
+    "exampleTranslation": "Некоторые пациенты обращаются к нетрадиционной медицине, когда обычное лечение не помогает.",
+    "level": "B2"
+  },
+  {
+    "id": "health-056",
+    "word": "painkiller",
+    "partOfSpeech": "noun",
+    "translation": "обезболивающее",
+    "transcription": "/ˈpeɪnkɪlə/",
+    "example": "Take a painkiller if the headache does not go away.",
+    "exampleTranslation": "Если головная боль не проходит, примите обезболивающее.",
+    "level": "B1"
+  },
+  {
+    "id": "health-057",
+    "word": "antibiotics",
+    "partOfSpeech": "noun",
+    "translation": "антибиотики",
+    "transcription": "/ˌæntibaɪˈɒtɪks/",
+    "example": "Antibiotics have no effect on colds or other viruses.",
+    "exampleTranslation": "Антибиотики не действуют на простуду и другие вирусные инфекции.",
+    "level": "B2"
+  },
+  {
+    "id": "health-058",
+    "word": "cure",
+    "partOfSpeech": "verb",
+    "translation": "вылечить",
+    "transcription": "/kjʊə/",
+    "example": "Researchers hope to cure the disease within the next decade.",
+    "exampleTranslation": "Исследователи надеются научиться лечить эту болезнь в ближайшие десять лет.",
+    "level": "B1"
+  },
+  {
+    "id": "health-059",
+    "word": "heal",
+    "partOfSpeech": "verb",
+    "translation": "заживать",
+    "transcription": "/hiːl/",
+    "example": "The cut on his hand took two weeks to heal.",
+    "exampleTranslation": "Порез на его руке заживал две недели.",
+    "level": "B2"
+  },
+  {
+    "id": "health-060",
+    "word": "recover from",
+    "partOfSpeech": "phrasal verb",
+    "translation": "выздороветь, оправиться после",
+    "transcription": "/rɪˈkʌvə frɒm/",
+    "example": "Most patients recover from the operation within a few days.",
+    "exampleTranslation": "Большинство пациентов восстанавливаются после операции за несколько дней.",
+    "level": "B1"
+  },
+  {
+    "id": "health-061",
+    "word": "injury",
+    "partOfSpeech": "noun",
+    "translation": "травма",
+    "transcription": "/ˈɪndʒəri/",
+    "example": "A knee injury ended her career as a dancer.",
+    "exampleTranslation": "Травма колена положила конец её карьере танцовщицы.",
+    "level": "B1"
+  },
+  {
+    "id": "health-062",
+    "word": "rehabilitation",
+    "partOfSpeech": "noun",
+    "translation": "реабилитация",
+    "transcription": "/ˌriːəˌbɪlɪˈteɪʃn/",
+    "example": "Rehabilitation after a stroke may take several months.",
+    "exampleTranslation": "Реабилитация после инсульта может занять несколько месяцев.",
+    "level": "C1"
+  },
+  {
+    "id": "health-063",
+    "word": "physiotherapy",
+    "partOfSpeech": "noun",
+    "translation": "физиотерапия, лечебная гимнастика",
+    "transcription": "/ˌfɪziəʊˈθerəpi/",
+    "example": "After weeks of physiotherapy he could walk without a stick.",
+    "exampleTranslation": "После нескольких недель физиотерапии он мог ходить без палочки.",
+    "level": "C1"
+  },
+  {
+    "id": "health-064",
+    "word": "check-up",
+    "partOfSpeech": "noun",
+    "translation": "медицинский осмотр",
+    "transcription": "/ˈtʃek ʌp/",
+    "example": "Adults over forty should have a check-up every year.",
+    "exampleTranslation": "Взрослым старше сорока следует ежегодно проходить медосмотр.",
+    "level": "B1"
+  },
+  {
+    "id": "health-065",
+    "word": "screening",
+    "partOfSpeech": "noun",
+    "translation": "скрининг, массовое обследование",
+    "transcription": "/ˈskriːnɪŋ/",
+    "example": "Early screening for cancer saves thousands of lives.",
+    "exampleTranslation": "Ранний скрининг на рак спасает тысячи жизней каждый год.",
+    "level": "C1"
+  },
+  {
+    "id": "health-066",
+    "word": "public health campaign",
+    "partOfSpeech": "noun",
+    "translation": "кампания по охране здоровья",
+    "transcription": "/ˌpʌblɪk ˈhelθ kæmˌpeɪn/",
+    "example": "A public health campaign encouraged people to walk more every day.",
+    "exampleTranslation": "Кампания по охране здоровья призывала людей больше ходить пешком каждый день.",
+    "level": "B2"
+  },
+  {
+    "id": "health-067",
+    "word": "personal hygiene",
+    "partOfSpeech": "noun",
+    "translation": "личная гигиена",
+    "transcription": "/ˌpɜːsənl ˈhaɪdʒiːn/",
+    "example": "Good personal hygiene prevents many common stomach infections.",
+    "exampleTranslation": "Соблюдение личной гигиены предотвращает многие распространённые кишечные инфекции.",
+    "level": "B2"
+  },
+  {
+    "id": "health-068",
+    "word": "sanitation",
+    "partOfSpeech": "noun",
+    "translation": "санитария, канализация",
+    "transcription": "/ˌsænɪˈteɪʃn/",
+    "example": "Poor sanitation is still a serious problem in crowded camps.",
+    "exampleTranslation": "Плохие санитарные условия по-прежнему серьёзная проблема в переполненных лагерях.",
+    "level": "C1"
+  },
+  {
+    "id": "health-069",
+    "word": "hereditary",
+    "partOfSpeech": "adjective",
+    "translation": "наследственный",
+    "transcription": "/həˈredɪtri/",
+    "example": "The disease is hereditary and often appears in middle age.",
+    "exampleTranslation": "Болезнь наследственная и часто проявляется в среднем возрасте.",
+    "level": "C1"
+  },
+  {
+    "id": "health-070",
+    "word": "life-threatening",
+    "partOfSpeech": "adjective",
+    "translation": "опасный для жизни",
+    "transcription": "/ˈlaɪf ˌθretnɪŋ/",
+    "example": "The driver was taken to hospital with life-threatening injuries.",
+    "exampleTranslation": "Водителя доставили в больницу с опасными для жизни травмами.",
+    "level": "B2"
+  },
+  {
+    "id": "health-071",
+    "word": "terminally ill",
+    "partOfSpeech": "adjective",
+    "translation": "неизлечимо больной",
+    "transcription": "/ˌtɜːmɪnəli ˈɪl/",
+    "example": "The hospice cares for terminally ill patients and their families.",
+    "exampleTranslation": "Хоспис заботится о неизлечимо больных пациентах и их семьях.",
+    "level": "C1"
+  },
+  {
+    "id": "health-072",
+    "word": "disabled",
+    "partOfSpeech": "adjective",
+    "translation": "с инвалидностью",
+    "transcription": "/dɪsˈeɪbld/",
+    "example": "The museum has improved access for disabled visitors.",
+    "exampleTranslation": "Музей стал доступнее для посетителей с инвалидностью.",
+    "level": "B1"
+  },
+  {
+    "id": "health-073",
+    "word": "first aid",
+    "partOfSpeech": "noun",
+    "translation": "первая помощь",
+    "transcription": "/ˌfɜːst ˈeɪd/",
+    "example": "All drivers should learn basic first aid before passing their test.",
+    "exampleTranslation": "Все водители должны изучить основы первой помощи до сдачи экзамена.",
+    "level": "B1"
+  },
+  {
+    "id": "health-074",
+    "word": "blood donor",
+    "partOfSpeech": "noun",
+    "translation": "донор крови",
+    "transcription": "/ˈblʌd ˌdəʊnə/",
+    "example": "One blood donor can help to save three lives.",
+    "exampleTranslation": "Один донор крови может помочь спасти три жизни.",
+    "level": "B2"
+  },
+  {
+    "id": "health-075",
+    "word": "organ transplant",
+    "partOfSpeech": "noun",
+    "translation": "пересадка органа",
+    "transcription": "/ˈɔːɡən ˌtrænsplɑːnt/",
+    "example": "He waited two years for an organ transplant.",
+    "exampleTranslation": "Пересадки органа ему пришлось ждать целых два года.",
+    "level": "C1"
+  },
+  {
+    "id": "health-076",
+    "word": "healthy eating",
+    "partOfSpeech": "noun",
+    "translation": "здоровое питание",
+    "transcription": "/ˌhelθi ˈiːtɪŋ/",
+    "example": "Cookery lessons teach children the basics of healthy eating.",
+    "exampleTranslation": "Уроки кулинарии знакомят детей с основами здорового питания.",
+    "level": "B1"
+  },
+  {
+    "id": "health-077",
+    "word": "calorie intake",
+    "partOfSpeech": "noun",
+    "translation": "потребление калорий",
+    "transcription": "/ˈkæləri ˌɪnteɪk/",
+    "example": "Athletes need a much higher calorie intake than office workers.",
+    "exampleTranslation": "Спортсменам нужно намного больше калорий, чем офисным работникам.",
+    "level": "B2"
+  },
+  {
+    "id": "health-078",
+    "word": "lose weight",
+    "partOfSpeech": "phrase",
+    "translation": "худеть",
+    "transcription": "/luːz weɪt/",
+    "example": "She managed to lose weight simply by walking to work.",
+    "exampleTranslation": "Ей удалось похудеть просто благодаря прогулкам на работу.",
+    "level": "B1"
+  },
+  {
+    "id": "health-079",
+    "word": "put on weight",
+    "partOfSpeech": "phrase",
+    "translation": "набирать вес",
+    "transcription": "/pʊt ɒn weɪt/",
+    "example": "Many people put on weight during the winter holidays.",
+    "exampleTranslation": "Во время зимних праздников многие набирают вес.",
+    "level": "B1"
+  },
+  {
+    "id": "health-080",
+    "word": "moderate exercise",
+    "partOfSpeech": "noun",
+    "translation": "умеренная физическая нагрузка",
+    "transcription": "/ˌmɒdərət ˈeksəsaɪz/",
+    "example": "Thirty minutes of moderate exercise a day is enough for most adults.",
+    "exampleTranslation": "Большинству взрослых хватает тридцати минут умеренной нагрузки в день.",
+    "level": "B2"
+  },
+  {
+    "id": "health-081",
+    "word": "strenuous",
+    "partOfSpeech": "adjective",
+    "translation": "требующий больших усилий, тяжёлый",
+    "transcription": "/ˈstrenjuəs/",
+    "example": "Avoid strenuous exercise for a week after the operation.",
+    "exampleTranslation": "В течение недели после операции избегайте тяжёлых нагрузок.",
+    "level": "C1"
+  },
+  {
+    "id": "health-082",
+    "word": "stamina",
+    "partOfSpeech": "noun",
+    "translation": "выносливость",
+    "transcription": "/ˈstæmɪnə/",
+    "example": "Long-distance runners need stamina more than they need speed.",
+    "exampleTranslation": "Бегунам на длинные дистанции выносливость нужна больше, чем скорость.",
+    "level": "C1"
+  },
+  {
+    "id": "health-083",
+    "word": "muscle strength",
+    "partOfSpeech": "noun",
+    "translation": "мышечная сила",
+    "transcription": "/ˈmʌsl streŋθ/",
+    "example": "Climbing stairs is a simple way to build muscle strength.",
+    "exampleTranslation": "Подъём по лестнице — простой способ укрепить мышцы.",
+    "level": "B2"
+  },
+  {
+    "id": "health-084",
+    "word": "posture",
+    "partOfSpeech": "noun",
+    "translation": "осанка",
+    "transcription": "/ˈpɒstʃə/",
+    "example": "Poor posture at a desk often leads to back pain.",
+    "exampleTranslation": "Неправильная осанка за столом часто приводит к болям в спине.",
+    "level": "C1"
+  },
+  {
+    "id": "health-085",
+    "word": "work-life balance",
+    "partOfSpeech": "noun",
+    "translation": "баланс между работой и личной жизнью",
+    "transcription": "/ˌwɜːk laɪf ˈbæləns/",
+    "example": "Flexible hours help parents to achieve a better work-life balance.",
+    "exampleTranslation": "Гибкий график помогает родителям лучше совмещать работу и личную жизнь.",
+    "level": "B2"
+  },
+  {
+    "id": "health-086",
+    "word": "unwind",
+    "partOfSpeech": "verb",
+    "translation": "расслабиться, отдохнуть",
+    "transcription": "/ˌʌnˈwaɪnd/",
+    "example": "A warm bath helps me to unwind after a long day.",
+    "exampleTranslation": "Тёплая ванна помогает мне расслабиться после долгого дня.",
+    "level": "C1"
+  },
+  {
+    "id": "health-087",
+    "word": "relieve stress",
+    "partOfSpeech": "phrase",
+    "translation": "снимать стресс",
+    "transcription": "/rɪˈliːv stres/",
+    "example": "Listening to quiet music can relieve stress before bedtime.",
+    "exampleTranslation": "Тихая музыка может снять стресс перед сном.",
+    "level": "B2"
+  },
+  {
+    "id": "health-088",
+    "word": "bad habit",
+    "partOfSpeech": "noun",
+    "translation": "вредная привычка",
+    "transcription": "/ˌbæd ˈhæbɪt/",
+    "example": "Checking your phone in bed is a bad habit.",
+    "exampleTranslation": "Проверять телефон в постели — это вредная привычка.",
+    "level": "B1"
+  },
+  {
+    "id": "health-089",
+    "word": "self-esteem",
+    "partOfSpeech": "noun",
+    "translation": "самооценка",
+    "transcription": "/ˌself ɪˈstiːm/",
+    "example": "Regular exercise can improve both physical health and self-esteem.",
+    "exampleTranslation": "Регулярные упражнения могут улучшить и физическое здоровье, и самооценку.",
+    "level": "B2"
+  },
+  {
+    "id": "health-090",
+    "word": "psychological",
+    "partOfSpeech": "adjective",
+    "translation": "психологический",
+    "transcription": "/ˌsaɪkəˈlɒdʒɪkl/",
+    "example": "The accident left him with psychological as well as physical problems.",
+    "exampleTranslation": "Авария оставила ему не только физические, но и психологические проблемы.",
+    "level": "B2"
+  },
+  {
+    "id": "health-091",
+    "word": "therapist",
+    "partOfSpeech": "noun",
+    "translation": "психотерапевт, специалист по терапии",
+    "transcription": "/ˈθerəpɪst/",
+    "example": "Talking to a therapist helped her to deal with grief.",
+    "exampleTranslation": "Разговоры с психотерапевтом помогли ей справиться с горем.",
+    "level": "B2"
+  },
+  {
+    "id": "health-092",
+    "word": "mortality rate",
+    "partOfSpeech": "noun",
+    "translation": "уровень смертности",
+    "transcription": "/mɔːˈtæləti reɪt/",
+    "example": "The infant mortality rate has fallen by half since 2000.",
+    "exampleTranslation": "С 2000 года младенческая смертность снизилась вдвое.",
+    "level": "C1"
+  },
+  {
+    "id": "health-093",
+    "word": "detrimental",
+    "partOfSpeech": "adjective",
+    "translation": "пагубный, вредный",
+    "transcription": "/ˌdetrɪˈmentl/",
+    "example": "Too little sleep has a detrimental effect on memory.",
+    "exampleTranslation": "Недостаток сна пагубно влияет на память человека.",
+    "level": "C1"
+  },
+  {
+    "id": "health-094",
+    "word": "beneficial",
+    "partOfSpeech": "adjective",
+    "translation": "полезный, благотворный",
+    "transcription": "/ˌbenɪˈfɪʃl/",
+    "example": "A short walk after lunch is beneficial for digestion.",
+    "exampleTranslation": "Короткая прогулка после обеда полезна для пищеварения.",
+    "level": "B2"
+  },
+  {
+    "id": "health-095",
+    "word": "susceptible",
+    "partOfSpeech": "adjective",
+    "translation": "восприимчивый, подверженный",
+    "transcription": "/səˈseptəbl/",
+    "example": "Older people are more susceptible to infections in winter.",
+    "exampleTranslation": "Зимой пожилые люди сильнее подвержены инфекциям.",
+    "level": "C1"
+  },
+  {
+    "id": "health-096",
+    "word": "contagious",
+    "partOfSpeech": "adjective",
+    "translation": "заразный",
+    "transcription": "/kənˈteɪdʒəs/",
+    "example": "The disease is highly contagious during the first three days.",
+    "exampleTranslation": "В первые три дня болезнь очень заразна.",
+    "level": "C1"
+  },
+  {
+    "id": "health-097",
+    "word": "undergo",
+    "partOfSpeech": "verb",
+    "translation": "перенести, подвергнуться",
+    "transcription": "/ˌʌndəˈɡəʊ/",
+    "example": "He will undergo further tests at the hospital next week.",
+    "exampleTranslation": "На следующей неделе он пройдёт в больнице дополнительные обследования.",
+    "level": "C1"
+  },
+  {
+    "id": "health-098",
+    "word": "alleviate",
+    "partOfSpeech": "verb",
+    "translation": "облегчать (боль, проблему)",
+    "transcription": "/əˈliːvieɪt/",
+    "example": "Gentle massage can alleviate pain in the lower back.",
+    "exampleTranslation": "Лёгкий массаж может облегчить боль в пояснице.",
+    "level": "C1"
+  },
+  {
+    "id": "health-099",
+    "word": "digestive problems",
+    "partOfSpeech": "noun",
+    "translation": "проблемы с пищеварением",
+    "transcription": "/daɪˈdʒestɪv ˌprɒbləmz/",
+    "example": "Eating too quickly at lunch often causes digestive problems.",
+    "exampleTranslation": "Слишком быстрая еда в обед часто вызывает проблемы с пищеварением.",
+    "level": "B2"
+  },
+  {
+    "id": "health-100",
+    "word": "health-conscious",
+    "partOfSpeech": "adjective",
+    "translation": "следящий за своим здоровьем",
+    "transcription": "/ˈhelθ ˌkɒnʃəs/",
+    "example": "Supermarkets now offer more choice for health-conscious customers.",
+    "exampleTranslation": "Теперь в супермаркетах больше выбор для тех, кто следит за здоровьем.",
+    "level": "C1"
+  }
+]

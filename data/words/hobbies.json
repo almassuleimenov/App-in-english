@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "hobbies-001",
+    "word": "hobby",
+    "partOfSpeech": "noun",
+    "translation": "хобби",
+    "transcription": "/ˈhɒbi/",
+    "example": "Photography started as a hobby and later became her career.",
+    "exampleTranslation": "Фотография начиналась как хобби, а потом стала её профессией.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-002",
+    "word": "pastime",
+    "partOfSpeech": "noun",
+    "translation": "времяпрепровождение, занятие",
+    "transcription": "/ˈpɑːstaɪm/",
+    "example": "Fishing is the most popular pastime in our village.",
+    "exampleTranslation": "Рыбалка — самое популярное занятие в нашей деревне.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-003",
+    "word": "spare time",
+    "partOfSpeech": "noun",
+    "translation": "свободное время",
+    "transcription": "/ˌspeə ˈtaɪm/",
+    "example": "He repairs old radios in his spare time.",
+    "exampleTranslation": "В свободное время он чинит старые радиоприёмники в гараже.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-004",
+    "word": "be keen on",
+    "partOfSpeech": "phrase",
+    "translation": "увлекаться",
+    "transcription": "/bi kiːn ɒn/",
+    "example": "My brother is keen on birds and wakes up at four.",
+    "exampleTranslation": "Мой брат увлекается птицами и встаёт в четыре утра.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-005",
+    "word": "be passionate about",
+    "partOfSpeech": "phrase",
+    "translation": "быть страстно увлечённым",
+    "transcription": "/bi ˈpæʃənət əˈbaʊt/",
+    "example": "It is easier to learn if you are passionate about the subject.",
+    "exampleTranslation": "Учиться легче, если предмет вас по-настоящему увлекает.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-006",
+    "word": "interest",
+    "partOfSpeech": "noun",
+    "translation": "интерес",
+    "transcription": "/ˈɪntrəst/",
+    "example": "His interest in stars began with a cheap telescope.",
+    "exampleTranslation": "Его интерес к звёздам начался с дешёвого телескопа.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-007",
+    "word": "self-development",
+    "partOfSpeech": "noun",
+    "translation": "саморазвитие",
+    "transcription": "/ˌself dɪˈveləpmənt/",
+    "example": "She sets aside an hour a day for self-development.",
+    "exampleTranslation": "Каждый день она выделяет час на саморазвитие.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-008",
+    "word": "self-improvement",
+    "partOfSpeech": "noun",
+    "translation": "самосовершенствование",
+    "transcription": "/ˌself ɪmˈpruːvmənt/",
+    "example": "Bookshops are full of cheerful guides to self-improvement.",
+    "exampleTranslation": "Книжные магазины полны жизнерадостных пособий по самосовершенствованию.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-009",
+    "word": "self-discipline",
+    "partOfSpeech": "noun",
+    "translation": "самодисциплина",
+    "transcription": "/ˌself ˈdɪsəplɪn/",
+    "example": "Learning an instrument alone requires a lot of self-discipline.",
+    "exampleTranslation": "Чтобы самому научиться играть на инструменте, нужна большая самодисциплина.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-010",
+    "word": "self-confidence",
+    "partOfSpeech": "noun",
+    "translation": "уверенность в себе",
+    "transcription": "/ˌself ˈkɒnfɪdəns/",
+    "example": "Acting classes gave the shy boy more self-confidence.",
+    "exampleTranslation": "Занятия актёрским мастерством придали застенчивому мальчику уверенности в себе.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-011",
+    "word": "set goals",
+    "partOfSpeech": "phrase",
+    "translation": "ставить цели",
+    "transcription": "/set ɡəʊlz/",
+    "example": "Set goals that you can reach within a month.",
+    "exampleTranslation": "Ставьте цели, которых можно достичь за месяц.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-012",
+    "word": "achieve a goal",
+    "partOfSpeech": "phrase",
+    "translation": "достичь цели",
+    "transcription": "/əˈtʃiːv ə ɡəʊl/",
+    "example": "It feels wonderful to achieve a goal after years of work.",
+    "exampleTranslation": "Как приятно достичь цели после многих лет труда.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-013",
+    "word": "sense of achievement",
+    "partOfSpeech": "noun",
+    "translation": "чувство удовлетворения от достигнутого",
+    "transcription": "/ˌsens əv əˈtʃiːvmənt/",
+    "example": "Finishing the marathon gave him a real sense of achievement.",
+    "exampleTranslation": "Пробежав марафон, он почувствовал настоящую гордость за себя.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-014",
+    "word": "personal growth",
+    "partOfSpeech": "noun",
+    "translation": "личностный рост",
+    "transcription": "/ˌpɜːsənl ˈɡrəʊθ/",
+    "example": "Living alone for a year was a time of personal growth.",
+    "exampleTranslation": "Год жизни в одиночестве стал для меня временем личностного роста.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-015",
+    "word": "step out of one's comfort zone",
+    "partOfSpeech": "phrase",
+    "translation": "выйти из зоны комфорта",
+    "transcription": "/step ˌaʊt əv wʌnz ˈkʌmfət zəʊn/",
+    "example": "Public speaking forced me to step out of my comfort zone.",
+    "exampleTranslation": "Публичные выступления заставили меня выйти из зоны комфорта.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-016",
+    "word": "learn from mistakes",
+    "partOfSpeech": "phrase",
+    "translation": "учиться на ошибках",
+    "transcription": "/lɜːn frɒm mɪˈsteɪks/",
+    "example": "Good players learn from mistakes instead of hiding them.",
+    "exampleTranslation": "Хорошие игроки учатся на ошибках, а не прячут их.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-017",
+    "word": "motivation",
+    "partOfSpeech": "noun",
+    "translation": "мотивация",
+    "transcription": "/ˌməʊtɪˈveɪʃn/",
+    "example": "My motivation usually disappears after the first two weeks.",
+    "exampleTranslation": "Моя мотивация обычно пропадает уже после первых двух недель.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-018",
+    "word": "perseverance",
+    "partOfSpeech": "noun",
+    "translation": "упорство",
+    "transcription": "/ˌpɜːsɪˈvɪərəns/",
+    "example": "Growing roses in this climate takes patience and perseverance.",
+    "exampleTranslation": "Чтобы выращивать розы в таком климате, нужны терпение и упорство.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-019",
+    "word": "dedication",
+    "partOfSpeech": "noun",
+    "translation": "преданность делу",
+    "transcription": "/ˌdedɪˈkeɪʃn/",
+    "example": "Her dedication to chess surprised even her teacher.",
+    "exampleTranslation": "Её преданность шахматам удивила даже её учителя.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-020",
+    "word": "talent",
+    "partOfSpeech": "noun",
+    "translation": "талант",
+    "transcription": "/ˈtælənt/",
+    "example": "Talent matters, but regular practice matters far more.",
+    "exampleTranslation": "Талант важен, но регулярные занятия гораздо важнее таланта.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-021",
+    "word": "time management",
+    "partOfSpeech": "noun",
+    "translation": "управление временем",
+    "transcription": "/ˈtaɪm ˌmænɪdʒmənt/",
+    "example": "Good time management leaves room for both work and hobbies.",
+    "exampleTranslation": "Умение распоряжаться временем оставляет место и работе, и увлечениям.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-022",
+    "word": "procrastinate",
+    "partOfSpeech": "verb",
+    "translation": "откладывать дела на потом",
+    "transcription": "/prəˈkræstɪneɪt/",
+    "example": "I always procrastinate when a task seems too big.",
+    "exampleTranslation": "Я всегда откладываю дело, если оно кажется слишком большим.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-023",
+    "word": "waste time",
+    "partOfSpeech": "phrase",
+    "translation": "тратить время впустую",
+    "transcription": "/weɪst taɪm/",
+    "example": "Do not waste time looking for the perfect notebook.",
+    "exampleTranslation": "Не тратьте время на поиски идеального блокнота.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-024",
+    "word": "make progress",
+    "partOfSpeech": "phrase",
+    "translation": "делать успехи",
+    "transcription": "/meɪk ˈprəʊɡres/",
+    "example": "You will make progress faster with a good teacher.",
+    "exampleTranslation": "С хорошим учителем вы будете делать успехи быстрее.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-025",
+    "word": "knitting",
+    "partOfSpeech": "noun",
+    "translation": "вязание",
+    "transcription": "/ˈnɪtɪŋ/",
+    "example": "Knitting has become popular again among people in their twenties.",
+    "exampleTranslation": "Вязание снова стало популярно среди двадцатилетних.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-026",
+    "word": "gardening",
+    "partOfSpeech": "noun",
+    "translation": "садоводство",
+    "transcription": "/ˈɡɑːdnɪŋ/",
+    "example": "Gardening keeps my neighbour fit at the age of eighty.",
+    "exampleTranslation": "Садоводство помогает моей восьмидесятилетней соседке оставаться в форме.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-027",
+    "word": "photography",
+    "partOfSpeech": "noun",
+    "translation": "фотография (занятие)",
+    "transcription": "/fəˈtɒɡrəfi/",
+    "example": "Street photography requires patience, courage and very quick reactions.",
+    "exampleTranslation": "Для уличной фотографии нужны терпение, смелость и очень быстрая реакция.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-028",
+    "word": "hiking",
+    "partOfSpeech": "noun",
+    "translation": "пеший туризм, походы",
+    "transcription": "/ˈhaɪkɪŋ/",
+    "example": "Hiking in the hills is free and good for the heart.",
+    "exampleTranslation": "Ходить в походы по холмам можно бесплатно, и это полезно для сердца.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-029",
+    "word": "rock climbing",
+    "partOfSpeech": "noun",
+    "translation": "скалолазание",
+    "transcription": "/ˈrɒk ˌklaɪmɪŋ/",
+    "example": "Rock climbing teaches you to trust your partner completely.",
+    "exampleTranslation": "Скалолазание учит полностью доверять своему напарнику.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-030",
+    "word": "martial arts",
+    "partOfSpeech": "noun",
+    "translation": "боевые искусства",
+    "transcription": "/ˌmɑːʃl ˈɑːts/",
+    "example": "Martial arts taught him self-control as well as strength.",
+    "exampleTranslation": "Боевые искусства дали ему не только силу, но и самообладание.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-031",
+    "word": "extreme sports",
+    "partOfSpeech": "noun",
+    "translation": "экстремальные виды спорта",
+    "transcription": "/ɪkˌstriːm ˈspɔːts/",
+    "example": "Ordinary travel insurance rarely covers accidents during extreme sports.",
+    "exampleTranslation": "Обычная туристическая страховка редко покрывает травмы в экстремальных видах спорта.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-032",
+    "word": "team sport",
+    "partOfSpeech": "noun",
+    "translation": "командный вид спорта",
+    "transcription": "/ˈtiːm spɔːt/",
+    "example": "A team sport teaches children how to win and lose.",
+    "exampleTranslation": "Командный спорт учит детей и выигрывать, и проигрывать.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-033",
+    "word": "individual sport",
+    "partOfSpeech": "noun",
+    "translation": "индивидуальный вид спорта",
+    "transcription": "/ˌɪndɪˌvɪdʒuəl ˈspɔːt/",
+    "example": "Tennis is an individual sport that demands strong nerves.",
+    "exampleTranslation": "Теннис — индивидуальный вид спорта, который требует крепких нервов.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-034",
+    "word": "go jogging",
+    "partOfSpeech": "phrase",
+    "translation": "бегать трусцой",
+    "transcription": "/ɡəʊ ˈdʒɒɡɪŋ/",
+    "example": "I go jogging along the river before most people wake up.",
+    "exampleTranslation": "Я бегаю вдоль реки, пока большинство людей ещё спит.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-035",
+    "word": "meditation",
+    "partOfSpeech": "noun",
+    "translation": "медитация",
+    "transcription": "/ˌmedɪˈteɪʃn/",
+    "example": "Ten minutes of meditation helps me to start the day calmly.",
+    "exampleTranslation": "Десять минут медитации помогают мне спокойно начать день.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-036",
+    "word": "mindfulness",
+    "partOfSpeech": "noun",
+    "translation": "осознанность",
+    "transcription": "/ˈmaɪndflnəs/",
+    "example": "The school teaches mindfulness to help pupils before exams.",
+    "exampleTranslation": "В школе учат осознанности, чтобы помочь ученикам перед экзаменами.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-037",
+    "word": "painting",
+    "partOfSpeech": "noun",
+    "translation": "живопись, рисование красками",
+    "transcription": "/ˈpeɪntɪŋ/",
+    "example": "She took up painting after her children left home.",
+    "exampleTranslation": "Она занялась живописью, когда дети уехали из дома.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-038",
+    "word": "drawing",
+    "partOfSpeech": "noun",
+    "translation": "рисование; рисунок",
+    "transcription": "/ˈdrɔːɪŋ/",
+    "example": "Drawing every day trains the eye as well as the hand.",
+    "exampleTranslation": "Ежедневное рисование тренирует не только руку, но и глаз.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-039",
+    "word": "pottery",
+    "partOfSpeech": "noun",
+    "translation": "гончарное дело, керамика",
+    "transcription": "/ˈpɒtəri/",
+    "example": "We tried pottery and ended up covered in clay.",
+    "exampleTranslation": "Мы попробовали заняться гончарным делом и перепачкались в глине.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-040",
+    "word": "handicrafts",
+    "partOfSpeech": "noun",
+    "translation": "рукоделие, ремёсла",
+    "transcription": "/ˈhændikrɑːfts/",
+    "example": "The fair sells handicrafts made by people in the valley.",
+    "exampleTranslation": "На ярмарке продают изделия ручной работы жителей долины.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-041",
+    "word": "do-it-yourself",
+    "partOfSpeech": "noun",
+    "translation": "домашний ремонт своими руками",
+    "transcription": "/ˌduː ɪt jəˈself/",
+    "example": "My father spends every weekend on do-it-yourself projects.",
+    "exampleTranslation": "Каждые выходные мой отец что-нибудь мастерит своими руками.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-042",
+    "word": "woodwork",
+    "partOfSpeech": "noun",
+    "translation": "столярное дело",
+    "transcription": "/ˈwʊdwɜːk/",
+    "example": "He learned woodwork at school and now makes chairs.",
+    "exampleTranslation": "Столярному делу он научился в школе, а теперь делает стулья.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-043",
+    "word": "stamp collecting",
+    "partOfSpeech": "noun",
+    "translation": "коллекционирование марок",
+    "transcription": "/ˈstæmp kəˌlektɪŋ/",
+    "example": "Stamp collecting taught me the names of forgotten countries.",
+    "exampleTranslation": "Благодаря коллекционированию марок я узнал названия забытых стран.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-044",
+    "word": "collector",
+    "partOfSpeech": "noun",
+    "translation": "коллекционер",
+    "transcription": "/kəˈlektə/",
+    "example": "A Japanese collector paid thousands for the broken watch.",
+    "exampleTranslation": "Японский коллекционер заплатил за сломанные часы тысячи.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-045",
+    "word": "musical instrument",
+    "partOfSpeech": "noun",
+    "translation": "музыкальный инструмент",
+    "transcription": "/ˌmjuːzɪkl ˈɪnstrəmənt/",
+    "example": "It is never too late to learn a musical instrument.",
+    "exampleTranslation": "Научиться играть на музыкальном инструменте никогда не поздно.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-046",
+    "word": "join a club",
+    "partOfSpeech": "phrase",
+    "translation": "вступить в клуб",
+    "transcription": "/dʒɔɪn ə klʌb/",
+    "example": "The easiest way to make friends is to join a club.",
+    "exampleTranslation": "Проще всего завести друзей, вступив в какой-нибудь клуб.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-047",
+    "word": "evening class",
+    "partOfSpeech": "noun",
+    "translation": "вечерние курсы",
+    "transcription": "/ˈiːvnɪŋ klɑːs/",
+    "example": "I am taking an evening class in Italian this winter.",
+    "exampleTranslation": "Этой зимой я хожу на вечерние курсы итальянского.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-048",
+    "word": "workshop",
+    "partOfSpeech": "noun",
+    "translation": "мастер-класс, практическое занятие",
+    "transcription": "/ˈwɜːkʃɒp/",
+    "example": "The writing workshop is open to complete beginners.",
+    "exampleTranslation": "Мастер-класс по писательству открыт и для полных новичков.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-049",
+    "word": "beginner",
+    "partOfSpeech": "noun",
+    "translation": "начинающий",
+    "transcription": "/bɪˈɡɪnə/",
+    "example": "This piano piece is far too hard for a beginner.",
+    "exampleTranslation": "Эта пьеса для фортепиано слишком трудна для начинающего.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-050",
+    "word": "bookworm",
+    "partOfSpeech": "noun",
+    "translation": "книголюб, книжный червь",
+    "transcription": "/ˈbʊkwɜːm/",
+    "example": "My daughter is a bookworm who reads under the blanket.",
+    "exampleTranslation": "Моя дочь — книжный червь и читает даже под одеялом.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-051",
+    "word": "reading for pleasure",
+    "partOfSpeech": "noun",
+    "translation": "чтение для удовольствия",
+    "transcription": "/ˌriːdɪŋ fə ˈpleʒə/",
+    "example": "Reading for pleasure improves vocabulary more than word lists.",
+    "exampleTranslation": "Чтение для удовольствия расширяет словарный запас лучше, чем списки слов.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-052",
+    "word": "crossword",
+    "partOfSpeech": "noun",
+    "translation": "кроссворд",
+    "transcription": "/ˈkrɒswɜːd/",
+    "example": "My grandfather finishes the crossword before his coffee gets cold.",
+    "exampleTranslation": "Мой дедушка решает кроссворд быстрее, чем остывает его кофе.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-053",
+    "word": "puzzle",
+    "partOfSpeech": "noun",
+    "translation": "головоломка, пазл",
+    "transcription": "/ˈpʌzl/",
+    "example": "A thousand-piece puzzle covered the dining table for a month.",
+    "exampleTranslation": "Пазл из тысячи деталей целый месяц занимал обеденный стол.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-054",
+    "word": "chess",
+    "partOfSpeech": "noun",
+    "translation": "шахматы",
+    "transcription": "/tʃes/",
+    "example": "Two old men play chess in the park every day.",
+    "exampleTranslation": "Двое стариков каждый день играют в парке в шахматы.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-055",
+    "word": "birdwatching",
+    "partOfSpeech": "noun",
+    "translation": "наблюдение за птицами",
+    "transcription": "/ˈbɜːdwɒtʃɪŋ/",
+    "example": "Birdwatching needs little more than patience and warm boots.",
+    "exampleTranslation": "Для наблюдения за птицами нужны лишь терпение и тёплые ботинки.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-056",
+    "word": "sailing",
+    "partOfSpeech": "noun",
+    "translation": "парусный спорт",
+    "transcription": "/ˈseɪlɪŋ/",
+    "example": "Sailing is less expensive than most people think.",
+    "exampleTranslation": "Парусный спорт обходится дешевле, чем думает большинство людей.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-057",
+    "word": "horse riding",
+    "partOfSpeech": "noun",
+    "translation": "верховая езда",
+    "transcription": "/ˈhɔːs ˌraɪdɪŋ/",
+    "example": "Horse riding helps some children to overcome their fears.",
+    "exampleTranslation": "Верховая езда помогает некоторым детям преодолеть свои страхи.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-058",
+    "word": "yoga",
+    "partOfSpeech": "noun",
+    "translation": "йога",
+    "transcription": "/ˈjəʊɡə/",
+    "example": "Yoga is popular with office workers who have bad backs.",
+    "exampleTranslation": "Йога популярна у офисных работников с больной спиной.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-059",
+    "word": "relaxing",
+    "partOfSpeech": "adjective",
+    "translation": "расслабляющий",
+    "transcription": "/rɪˈlæksɪŋ/",
+    "example": "I find ironing strangely relaxing after a day at the office.",
+    "exampleTranslation": "Как ни странно, после дня в офисе глажка меня расслабляет.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-060",
+    "word": "rewarding",
+    "partOfSpeech": "adjective",
+    "translation": "приносящий удовлетворение",
+    "transcription": "/rɪˈwɔːdɪŋ/",
+    "example": "Teaching someone to read is a deeply rewarding experience.",
+    "exampleTranslation": "Научить кого-то читать — занятие, которое приносит глубокое удовлетворение.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-061",
+    "word": "enjoyable",
+    "partOfSpeech": "adjective",
+    "translation": "приятный, доставляющий удовольствие",
+    "transcription": "/ɪnˈdʒɔɪəbl/",
+    "example": "Exercise is more enjoyable when you do it with friends.",
+    "exampleTranslation": "Заниматься спортом приятнее в компании друзей.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-062",
+    "word": "time-consuming",
+    "partOfSpeech": "adjective",
+    "translation": "отнимающий много времени",
+    "transcription": "/ˈtaɪm kənˌsjuːmɪŋ/",
+    "example": "Building model ships is a slow and time-consuming hobby.",
+    "exampleTranslation": "Собирать модели кораблей — хобби медленное и отнимающее много времени.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-063",
+    "word": "challenging",
+    "partOfSpeech": "adjective",
+    "translation": "трудный, но интересный",
+    "transcription": "/ˈtʃælɪndʒɪŋ/",
+    "example": "She chose the most challenging route up the mountain.",
+    "exampleTranslation": "Она выбрала самый трудный маршрут на вершину горы.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-064",
+    "word": "absorbing",
+    "partOfSpeech": "adjective",
+    "translation": "увлекательный",
+    "transcription": "/əbˈzɔːbɪŋ/",
+    "example": "The game is so absorbing that hours pass unnoticed.",
+    "exampleTranslation": "Игра так увлекает, что часы пролетают незаметно для всех.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-065",
+    "word": "get into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "увлечься",
+    "transcription": "/ɡet ˈɪntə/",
+    "example": "How did you get into making your own cheese?",
+    "exampleTranslation": "Как вы увлеклись изготовлением собственного сыра?",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-066",
+    "word": "go in for",
+    "partOfSpeech": "phrasal verb",
+    "translation": "увлекаться, заниматься",
+    "transcription": "/ɡəʊ ɪn fɔː/",
+    "example": "I do not go in for sport, but I love dancing.",
+    "exampleTranslation": "Спортом я не увлекаюсь, зато обожаю танцевать.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-067",
+    "word": "keep on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "продолжать",
+    "transcription": "/kiːp ɒn/",
+    "example": "If you keep on practising, the pain in your fingers will stop.",
+    "exampleTranslation": "Если продолжишь заниматься, боль в пальцах пройдёт.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-068",
+    "word": "take part in",
+    "partOfSpeech": "phrase",
+    "translation": "участвовать в",
+    "transcription": "/teɪk pɑːt ɪn/",
+    "example": "Over two hundred runners will take part in the race.",
+    "exampleTranslation": "В забеге примут участие более двухсот бегунов.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-069",
+    "word": "be into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть увлечённым чем-либо",
+    "transcription": "/bi ˈɪntə/",
+    "example": "My colleague is into old maps and spends a fortune on them.",
+    "exampleTranslation": "Мой коллега увлекается старинными картами и тратит на них целое состояние.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-070",
+    "word": "be good at",
+    "partOfSpeech": "phrase",
+    "translation": "хорошо уметь",
+    "transcription": "/bi ɡʊd ət/",
+    "example": "You do not have to be good at singing to enjoy it.",
+    "exampleTranslation": "Чтобы получать удовольствие от пения, необязательно хорошо петь.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-071",
+    "word": "pick up a skill",
+    "partOfSpeech": "phrase",
+    "translation": "приобрести навык",
+    "transcription": "/pɪk ʌp ə skɪl/",
+    "example": "You can pick up a skill surprisingly fast from online videos.",
+    "exampleTranslation": "По видео в интернете можно на удивление быстро освоить новый навык.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-072",
+    "word": "broaden the mind",
+    "partOfSpeech": "phrase",
+    "translation": "расширять кругозор",
+    "transcription": "/ˈbrɔːdn ðə maɪnd/",
+    "example": "Good conversations broaden the mind as much as books do.",
+    "exampleTranslation": "Хорошие беседы расширяют кругозор не хуже книг.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-073",
+    "word": "expand one's knowledge",
+    "partOfSpeech": "phrase",
+    "translation": "расширять знания",
+    "transcription": "/ɪkˈspænd wʌnz ˈnɒlɪdʒ/",
+    "example": "He visits museums to expand his knowledge of local history.",
+    "exampleTranslation": "Он ходит по музеям, чтобы больше узнать об истории края.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-074",
+    "word": "improve one's skills",
+    "partOfSpeech": "phrase",
+    "translation": "совершенствовать навыки",
+    "transcription": "/ɪmˈpruːv wʌnz skɪlz/",
+    "example": "She plays with stronger opponents to improve her skills.",
+    "exampleTranslation": "Чтобы совершенствовать свои навыки, она играет с более сильными соперниками.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-075",
+    "word": "curiosity",
+    "partOfSpeech": "noun",
+    "translation": "любознательность",
+    "transcription": "/ˌkjʊəriˈɒsəti/",
+    "example": "Curiosity is more useful than talent when you learn alone.",
+    "exampleTranslation": "Когда учишься самостоятельно, любознательность полезнее таланта.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-076",
+    "word": "open-minded",
+    "partOfSpeech": "adjective",
+    "translation": "открытый новому",
+    "transcription": "/ˌəʊpən ˈmaɪndɪd/",
+    "example": "Travelling with strangers has made me much more open-minded.",
+    "exampleTranslation": "Путешествия с незнакомыми людьми сделали меня гораздо более открытым ко всему новому.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-077",
+    "word": "sociable",
+    "partOfSpeech": "adjective",
+    "translation": "общительный",
+    "transcription": "/ˈsəʊʃəbl/",
+    "example": "Golf attracts sociable people who enjoy long conversations.",
+    "exampleTranslation": "Гольф привлекает общительных людей, которые любят долгие разговоры.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-078",
+    "word": "like-minded people",
+    "partOfSpeech": "noun",
+    "translation": "единомышленники",
+    "transcription": "/ˌlaɪk ˌmaɪndɪd ˈpiːpl/",
+    "example": "Online groups make it easy to find like-minded people.",
+    "exampleTranslation": "В онлайн-сообществах легко найти единомышленников по любому увлечению.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-079",
+    "word": "outlet",
+    "partOfSpeech": "noun",
+    "translation": "отдушина, способ выплеснуть эмоции",
+    "transcription": "/ˈaʊtlet/",
+    "example": "Boxing gave the angry teenager a healthy outlet.",
+    "exampleTranslation": "Бокс стал для озлобленного подростка здоровым способом выплеснуть эмоции.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-080",
+    "word": "let off steam",
+    "partOfSpeech": "phrase",
+    "translation": "выпустить пар",
+    "transcription": "/let ɒf stiːm/",
+    "example": "Children need space to run around and let off steam.",
+    "exampleTranslation": "Детям нужно место, чтобы побегать и выпустить пар.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-081",
+    "word": "recharge one's batteries",
+    "partOfSpeech": "phrase",
+    "translation": "восстановить силы",
+    "transcription": "/ˌriːˈtʃɑːdʒ wʌnz ˈbætəriz/",
+    "example": "A quiet weekend is enough to recharge my batteries.",
+    "exampleTranslation": "Чтобы восстановить силы, мне хватает тихих выходных.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-082",
+    "word": "take one's mind off",
+    "partOfSpeech": "phrase",
+    "translation": "отвлечь от",
+    "transcription": "/teɪk wʌnz maɪnd ɒf/",
+    "example": "Cooking helps to take my mind off problems at work.",
+    "exampleTranslation": "Готовка помогает мне отвлечься от проблем на работе.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-083",
+    "word": "kill time",
+    "partOfSpeech": "phrase",
+    "translation": "убить время",
+    "transcription": "/kɪl taɪm/",
+    "example": "We played cards to kill time at the airport.",
+    "exampleTranslation": "Чтобы убить время в аэропорту, мы играли в карты.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-084",
+    "word": "couch potato",
+    "partOfSpeech": "noun",
+    "translation": "лежебока, домосед у телевизора",
+    "transcription": "/ˈkaʊtʃ pəˌteɪtəʊ/",
+    "example": "He was a couch potato until his doctor frightened him.",
+    "exampleTranslation": "Он был лежебокой, пока его не напугал врач.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-085",
+    "word": "night owl",
+    "partOfSpeech": "noun",
+    "translation": "«сова», полуночник",
+    "transcription": "/ˈnaɪt aʊl/",
+    "example": "As a night owl, she writes best after midnight.",
+    "exampleTranslation": "Она «сова», и лучше всего ей пишется после полуночи.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-086",
+    "word": "early riser",
+    "partOfSpeech": "noun",
+    "translation": "ранняя пташка",
+    "transcription": "/ˌɜːli ˈraɪzə/",
+    "example": "You have to be an early riser to go fishing.",
+    "exampleTranslation": "Чтобы ходить на рыбалку, нужно уметь рано вставать.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-087",
+    "word": "daily routine",
+    "partOfSpeech": "noun",
+    "translation": "распорядок дня",
+    "transcription": "/ˌdeɪli ruːˈtiːn/",
+    "example": "Ten minutes of drawing is now part of my daily routine.",
+    "exampleTranslation": "Десять минут рисования теперь часть моего распорядка дня.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-088",
+    "word": "healthy balance",
+    "partOfSpeech": "noun",
+    "translation": "здоровое равновесие",
+    "transcription": "/ˌhelθi ˈbæləns/",
+    "example": "Try to find a healthy balance between screens and fresh air.",
+    "exampleTranslation": "Постарайтесь найти здоровое равновесие между экранами и свежим воздухом.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-089",
+    "word": "life skills",
+    "partOfSpeech": "noun",
+    "translation": "полезные в жизни навыки",
+    "transcription": "/ˈlaɪf skɪlz/",
+    "example": "Scouts learn useful life skills such as cooking and sewing.",
+    "exampleTranslation": "Скауты осваивают полезные в жизни навыки: например, готовить и шить.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-090",
+    "word": "soft skills",
+    "partOfSpeech": "noun",
+    "translation": "гибкие навыки (общение, организация)",
+    "transcription": "/ˈsɒft skɪlz/",
+    "example": "Drama groups develop soft skills that employers look for.",
+    "exampleTranslation": "Театральные кружки развивают навыки общения, которые ценят работодатели.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-091",
+    "word": "online course",
+    "partOfSpeech": "noun",
+    "translation": "онлайн-курс",
+    "transcription": "/ˌɒnlaɪn ˈkɔːs/",
+    "example": "Only one student in ten finishes an online course.",
+    "exampleTranslation": "Лишь каждый десятый студент проходит онлайн-курс до конца.",
+    "level": "B1"
+  },
+  {
+    "id": "hobbies-092",
+    "word": "self-taught",
+    "partOfSpeech": "adjective",
+    "translation": "выучившийся самостоятельно",
+    "transcription": "/ˌself ˈtɔːt/",
+    "example": "The band's drummer is self-taught and cannot read music.",
+    "exampleTranslation": "Барабанщик группы — самоучка и не знает нот.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-093",
+    "word": "mentor",
+    "partOfSpeech": "noun",
+    "translation": "наставник",
+    "transcription": "/ˈmentɔː/",
+    "example": "Finding a mentor helped him more than any textbook.",
+    "exampleTranslation": "Наставник помог ему больше, чем любой учебник.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-094",
+    "word": "bucket list",
+    "partOfSpeech": "noun",
+    "translation": "список дел, которые хочется успеть в жизни",
+    "transcription": "/ˈbʌkɪt lɪst/",
+    "example": "Learning to surf is at the top of my bucket list.",
+    "exampleTranslation": "Научиться сёрфингу — первый пункт в списке того, что я хочу успеть в жизни.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-095",
+    "word": "New Year's resolution",
+    "partOfSpeech": "noun",
+    "translation": "новогоднее обещание себе",
+    "transcription": "/ˌnjuː jɪəz ˌrezəˈluːʃn/",
+    "example": "My New Year's resolution lasted until the second week of January.",
+    "exampleTranslation": "Моего новогоднего обещания хватило до второй недели января.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-096",
+    "word": "competitive spirit",
+    "partOfSpeech": "noun",
+    "translation": "дух соперничества",
+    "transcription": "/kəmˌpetətɪv ˈspɪrɪt/",
+    "example": "His competitive spirit makes even card games stressful.",
+    "exampleTranslation": "Из-за его духа соперничества даже игра в карты становится нервной.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-097",
+    "word": "physical challenge",
+    "partOfSpeech": "noun",
+    "translation": "испытание для тела",
+    "transcription": "/ˌfɪzɪkl ˈtʃælɪndʒ/",
+    "example": "Crossing the lake was a serious physical challenge.",
+    "exampleTranslation": "Переплыть это озеро стало серьёзным физическим испытанием для всех.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-098",
+    "word": "enthusiast",
+    "partOfSpeech": "noun",
+    "translation": "любитель, энтузиаст",
+    "transcription": "/ɪnˈθjuːziæst/",
+    "example": "Every railway enthusiast in the country knows this station.",
+    "exampleTranslation": "Эту станцию знает каждый любитель железных дорог в стране.",
+    "level": "C1"
+  },
+  {
+    "id": "hobbies-099",
+    "word": "unwilling",
+    "partOfSpeech": "adjective",
+    "translation": "не желающий",
+    "transcription": "/ʌnˈwɪlɪŋ/",
+    "example": "Many adults are unwilling to look foolish while learning.",
+    "exampleTranslation": "Многие взрослые не хотят выглядеть глупо, пока учатся.",
+    "level": "B2"
+  },
+  {
+    "id": "hobbies-100",
+    "word": "fulfilment",
+    "partOfSpeech": "noun",
+    "translation": "удовлетворение, самореализация",
+    "transcription": "/fʊlˈfɪlmənt/",
+    "example": "Voluntary work can bring more fulfilment than a hobby.",
+    "exampleTranslation": "Волонтёрство может приносить больше удовлетворения, чем хобби.",
+    "level": "C1"
+  }
+]

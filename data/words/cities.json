@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "cities-001",
+    "word": "urbanisation",
+    "partOfSpeech": "noun",
+    "translation": "урбанизация",
+    "transcription": "/ˌɜːbənaɪˈzeɪʃn/",
+    "example": "Rapid urbanisation has swallowed the farmland around the capital.",
+    "exampleTranslation": "Стремительная урбанизация поглотила сельские земли вокруг столицы.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-002",
+    "word": "urban sprawl",
+    "partOfSpeech": "noun",
+    "translation": "разрастание города",
+    "transcription": "/ˌɜːbən ˈsprɔːl/",
+    "example": "Urban sprawl forces people to drive further to work each year.",
+    "exampleTranslation": "Из-за разрастания города людям с каждым годом приходится ездить на работу всё дальше.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-003",
+    "word": "rural area",
+    "partOfSpeech": "noun",
+    "translation": "сельская местность",
+    "transcription": "/ˈrʊərəl ˌeəriə/",
+    "example": "Broadband is still very slow in almost every rural area.",
+    "exampleTranslation": "Почти во всех сельских районах интернет по-прежнему очень медленный.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-004",
+    "word": "city dweller",
+    "partOfSpeech": "noun",
+    "translation": "горожанин",
+    "transcription": "/ˈsɪti ˌdwelə/",
+    "example": "The average city dweller has little contact with nature.",
+    "exampleTranslation": "Среднестатистический горожанин мало соприкасается с природой в повседневной жизни.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-005",
+    "word": "metropolis",
+    "partOfSpeech": "noun",
+    "translation": "мегаполис",
+    "transcription": "/məˈtrɒpəlɪs/",
+    "example": "The fishing village has grown into a noisy metropolis.",
+    "exampleTranslation": "Рыбацкая деревня превратилась в шумный мегаполис за сорок лет.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-006",
+    "word": "suburb",
+    "partOfSpeech": "noun",
+    "translation": "пригород",
+    "transcription": "/ˈsʌbɜːb/",
+    "example": "They moved to a quiet suburb when their son was born.",
+    "exampleTranslation": "Когда у них родился сын, они переехали в тихий пригород.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-007",
+    "word": "outskirts",
+    "partOfSpeech": "noun",
+    "translation": "окраина",
+    "transcription": "/ˈaʊtskɜːts/",
+    "example": "A new hospital is being built on the outskirts of the city.",
+    "exampleTranslation": "На окраине города строят новую больницу.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-008",
+    "word": "city centre",
+    "partOfSpeech": "noun",
+    "translation": "центр города",
+    "transcription": "/ˌsɪti ˈsentə/",
+    "example": "Parking in the city centre is both difficult and expensive.",
+    "exampleTranslation": "Парковаться в центре города и трудно, и дорого.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-009",
+    "word": "inner city",
+    "partOfSpeech": "noun",
+    "translation": "бедные центральные районы города",
+    "transcription": "/ˌɪnə ˈsɪti/",
+    "example": "The charity runs football clubs for children in the inner city.",
+    "exampleTranslation": "Благотворительная организация проводит футбольные кружки для детей из бедных центральных районов.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-010",
+    "word": "residential area",
+    "partOfSpeech": "noun",
+    "translation": "жилой район",
+    "transcription": "/ˌrezɪˈdenʃl ˌeəriə/",
+    "example": "Lorries are not allowed to drive through this residential area.",
+    "exampleTranslation": "Грузовикам запрещено проезжать через этот жилой район.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-011",
+    "word": "overpopulation",
+    "partOfSpeech": "noun",
+    "translation": "перенаселённость",
+    "transcription": "/ˌəʊvəˌpɒpjuˈleɪʃn/",
+    "example": "Overpopulation puts pressure on housing, schools and hospitals.",
+    "exampleTranslation": "Перенаселённость создаёт нагрузку на жильё, школы и больницы города.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-012",
+    "word": "densely populated",
+    "partOfSpeech": "adjective",
+    "translation": "густонаселённый",
+    "transcription": "/ˌdensli ˈpɒpjuleɪtɪd/",
+    "example": "Hong Kong is one of the most densely populated places on Earth.",
+    "exampleTranslation": "Гонконг — одно из самых густонаселённых мест на Земле.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-013",
+    "word": "overcrowding",
+    "partOfSpeech": "noun",
+    "translation": "переполненность, теснота",
+    "transcription": "/ˌəʊvəˈkraʊdɪŋ/",
+    "example": "Overcrowding on the island has driven up the price of land.",
+    "exampleTranslation": "Из-за перенаселённости острова цены на землю выросли.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-014",
+    "word": "housing shortage",
+    "partOfSpeech": "noun",
+    "translation": "нехватка жилья",
+    "transcription": "/ˈhaʊzɪŋ ˌʃɔːtɪdʒ/",
+    "example": "The housing shortage means that many families share a single flat.",
+    "exampleTranslation": "Из-за нехватки жилья многие семьи делят одну квартиру.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-015",
+    "word": "affordable housing",
+    "partOfSpeech": "noun",
+    "translation": "доступное жильё",
+    "transcription": "/əˌfɔːdəbl ˈhaʊzɪŋ/",
+    "example": "Nurses and teachers struggle to find affordable housing in London.",
+    "exampleTranslation": "Медсёстрам и учителям трудно найти доступное жильё в Лондоне.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-016",
+    "word": "slum",
+    "partOfSpeech": "noun",
+    "translation": "трущобы",
+    "transcription": "/slʌm/",
+    "example": "The slum has no running water or proper streets.",
+    "exampleTranslation": "В этих трущобах нет ни водопровода, ни нормальных улиц.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-017",
+    "word": "high-rise building",
+    "partOfSpeech": "noun",
+    "translation": "высотное здание",
+    "transcription": "/ˌhaɪ raɪz ˈbɪldɪŋ/",
+    "example": "They live on the twentieth floor of a high-rise building.",
+    "exampleTranslation": "Они живут на двадцатом этаже высотного здания.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-018",
+    "word": "skyscraper",
+    "partOfSpeech": "noun",
+    "translation": "небоскрёб",
+    "transcription": "/ˈskaɪskreɪpə/",
+    "example": "The skyscraper casts a long shadow over the old church.",
+    "exampleTranslation": "Небоскрёб отбрасывает длинную тень на старую церковь.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-019",
+    "word": "block of flats",
+    "partOfSpeech": "noun",
+    "translation": "многоквартирный дом",
+    "transcription": "/ˌblɒk əv ˈflæts/",
+    "example": "Our block of flats was built in the early sixties.",
+    "exampleTranslation": "Наш многоквартирный дом построили в начале шестидесятых годов.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-020",
+    "word": "green space",
+    "partOfSpeech": "noun",
+    "translation": "зелёная зона",
+    "transcription": "/ˌɡriːn ˈspeɪs/",
+    "example": "Planners want every home to be within walking distance of green space.",
+    "exampleTranslation": "Проектировщики хотят, чтобы от каждого дома можно было дойти пешком до зелёной зоны.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-021",
+    "word": "town planning",
+    "partOfSpeech": "noun",
+    "translation": "градостроительство",
+    "transcription": "/ˌtaʊn ˈplænɪŋ/",
+    "example": "Poor town planning left the estate without a single shop.",
+    "exampleTranslation": "Из-за плохой планировки в жилом районе нет ни одного магазина.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-022",
+    "word": "urban regeneration",
+    "partOfSpeech": "noun",
+    "translation": "обновление городской среды",
+    "transcription": "/ˌɜːbən rɪˌdʒenəˈreɪʃn/",
+    "example": "Urban regeneration has turned the empty docks into a lively quarter.",
+    "exampleTranslation": "Обновление городской среды превратило пустые доки в оживлённый квартал.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-023",
+    "word": "gentrification",
+    "partOfSpeech": "noun",
+    "translation": "джентрификация (вытеснение бедных из района)",
+    "transcription": "/ˌdʒentrɪfɪˈkeɪʃn/",
+    "example": "Gentrification has pushed long-term residents out of the neighbourhood.",
+    "exampleTranslation": "Джентрификация вытеснила из района тех, кто жил здесь годами.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-024",
+    "word": "neighbourhood",
+    "partOfSpeech": "noun",
+    "translation": "район, округа",
+    "transcription": "/ˈneɪbəhʊd/",
+    "example": "Everyone in the neighbourhood knows the owner of the bakery.",
+    "exampleTranslation": "Владельца пекарни знают все в округе.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-025",
+    "word": "local community",
+    "partOfSpeech": "noun",
+    "translation": "местное сообщество",
+    "transcription": "/ˌləʊkl kəˈmjuːnəti/",
+    "example": "The local community raised money to save the village pub.",
+    "exampleTranslation": "Местные жители собрали деньги, чтобы спасти деревенский паб.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-026",
+    "word": "local authority",
+    "partOfSpeech": "noun",
+    "translation": "местные власти",
+    "transcription": "/ˌləʊkl ɔːˈθɒrəti/",
+    "example": "Complaints about rubbish should be sent to the local authority.",
+    "exampleTranslation": "Жалобы на мусор следует направлять местным властям.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-027",
+    "word": "amenities",
+    "partOfSpeech": "noun",
+    "translation": "удобства, объекты инфраструктуры",
+    "transcription": "/əˈmiːnətiz/",
+    "example": "The village has basic amenities such as a shop and a clinic.",
+    "exampleTranslation": "В деревне есть всё основное: например, магазин и поликлиника.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-028",
+    "word": "facilities",
+    "partOfSpeech": "noun",
+    "translation": "оборудование, инфраструктура",
+    "transcription": "/fəˈsɪlətiz/",
+    "example": "The park has good sports facilities for people of all ages.",
+    "exampleTranslation": "В парке хорошие спортивные площадки для людей всех возрастов.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-029",
+    "word": "public services",
+    "partOfSpeech": "noun",
+    "translation": "государственные услуги",
+    "transcription": "/ˌpʌblɪk ˈsɜːvɪsɪz/",
+    "example": "Cuts to public services hit the poorest districts hardest.",
+    "exampleTranslation": "Сокращение государственных услуг сильнее всего ударило по беднейшим районам.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-030",
+    "word": "cost of living",
+    "partOfSpeech": "noun",
+    "translation": "стоимость жизни",
+    "transcription": "/ˌkɒst əv ˈlɪvɪŋ/",
+    "example": "The cost of living in the capital keeps rising every year.",
+    "exampleTranslation": "Стоимость жизни в столице растёт с каждым годом.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-031",
+    "word": "standard of living",
+    "partOfSpeech": "noun",
+    "translation": "уровень жизни",
+    "transcription": "/ˌstændəd əv ˈlɪvɪŋ/",
+    "example": "Oil money has raised the standard of living across the country.",
+    "exampleTranslation": "Нефтяные деньги повысили уровень жизни по всей стране.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-032",
+    "word": "quality of life",
+    "partOfSpeech": "noun",
+    "translation": "качество жизни",
+    "transcription": "/ˌkwɒləti əv ˈlaɪf/",
+    "example": "Trees and clean streets improve the quality of life in any town.",
+    "exampleTranslation": "Деревья и чистые улицы повышают качество жизни в любом городе.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-033",
+    "word": "hustle and bustle",
+    "partOfSpeech": "phrase",
+    "translation": "суета, суматоха",
+    "transcription": "/ˌhʌsl ən ˈbʌsl/",
+    "example": "She misses the hustle and bustle of the big city.",
+    "exampleTranslation": "Она скучает по суете и шуму большого города.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-034",
+    "word": "pace of life",
+    "partOfSpeech": "phrase",
+    "translation": "темп жизни",
+    "transcription": "/ˌpeɪs əv ˈlaɪf/",
+    "example": "The pace of life is much slower on the island.",
+    "exampleTranslation": "Темп жизни на острове гораздо медленнее, чем в городе.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-035",
+    "word": "bustling",
+    "partOfSpeech": "adjective",
+    "translation": "оживлённый, шумный",
+    "transcription": "/ˈbʌslɪŋ/",
+    "example": "We wandered through the bustling streets of the old market.",
+    "exampleTranslation": "Мы бродили по оживлённым улицам старого рынка.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-036",
+    "word": "cosmopolitan",
+    "partOfSpeech": "adjective",
+    "translation": "космополитичный, многонациональный",
+    "transcription": "/ˌkɒzməˈpɒlɪtən/",
+    "example": "Toronto is a cosmopolitan city with food from every continent.",
+    "exampleTranslation": "Торонто — многонациональный город, где есть еда со всех континентов.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-037",
+    "word": "run-down",
+    "partOfSpeech": "adjective",
+    "translation": "обветшалый, запущенный",
+    "transcription": "/ˌrʌn ˈdaʊn/",
+    "example": "Artists moved into the run-down houses near the old harbour.",
+    "exampleTranslation": "В обветшалые дома возле старой гавани въехали художники.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-038",
+    "word": "derelict",
+    "partOfSpeech": "adjective",
+    "translation": "заброшенный",
+    "transcription": "/ˈderəlɪkt/",
+    "example": "The derelict cinema is going to be turned into a theatre.",
+    "exampleTranslation": "Заброшенный кинотеатр собираются превратить в театр.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-039",
+    "word": "vibrant",
+    "partOfSpeech": "adjective",
+    "translation": "яркий, полный жизни",
+    "transcription": "/ˈvaɪbrənt/",
+    "example": "The port has become a vibrant district full of music and cafés.",
+    "exampleTranslation": "Порт стал ярким районом, полным музыки и кафе.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-040",
+    "word": "crime rate",
+    "partOfSpeech": "noun",
+    "translation": "уровень преступности",
+    "transcription": "/ˈkraɪm reɪt/",
+    "example": "Better street lighting helped to bring down the crime rate.",
+    "exampleTranslation": "Улучшенное уличное освещение помогло снизить уровень преступности.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-041",
+    "word": "homelessness",
+    "partOfSpeech": "noun",
+    "translation": "бездомность",
+    "transcription": "/ˈhəʊmləsnəs/",
+    "example": "Finland has reduced homelessness by offering people permanent flats.",
+    "exampleTranslation": "Финляндия сократила число бездомных, предоставляя людям постоянное жильё.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-042",
+    "word": "poverty line",
+    "partOfSpeech": "noun",
+    "translation": "черта бедности",
+    "transcription": "/ˈpɒvəti laɪn/",
+    "example": "One family in five lives below the poverty line.",
+    "exampleTranslation": "Каждая пятая семья живёт за чертой бедности.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-043",
+    "word": "vandalism",
+    "partOfSpeech": "noun",
+    "translation": "вандализм",
+    "transcription": "/ˈvændəlɪzəm/",
+    "example": "The council spends thousands every year repairing damage from vandalism.",
+    "exampleTranslation": "Городской совет ежегодно тратит тысячи на устранение последствий вандализма.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-044",
+    "word": "litter",
+    "partOfSpeech": "noun",
+    "translation": "мусор (на улице)",
+    "transcription": "/ˈlɪtə/",
+    "example": "Volunteers collected twenty bags of litter from the river bank.",
+    "exampleTranslation": "Добровольцы собрали на берегу реки двадцать мешков мусора.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-045",
+    "word": "street lighting",
+    "partOfSpeech": "noun",
+    "translation": "уличное освещение",
+    "transcription": "/ˈstriːt ˌlaɪtɪŋ/",
+    "example": "Improved street lighting makes people feel safer at night.",
+    "exampleTranslation": "С улучшенным уличным освещением люди чувствуют себя ночью безопаснее.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-046",
+    "word": "pedestrian zone",
+    "partOfSpeech": "noun",
+    "translation": "пешеходная зона",
+    "transcription": "/pəˈdestriən zəʊn/",
+    "example": "Sales went up after the high street became a pedestrian zone.",
+    "exampleTranslation": "Когда главная улица стала пешеходной зоной, продажи выросли.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-047",
+    "word": "public square",
+    "partOfSpeech": "noun",
+    "translation": "городская площадь",
+    "transcription": "/ˌpʌblɪk ˈskweə/",
+    "example": "An open-air concert was held in the public square.",
+    "exampleTranslation": "На городской площади прошёл концерт под открытым небом.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-048",
+    "word": "landmark",
+    "partOfSpeech": "noun",
+    "translation": "достопримечательность, ориентир",
+    "transcription": "/ˈlændmɑːk/",
+    "example": "The clock tower is the best-known landmark in the town.",
+    "exampleTranslation": "Башня с часами — самая известная достопримечательность города.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-049",
+    "word": "historic building",
+    "partOfSpeech": "noun",
+    "translation": "историческое здание",
+    "transcription": "/hɪˌstɒrɪk ˈbɪldɪŋ/",
+    "example": "Owners need permission to alter a historic building in any way.",
+    "exampleTranslation": "Чтобы хоть как-то изменить историческое здание, владельцам нужно разрешение.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-050",
+    "word": "architecture",
+    "partOfSpeech": "noun",
+    "translation": "архитектура",
+    "transcription": "/ˈɑːkɪtektʃə/",
+    "example": "Visitors come to admire the modern architecture of the opera house.",
+    "exampleTranslation": "Посетители приезжают полюбоваться современной архитектурой оперного театра.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-051",
+    "word": "construction site",
+    "partOfSpeech": "noun",
+    "translation": "стройплощадка",
+    "transcription": "/kənˈstrʌkʃn saɪt/",
+    "example": "Everyone must wear a helmet on the construction site.",
+    "exampleTranslation": "На стройплощадке все обязаны носить защитную каску.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-052",
+    "word": "refurbish",
+    "partOfSpeech": "verb",
+    "translation": "обновлять, отделывать заново",
+    "transcription": "/ˌriːˈfɜːbɪʃ/",
+    "example": "They plan to refurbish the old stadium rather than replace it.",
+    "exampleTranslation": "Старый стадион планируют обновить, а не строить вместо него новый.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-053",
+    "word": "renovate",
+    "partOfSpeech": "verb",
+    "translation": "ремонтировать, реконструировать",
+    "transcription": "/ˈrenəveɪt/",
+    "example": "It cost a fortune to renovate the town hall.",
+    "exampleTranslation": "Реконструкция городской ратуши обошлась в целое состояние.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-054",
+    "word": "property prices",
+    "partOfSpeech": "noun",
+    "translation": "цены на недвижимость",
+    "transcription": "/ˈprɒpəti ˌpraɪsɪz/",
+    "example": "A new railway station usually pushes up property prices nearby.",
+    "exampleTranslation": "Новая железнодорожная станция обычно поднимает цены на недвижимость поблизости.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-055",
+    "word": "landlord",
+    "partOfSpeech": "noun",
+    "translation": "арендодатель",
+    "transcription": "/ˈlændlɔːd/",
+    "example": "The landlord refused to repair the heating for weeks.",
+    "exampleTranslation": "Хозяин квартиры неделями отказывался чинить отопление.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-056",
+    "word": "tenant",
+    "partOfSpeech": "noun",
+    "translation": "арендатор, жилец",
+    "transcription": "/ˈtenənt/",
+    "example": "The previous tenant left the kitchen in a terrible state.",
+    "exampleTranslation": "Прежний жилец оставил кухню в ужасном состоянии.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-057",
+    "word": "rent",
+    "partOfSpeech": "noun",
+    "translation": "арендная плата",
+    "transcription": "/rent/",
+    "example": "More than half of her wages goes on rent.",
+    "exampleTranslation": "Больше половины её зарплаты уходит на аренду жилья.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-058",
+    "word": "mortgage",
+    "partOfSpeech": "noun",
+    "translation": "ипотека",
+    "transcription": "/ˈmɔːɡɪdʒ/",
+    "example": "It took my parents twenty-five years to pay off the mortgage.",
+    "exampleTranslation": "Чтобы выплатить ипотеку, моим родителям понадобилось двадцать пять лет.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-059",
+    "word": "council estate",
+    "partOfSpeech": "noun",
+    "translation": "район социального жилья",
+    "transcription": "/ˈkaʊnsl ɪˌsteɪt/",
+    "example": "He grew up on a council estate in the north of England.",
+    "exampleTranslation": "Он вырос в районе социального жилья на севере Англии.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-060",
+    "word": "spacious",
+    "partOfSpeech": "adjective",
+    "translation": "просторный",
+    "transcription": "/ˈspeɪʃəs/",
+    "example": "Flats outside the centre are cheaper and far more spacious.",
+    "exampleTranslation": "Квартиры за пределами центра дешевле и гораздо просторнее.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-061",
+    "word": "cramped",
+    "partOfSpeech": "adjective",
+    "translation": "тесный",
+    "transcription": "/kræmpt/",
+    "example": "Five students share a cramped flat above the shop.",
+    "exampleTranslation": "Пятеро студентов снимают тесную квартиру над магазином.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-062",
+    "word": "within walking distance",
+    "partOfSpeech": "phrase",
+    "translation": "в пешей доступности",
+    "transcription": "/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/",
+    "example": "All the main shops are within walking distance of our house.",
+    "exampleTranslation": "Все основные магазины в пешей доступности от нашего дома.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-063",
+    "word": "on one's doorstep",
+    "partOfSpeech": "phrase",
+    "translation": "совсем рядом, под боком",
+    "transcription": "/ɒn wʌnz ˈdɔːstep/",
+    "example": "We have a beautiful park right on our doorstep.",
+    "exampleTranslation": "У нас прямо под боком есть красивый парк.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-064",
+    "word": "peace and quiet",
+    "partOfSpeech": "phrase",
+    "translation": "тишина и покой",
+    "transcription": "/ˌpiːs ən ˈkwaɪət/",
+    "example": "Many people move to the countryside for some peace and quiet.",
+    "exampleTranslation": "Многие переезжают за город ради тишины и покоя.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-065",
+    "word": "isolated",
+    "partOfSpeech": "adjective",
+    "translation": "изолированный, отдалённый",
+    "transcription": "/ˈaɪsəleɪtɪd/",
+    "example": "Snow can leave the most isolated villages cut off for days.",
+    "exampleTranslation": "Из-за снега самые отдалённые деревни могут быть отрезаны от мира на несколько дней.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-066",
+    "word": "rural-urban migration",
+    "partOfSpeech": "noun",
+    "translation": "миграция из села в город",
+    "transcription": "/ˌrʊərəl ˌɜːbən maɪˈɡreɪʃn/",
+    "example": "Rural-urban migration has left many villages without young people.",
+    "exampleTranslation": "Из-за миграции в города во многих деревнях не осталось молодёжи.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-067",
+    "word": "influx",
+    "partOfSpeech": "noun",
+    "translation": "наплыв, приток",
+    "transcription": "/ˈɪnflʌks/",
+    "example": "The summer influx of workers doubles the size of the town.",
+    "exampleTranslation": "Летний наплыв рабочих удваивает население города.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-068",
+    "word": "settle down",
+    "partOfSpeech": "phrasal verb",
+    "translation": "осесть, обосноваться",
+    "transcription": "/ˈsetl daʊn/",
+    "example": "After years abroad they decided to settle down in Leeds.",
+    "exampleTranslation": "После нескольких лет за границей они решили обосноваться в Лидсе.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-069",
+    "word": "waste collection",
+    "partOfSpeech": "noun",
+    "translation": "вывоз мусора",
+    "transcription": "/ˈweɪst kəˌlekʃn/",
+    "example": "Waste collection in our district takes place every Thursday.",
+    "exampleTranslation": "Мусор в нашем районе вывозят каждый четверг утром.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-070",
+    "word": "water supply",
+    "partOfSpeech": "noun",
+    "translation": "водоснабжение",
+    "transcription": "/ˈwɔːtə səˌplaɪ/",
+    "example": "The earthquake cut off the water supply to half the city.",
+    "exampleTranslation": "Землетрясение оставило половину города без воды.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-071",
+    "word": "sanitary conditions",
+    "partOfSpeech": "noun",
+    "translation": "санитарные условия",
+    "transcription": "/ˌsænətri kənˈdɪʃnz/",
+    "example": "Poor sanitary conditions helped the disease to spread quickly.",
+    "exampleTranslation": "Плохие санитарные условия способствовали быстрому распространению болезни.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-072",
+    "word": "smart city",
+    "partOfSpeech": "noun",
+    "translation": "умный город",
+    "transcription": "/ˌsmɑːt ˈsɪti/",
+    "example": "In a smart city, sensors tell drivers where to park.",
+    "exampleTranslation": "В умном городе датчики подсказывают водителям, где припарковаться.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-073",
+    "word": "urban planner",
+    "partOfSpeech": "noun",
+    "translation": "градостроитель",
+    "transcription": "/ˌɜːbən ˈplænə/",
+    "example": "An urban planner has to think decades ahead.",
+    "exampleTranslation": "Градостроителю всегда приходится думать на десятилетия вперёд.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-074",
+    "word": "mixed-use development",
+    "partOfSpeech": "noun",
+    "translation": "многофункциональная застройка",
+    "transcription": "/ˌmɪkst juːs dɪˈveləpmənt/",
+    "example": "The mixed-use development combines offices, flats and a small school.",
+    "exampleTranslation": "Многофункциональный комплекс объединяет офисы, квартиры и небольшую школу.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-075",
+    "word": "low-income",
+    "partOfSpeech": "adjective",
+    "translation": "малообеспеченный",
+    "transcription": "/ˌləʊ ˈɪnkʌm/",
+    "example": "The scheme offers cheaper heating to low-income households.",
+    "exampleTranslation": "По этой программе малообеспеченные семьи платят за отопление меньше.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-076",
+    "word": "social isolation",
+    "partOfSpeech": "noun",
+    "translation": "социальная изоляция",
+    "transcription": "/ˌsəʊʃl ˌaɪsəˈleɪʃn/",
+    "example": "Social isolation is surprisingly common among young people in big cities.",
+    "exampleTranslation": "Социальная изоляция на удивление распространена среди молодёжи в больших городах.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-077",
+    "word": "sense of community",
+    "partOfSpeech": "phrase",
+    "translation": "чувство общности",
+    "transcription": "/ˌsens əv kəˈmjuːnəti/",
+    "example": "Street parties help to create a sense of community.",
+    "exampleTranslation": "Уличные праздники помогают жителям почувствовать себя единым сообществом.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-078",
+    "word": "community centre",
+    "partOfSpeech": "noun",
+    "translation": "общественный центр",
+    "transcription": "/kəˈmjuːnəti ˌsentə/",
+    "example": "Free art classes are held at the community centre on Mondays.",
+    "exampleTranslation": "По понедельникам в общественном центре проходят бесплатные уроки рисования.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-079",
+    "word": "neighbourhood watch",
+    "partOfSpeech": "noun",
+    "translation": "соседский дозор",
+    "transcription": "/ˌneɪbəhʊd ˈwɒtʃ/",
+    "example": "The neighbourhood watch meets once a month to discuss local crime.",
+    "exampleTranslation": "Соседский дозор собирается раз в месяц и обсуждает преступность в районе.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-080",
+    "word": "planning permission",
+    "partOfSpeech": "noun",
+    "translation": "разрешение на строительство",
+    "transcription": "/ˈplænɪŋ pəˌmɪʃn/",
+    "example": "They were refused planning permission for a larger garage.",
+    "exampleTranslation": "Им отказали в разрешении на строительство гаража побольше.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-081",
+    "word": "industrial zone",
+    "partOfSpeech": "noun",
+    "translation": "промышленная зона",
+    "transcription": "/ɪnˌdʌstriəl ˈzəʊn/",
+    "example": "The wind carries smoke from the industrial zone towards the houses.",
+    "exampleTranslation": "Ветер несёт дым из промышленной зоны в сторону домов.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-082",
+    "word": "shanty town",
+    "partOfSpeech": "noun",
+    "translation": "посёлок из лачуг",
+    "transcription": "/ˈʃænti taʊn/",
+    "example": "Families in the shanty town built their homes from scrap metal.",
+    "exampleTranslation": "Семьи в посёлке построили свои лачуги из металлолома.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-083",
+    "word": "hub",
+    "partOfSpeech": "noun",
+    "translation": "центр, узел",
+    "transcription": "/hʌb/",
+    "example": "The old warehouse is now a hub for young designers.",
+    "exampleTranslation": "Старый склад теперь стал центром притяжения молодых дизайнеров.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-084",
+    "word": "thriving",
+    "partOfSpeech": "adjective",
+    "translation": "процветающий",
+    "transcription": "/ˈθraɪvɪŋ/",
+    "example": "The town has a thriving arts scene and three theatres.",
+    "exampleTranslation": "В городе процветает искусство и работают три театра.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-085",
+    "word": "urban area",
+    "partOfSpeech": "noun",
+    "translation": "городская территория",
+    "transcription": "/ˈɜːbən ˌeəriə/",
+    "example": "Temperatures in an urban area are higher than in nearby fields.",
+    "exampleTranslation": "Температура на городской территории выше, чем на соседних полях.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-086",
+    "word": "rooftop garden",
+    "partOfSpeech": "noun",
+    "translation": "сад на крыше",
+    "transcription": "/ˌruːftɒp ˈɡɑːdn/",
+    "example": "The office workers grow tomatoes in their rooftop garden.",
+    "exampleTranslation": "Сотрудники офиса выращивают помидоры в саду на крыше.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-087",
+    "word": "playground",
+    "partOfSpeech": "noun",
+    "translation": "детская площадка",
+    "transcription": "/ˈpleɪɡraʊnd/",
+    "example": "The new playground was designed with the help of local children.",
+    "exampleTranslation": "Новую детскую площадку спроектировали с помощью местных детей.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-088",
+    "word": "leisure centre",
+    "partOfSpeech": "noun",
+    "translation": "спортивно-развлекательный центр",
+    "transcription": "/ˈleʒə ˌsentə/",
+    "example": "The leisure centre has a pool, a gym and two courts.",
+    "exampleTranslation": "В спортивно-развлекательном центре есть бассейн, тренажёрный зал и два корта.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-089",
+    "word": "high street",
+    "partOfSpeech": "noun",
+    "translation": "главная торговая улица",
+    "transcription": "/ˈhaɪ striːt/",
+    "example": "Several banks on the high street have closed recently.",
+    "exampleTranslation": "Недавно на главной улице закрылось несколько банков.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-090",
+    "word": "quaint",
+    "partOfSpeech": "adjective",
+    "translation": "причудливо-старомодный, живописный",
+    "transcription": "/kweɪnt/",
+    "example": "Tourists love the quaint cottages around the village green.",
+    "exampleTranslation": "Туристам нравятся старомодные домики вокруг деревенской лужайки.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-091",
+    "word": "picturesque",
+    "partOfSpeech": "adjective",
+    "translation": "живописный",
+    "transcription": "/ˌpɪktʃəˈresk/",
+    "example": "The picturesque town has hardly changed since the Middle Ages.",
+    "exampleTranslation": "Живописный городок почти не изменился со времён Средневековья.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-092",
+    "word": "urban decay",
+    "partOfSpeech": "noun",
+    "translation": "упадок городских районов",
+    "transcription": "/ˌɜːbən dɪˈkeɪ/",
+    "example": "Broken windows and empty shops are signs of urban decay.",
+    "exampleTranslation": "Разбитые окна и пустые магазины — признаки упадка района.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-093",
+    "word": "evict",
+    "partOfSpeech": "verb",
+    "translation": "выселять",
+    "transcription": "/ɪˈvɪkt/",
+    "example": "The owner cannot evict a family without a court order.",
+    "exampleTranslation": "Владелец не может выселить семью без решения суда.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-094",
+    "word": "inhabitant",
+    "partOfSpeech": "noun",
+    "translation": "житель",
+    "transcription": "/ɪnˈhæbɪtənt/",
+    "example": "The oldest inhabitant of the village is a hundred and two.",
+    "exampleTranslation": "Самому старому жителю деревни сто два года.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-095",
+    "word": "population density",
+    "partOfSpeech": "noun",
+    "translation": "плотность населения",
+    "transcription": "/ˌpɒpjuˈleɪʃn ˌdensəti/",
+    "example": "Population density is lowest in the mountains of the north.",
+    "exampleTranslation": "Самая низкая плотность населения — в горах на севере.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-096",
+    "word": "satellite town",
+    "partOfSpeech": "noun",
+    "translation": "город-спутник",
+    "transcription": "/ˈsætəlaɪt taʊn/",
+    "example": "Many commuters live in a satellite town and work in the capital.",
+    "exampleTranslation": "Многие живут в городе-спутнике, а работают в столице.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-097",
+    "word": "green belt",
+    "partOfSpeech": "noun",
+    "translation": "зелёный пояс (города)",
+    "transcription": "/ˈɡriːn belt/",
+    "example": "Building houses on the green belt is strictly controlled.",
+    "exampleTranslation": "Строительство домов в зелёном поясе города строго контролируется.",
+    "level": "C1"
+  },
+  {
+    "id": "cities-098",
+    "word": "infrastructure",
+    "partOfSpeech": "noun",
+    "translation": "инфраструктура",
+    "transcription": "/ˈɪnfrəstrʌktʃə/",
+    "example": "The city's ageing infrastructure cannot cope with so many people.",
+    "exampleTranslation": "Стареющая инфраструктура города не справляется с таким количеством людей.",
+    "level": "B2"
+  },
+  {
+    "id": "cities-099",
+    "word": "lively",
+    "partOfSpeech": "adjective",
+    "translation": "оживлённый",
+    "transcription": "/ˈlaɪvli/",
+    "example": "The harbour is lively even on cold winter evenings.",
+    "exampleTranslation": "Набережная оживлённая даже холодными зимними вечерами.",
+    "level": "B1"
+  },
+  {
+    "id": "cities-100",
+    "word": "liveable",
+    "partOfSpeech": "adjective",
+    "translation": "пригодный для жизни, комфортный",
+    "transcription": "/ˈlɪvəbl/",
+    "example": "Vienna is often named the most liveable city in the world.",
+    "exampleTranslation": "Вену часто называют самым комфортным для жизни городом мира.",
+    "level": "C1"
+  }
+]

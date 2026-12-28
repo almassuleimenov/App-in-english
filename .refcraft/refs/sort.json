@@ -1,0 +1,708 @@
+{
+ "tokens": {
+  "url": "https://sort.to/?ref=minimal.gallery",
+  "title": "Sort — Your distraction-free reader",
+  "viewport": "1280x900",
+  "pageHeight": 4502,
+  "generator": null,
+  "previewImage": "/__l5e/assets-v1/a3f4447c-f68c-45dc-ad86-c7b56d406950/hero-poster.jpg",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#e6cd6d",
+     2491
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#ffffff",
+     56
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {
+   "--radius": ".5rem",
+   "--background": "lab(100% 0 0)",
+   "--foreground": "lab(5.2637% .388026 .736707)",
+   "--card": "lab(96.5148% .500023 .995004)",
+   "--card-foreground": "lab(5.2637% .388026 .736707)",
+   "--popover": "lab(100% 0 0)",
+   "--popover-foreground": "lab(5.2637% .388026 .736707)",
+   "--primary": "lab(5.2637% .388026 .736707)",
+   "--primary-foreground": "lab(100% 0 0)",
+   "--secondary": "lab(95.3548% .500023 .995028)",
+   "--secondary-foreground": "lab(5.2637% .388026 .736707)",
+   "--muted": "lab(95.3548% .500023 .995028)",
+   "--muted-foreground": "lab(41.9909% .841945 1.66371)",
+   "--accent": "lab(95.3548% .500023 .995028)",
+   "--accent-foreground": "lab(5.2637% .388026 .736707)",
+   "--destructive": "lab(48.4493% 77.4328 61.5452)",
+   "--destructive-foreground": "lab(98.1434% -.369519 -1.05966)",
+   "--border": "lab(90.7148% .500143 .995076)",
+   "--input": "lab(90.7148% .500143 .995076)",
+   "--ring": "lab(65.1911% .838429 1.66147)",
+   "--chart-1": "lab(57.1026% 64.2584 89.8886)",
+   "--chart-2": "lab(55.0223% -41.0774 -3.90277)",
+   "--chart-3": "lab(30.372% -13.1853 -18.7887)",
+   "--chart-4": "lab(80.1641% 16.6016 99.2089)",
+   "--chart-5": "lab(72.7183% 31.8672 97.9407)",
+   "--sidebar": "lab(98.1434% -.369519 -1.05966)",
+   "--sidebar-foreground": "lab(1.76974% 1.32743 -9.28855)",
+   "--sidebar-primary": "lab(7.78673% 1.82345 -15.0537)",
+   "--sidebar-primary-foreground": "lab(98.1434% -.369519 -1.05966)",
+   "--sidebar-accent": "lab(96.286% -.852436 -2.46847)",
+   "--sidebar-accent-foreground": "lab(7.78673% 1.82345 -15.0537)",
+   "--sidebar-border": "lab(91.7353% -.998765 -4.76968)",
+   "--sidebar-ring": "lab(65.5349% -2.25151 -14.5072)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Your distraction-free reader",
+     "family": "\"STIX Two Text\", ui-serif, Georgia, serif",
+     "weight": "400",
+     "size": "40px",
+     "lineHeight": "48px",
+     "letterSpacing": "-0.1px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "1232px"
+    },
+    "h2": {
+     "sample": "Simple pricing",
+     "family": "\"STIX Two Text\", ui-serif, Georgia, serif",
+     "weight": "400",
+     "size": "40px",
+     "lineHeight": "48px",
+     "letterSpacing": "-0.1px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "400px"
+    },
+    "h3": {
+     "sample": "You choose your sources",
+     "family": "Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "25.6px",
+     "letterSpacing": "-0.32px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "186px"
+    },
+    "body": {
+     "sample": "Available on Web & MacOS – iOS & Android soon",
+     "family": "Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "25.6px",
+     "letterSpacing": "-0.32px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "1232px"
+    },
+    "link": {
+     "sample": "Sort",
+     "family": "Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "-0.32px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "69px"
+    },
+    "button": {
+     "sample": "Apps",
+     "family": "Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "19.5px",
+     "letterSpacing": "-0.13px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "65px"
+    },
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Inter 400",
+     1449
+    ],
+    [
+     "Inter 500",
+     282
+    ],
+    [
+     "STIX Two Text 400",
+     75
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "16px",
+     789
+    ],
+    [
+     "15px",
+     379
+    ],
+    [
+     "12px",
+     259
+    ],
+    [
+     "14px",
+     111
+    ],
+    [
+     "19px",
+     89
+    ],
+    [
+     "40px",
+     73
+    ],
+    [
+     "18px",
+     62
+    ],
+    [
+     "10px",
+     32
+    ],
+    [
+     "13px",
+     10
+    ],
+    [
+     "72px",
+     2
+    ]
+   ],
+   "loadedFaces": [
+    "Inter 400 normal",
+    "Inter 500 normal",
+    "STIX Two Text 400 normal"
+   ],
+   "fontFaces": [],
+   "fontHosts": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:wght@400;500;600;700&display=swap",
+    "https://fonts.googleapis.com/",
+    "https://fonts.gstatic.com/"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "3.35544e+07px",
+     18
+    ],
+    [
+     "16px",
+     6
+    ],
+    [
+     "20px",
+     5
+    ],
+    [
+     "4px",
+     2
+    ],
+    [
+     "12px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 20px 40px -10px",
+     4
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+     2
+    ],
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.6) 0px 40px 120px -20px",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "24px",
+     20
+    ],
+    [
+     "8px",
+     16
+    ],
+    [
+     "12px",
+     15
+    ],
+    [
+     "16px",
+     11
+    ],
+    [
+     "20px",
+     9
+    ],
+    [
+     "32px",
+     8
+    ],
+    [
+     "40px",
+     8
+    ],
+    [
+     "4px",
+     7
+    ],
+    [
+     "6px",
+     6
+    ],
+    [
+     "128px",
+     4
+    ],
+    [
+     "160px",
+     3
+    ],
+    [
+     "64px",
+     2
+    ],
+    [
+     "48px",
+     2
+    ],
+    [
+     "96px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "976px",
+     6
+    ],
+    [
+     "1024px",
+     4
+    ],
+    [
+     "1232px",
+     3
+    ],
+    [
+     "720px",
+     3
+    ],
+    [
+     "974px",
+     1
+    ]
+   ],
+   "grids": [
+    "3 cols, gap 40px",
+    "2 cols, gap 20px",
+    "3 cols, gap 20px"
+   ],
+   "sections": [
+    {
+     "tag": "section.px-6",
+     "h": 255,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.mt-24",
+     "h": 863,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.px-6",
+     "h": 363,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.px-6",
+     "h": 320,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.px-6",
+     "h": 356,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.px-6",
+     "h": 398,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.px-6",
+     "h": 652,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.mt-32",
+     "h": 200,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.15s",
+     16
+    ],
+    [
+     "0.7s",
+     13
+    ],
+    [
+     "0.2s",
+     3
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "0.5s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     21
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     14
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     15
+    ],
+    [
+     "background-color",
+     15
+    ],
+    [
+     "border-color",
+     15
+    ],
+    [
+     "outline-color",
+     15
+    ],
+    [
+     "text-decoration-color",
+     15
+    ],
+    [
+     "fill",
+     15
+    ],
+    [
+     "stroke",
+     15
+    ],
+    [
+     "--tw-gradient-from",
+     15
+    ],
+    [
+     "--tw-gradient-via",
+     15
+    ],
+    [
+     "--tw-gradient-to",
+     15
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "floatY 5s ease-in-out",
+     4
+    ],
+    [
+     "excerptExpand 6s ease-in-out",
+     1
+    ],
+    [
+     "excerptBadge 6s ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "marquee",
+     "steps": "0%{transform: translate(0px);} 100%{transform: translate(-50%);}"
+    },
+    {
+     "name": "floatY",
+     "steps": "0%, 100%{transform: translate(var(--tx,0),var(--ty,0)) rotate(var(--r,0deg));} 50%{transform: translate(var(--tx,0),calc(var(--ty,0px) - 10px)) rotate(var(--r,0deg));}"
+    },
+    {
+     "name": "excerptExpand",
+     "steps": "0%, 20%{max-height: 3.2em;} 45%, 80%{max-height: 14em;} 100%{max-height: 3.2em;}"
+    },
+    {
+     "name": "excerptFadeMask",
+     "steps": "0%, 20%{opacity: 1;} 35%, 100%{opacity: 0;}"
+    },
+    {
+     "name": "excerptBadge",
+     "steps": "0%, 35%{opacity: 0; transform: translateY(4px);} 50%, 80%{opacity: 1; transform: translateY(0px);} 95%, 100%{opacity: 0; transform: translateY(-2px);}"
+    },
+    {
+     "name": "pulse",
+     "steps": "50%{opacity: 0.5;}"
+    },
+    {
+     "name": "enter",
+     "steps": "0%{opacity: var(--tw-enter-opacity,1); transform: translate3d(var(--tw-enter-translate-x,0),var(--tw-enter-translate-y,0),0)scale3d(var(--tw-enter-scale,1),var(--tw-enter-scale,1),var(--tw-enter-scale,1))rotate(var(--tw-enter-rotate,0)); fi"
+    },
+    {
+     "name": "exit",
+     "steps": "100%{opacity: var(--tw-exit-opacity,1); transform: translate3d(var(--tw-exit-translate-x,0),var(--tw-exit-translate-y,0),0)scale3d(var(--tw-exit-scale,1),var(--tw-exit-scale,1),var(--tw-exit-scale,1))rotate(var(--tw-exit-rotate,0)); filter:"
+    },
+    {
+     "name": "accordion-down",
+     "steps": "0%{height: 0px;} 100%{height: var(--radix-accordion-content-height,var(--bits-accordion-content-height,var(--reka-accordion-content-height,var(--kb-accordion-content-height,var(--ngp-accordion-content-height,auto)))));}"
+    },
+    {
+     "name": "accordion-up",
+     "steps": "0%{height: var(--radix-accordion-content-height,var(--bits-accordion-content-height,var(--reka-accordion-content-height,var(--kb-accordion-content-height,var(--ngp-accordion-content-height,auto)))));} 100%{height: 0px;}"
+    },
+    {
+     "name": "caret-blink",
+     "steps": "0%, 70%, 100%{opacity: 1;} 20%, 50%{opacity: 0;}"
+    }
+   ],
+   "hoverRules": [
+    ".group-hover\\:text-foreground:is(:where(.group):hover *) { color: var(--foreground); }",
+    ".group-hover\\/menu-item\\:opacity-100:is(:where(.group\\/menu-item):hover *) { opacity: 1; }",
+    ".peer-hover\\/menu-button\\:text-sidebar-accent-foreground:is(:where(.peer\\/menu-b { color: var(--sidebar-accent-foreground); }",
+    ".hover\\:border-foreground\\/30:hover { border-color: var(--foreground); }",
+    ".hover\\:border-foreground\\/30:hover { border-color: color-mix(in oklab,var(--foreground) 30%,transparent); }",
+    ".hover\\:bg-accent:hover { background-color: var(--accent); }",
+    ".hover\\:bg-destructive\\/80:hover { background-color: var(--destructive); }",
+    ".hover\\:bg-destructive\\/80:hover { background-color: color-mix(in oklab,var(--destructive) 80%,transparent); }",
+    ".hover\\:bg-destructive\\/90:hover { background-color: var(--destructive); }",
+    ".hover\\:bg-destructive\\/90:hover { background-color: color-mix(in oklab,var(--destructive) 90%,transparent); }",
+    ".hover\\:bg-muted:hover, .hover\\:bg-muted\\/50:hover { background-color: var(--muted); }",
+    ".hover\\:bg-muted\\/50:hover { background-color: color-mix(in oklab,var(--muted) 50%,transparent); }",
+    ".hover\\:bg-muted\\/80:hover { background-color: var(--muted); }",
+    ".hover\\:bg-muted\\/80:hover { background-color: color-mix(in oklab,var(--muted) 80%,transparent); }",
+    ".hover\\:bg-primary\\/80:hover { background-color: var(--primary); }",
+    ".hover\\:bg-primary\\/80:hover { background-color: color-mix(in oklab,var(--primary) 80%,transparent); }",
+    ".hover\\:bg-primary\\/90:hover { background-color: var(--primary); }",
+    ".hover\\:bg-primary\\/90:hover { background-color: color-mix(in oklab,var(--primary) 90%,transparent); }",
+    ".hover\\:bg-secondary\\/80:hover { background-color: var(--secondary); }",
+    ".hover\\:bg-secondary\\/80:hover { background-color: color-mix(in oklab,var(--secondary) 80%,transparent); }",
+    ".hover\\:bg-sidebar-accent:hover { background-color: var(--sidebar-accent); }",
+    ".hover\\:text-accent-foreground:hover { color: var(--accent-foreground); }",
+    ".hover\\:text-foreground:hover, .hover\\:text-foreground\\/70:hover { color: var(--foreground); }",
+    ".hover\\:text-foreground\\/70:hover { color: color-mix(in oklab,var(--foreground) 70%,transparent); }",
+    ".hover\\:text-muted-foreground:hover { color: var(--muted-foreground); }",
+    ".hover\\:text-sidebar-accent-foreground:hover { color: var(--sidebar-accent-foreground); }",
+    ".hover\\:text-white:hover { color: var(--color-white); }",
+    ".hover\\:no-underline:hover { text-decoration-line: none; }",
+    ".hover\\:underline:hover { text-decoration-line: underline; }",
+    ".hover\\:opacity-80:hover { opacity: 0.8; }",
+    ".hover\\:opacity-90:hover { opacity: 0.9; }",
+    ".hover\\:opacity-100:hover { opacity: 1; }",
+    ".hover\\:shadow-\\[0_0_0_1px_var\\(--sidebar-accent\\)\\]:hover { --tw-shadow: 0 0 0 1px var(--tw-shadow-color,var(--sidebar-accent)); box-shadow: var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow) }",
+    ".group-data-\\[collapsible\\=offcanvas\\]\\:hover\\:bg-sidebar:is(:where(.group)[data { background-color: var(--sidebar); }",
+    ".hover\\:after\\:bg-sidebar-border:hover::after { content: var(--tw-content); background-color: var(--sidebar-border); }",
+    ".data-\\[state\\=open\\]\\:hover\\:bg-accent[data-state=\"open\"]:hover { background-color: var(--accent); }",
+    ".data-\\[state\\=open\\]\\:hover\\:bg-sidebar-accent[data-state=\"open\"]:hover { background-color: var(--sidebar-accent); }",
+    ".data-\\[state\\=open\\]\\:hover\\:text-sidebar-accent-foreground[data-state=\"open\"]: { color: var(--sidebar-accent-foreground); }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": [
+   "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:wght@400;500;600;700&display=swap"
+  ]
+ },
+ "composition": {
+  "url": "https://sort.to/?ref=minimal.gallery",
+  "page": {
+   "screens": 5,
+   "sections": 7,
+   "avgSectionScreens": 0.51
+  },
+  "hero": {
+   "kind": "stacked list of 4",
+   "screens": 0.28,
+   "headingPx": 40,
+   "heading": "Your distraction-free reader",
+   "imageShare": 0,
+   "align": "center"
+  },
+  "nav": {
+   "position": "static",
+   "links": 4,
+   "burgerOnDesktop": true,
+   "height": 136
+  },
+  "fixedOrSticky": [],
+  "outline": [
+   "0. stacked list of 4 · 0.28 screens · full-bleed · \"Your distraction-free reader\"",
+   "1. text block · 0.96 screens · full-bleed",
+   "2. grid of 6 equal items · 0.4 screens · \"You choose your sources\"",
+   "3. split text + media · 0.36 screens · \"No excerpts\"",
+   "4. statement · 0.4 screens · \"Simple pricing\"",
+   "5. stacked list of 3 · 0.44 screens · \"Get Sort on your devices\"",
+   "6. stacked list of 3 · 0.72 screens · \"Roadmap\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section.px-6",
+    "kind": "stacked list of 4",
+    "repeat": 0,
+    "screens": 0.28,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 4,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 183,
+    "align": "center",
+    "headingPx": 40,
+    "heading": "Your distraction-free reader"
+   },
+   {
+    "i": 1,
+    "el": "section.mt-24",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.96,
+    "fullBleed": true,
+    "bg": "image/gradient",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.53,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "section#features",
+    "kind": "grid of 6 equal items",
+    "repeat": 6,
+    "screens": 0.4,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 6,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 658,
+    "align": "center",
+    "headingPx": 16,
+    "heading": "You choose your sources"
+   },
+   {
+    "i": 3,
+    "el": "section.px-6",
+    "kind": "split text + media",
+    "repeat": 4,
+    "screens": 0.36,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 4,
+    "imageShare": 0.07,
+    "textChars": 479,
+    "align": "left",
+    "headingPx": 18,
+    "heading": "No excerpts"
+   },
+   {
+    "i": 4,
+    "el": "section#pricing",
+    "kind": "statement",
+    "repeat": 0,
+    "screens": 0.4,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 90,
+    "align": "center",
+    "headingPx": 40,
+    "heading": "Simple pricing"
+   },
+   {
+    "i": 5,
+    "el": "section.px-6",
+    "kind": "stacked list of 3",
+    "repeat": 3,
+    "screens": 0.44,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 337,
+    "align": "center",
+    "headingPx": 40,
+    "heading": "Get Sort on your devices"
+   },
+   {
+    "i": 6,
+    "el": "section.px-6",
+    "kind": "stacked list of 3",
+    "repeat": 0,
+    "screens": 0.72,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 71,
+    "align": "center",
+    "headingPx": 40,
+    "heading": "Roadmap"
+   }
+  ]
+ },
+ "url": "https://sort.to/?ref=minimal.gallery"
+}

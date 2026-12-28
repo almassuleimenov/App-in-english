@@ -1,0 +1,340 @@
+{
+ "tokens": {
+  "url": "https://www.dailydispatch.app/?ref=minimal.gallery",
+  "title": "The Daily Dispatch - Your Personalized Daily Briefings",
+  "viewport": "1280x900",
+  "pageHeight": 900,
+  "generator": null,
+  "previewImage": "https://www.dailydispatch.app/images/OG_Image.png",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ece4d9",
+     1152000
+    ],
+    [
+     "#4f483e",
+     1152000
+    ],
+    [
+     "#f4f0ea",
+     459635
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#4f483e",
+     15087
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "The Daily Dispatch",
+     "family": "\"Perfectly Nineties\", Georgia, serif",
+     "weight": "400",
+     "size": "32px",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#4f483e",
+     "maxWidth": "93px"
+    },
+    "h2": {
+     "sample": "Daily BriefingsOn Any TopicsYou Follow",
+     "family": "\"Perfectly Nineties\", Georgia, serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#4f483e",
+     "maxWidth": "197px"
+    },
+    "h3": {
+     "sample": "Personalized knowledge, curated by you",
+     "family": "\"Perfectly Nineties\", Georgia, serif",
+     "weight": "400",
+     "size": "40px",
+     "lineHeight": "44px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#4f483e",
+     "maxWidth": "100px"
+    },
+    "body": {
+     "sample": "Type in what you want to follow, get briefings on it every m",
+     "family": "Inter, system-ui, -apple-system, sans-serif",
+     "weight": "400",
+     "size": "14px",
+     "lineHeight": "22.75px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#4f483e",
+     "maxWidth": "167px"
+    },
+    "link": null,
+    "button": null,
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Inter 400",
+     559
+    ],
+    [
+     "Inter 500",
+     168
+    ],
+    [
+     "Perfectly Nineties 400",
+     94
+    ],
+    [
+     "Inter 600",
+     9
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "14px",
+     727
+    ],
+    [
+     "40px",
+     38
+    ],
+    [
+     "32px",
+     18
+    ],
+    [
+     "95px",
+     15
+    ],
+    [
+     "52px",
+     13
+    ],
+    [
+     "54px",
+     10
+    ],
+    [
+     "20px",
+     4
+    ],
+    [
+     "12px",
+     3
+    ],
+    [
+     "26px",
+     2
+    ]
+   ],
+   "loadedFaces": [
+    "Perfectly Nineties 400 normal",
+    "Inter 400 normal",
+    "Inter 500 normal",
+    "Inter 600 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Perfectly Nineties",
+     "weight": "400",
+     "src": "../media/PerfectlyNineties-Regular.bca74606.otf",
+     "sheet": "https://www.dailydispatch.app/_next/static/chunks/85b3a1fdfd5a4680.css?dpl=dpl_3boqnYqjrupB4TAn4LLvXQkd15ah"
+    },
+    {
+     "family": "Myfont",
+     "weight": "400",
+     "src": "/fonts/Myfont-Regular.otf",
+     "sheet": "https://www.dailydispatch.app/_next/static/chunks/85b3a1fdfd5a4680.css?dpl=dpl_3boqnYqjrupB4TAn4LLvXQkd15ah"
+    }
+   ],
+   "fontHosts": [
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap",
+    "https://fonts.googleapis.com/",
+    "https://fonts.gstatic.com/",
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+   ]
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "24px",
+     3
+    ],
+    [
+     "30px",
+     1
+    ],
+    [
+     "32px",
+     1
+    ],
+    [
+     "16px",
+     1
+    ],
+    [
+     "28px",
+     1
+    ],
+    [
+     "36px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [],
+   "grids": [
+    "2 cols, gap 24px"
+   ],
+   "sections": []
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.7s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     1
+    ],
+    [
+     "background-color",
+     1
+    ],
+    [
+     "border-color",
+     1
+    ],
+    [
+     "outline-color",
+     1
+    ],
+    [
+     "text-decoration-color",
+     1
+    ],
+    [
+     "fill",
+     1
+    ],
+    [
+     "stroke",
+     1
+    ],
+    [
+     "--tw-gradient-from",
+     1
+    ],
+    [
+     "--tw-gradient-via",
+     1
+    ],
+    [
+     "--tw-gradient-to",
+     1
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [],
+   "hoverRules": [
+    ".group-hover\\:opacity-60:is(:where(.group):hover *) { opacity: 0.6; }",
+    ".hover\\:border-orange:hover { border-color: var(--color-orange); }",
+    ".hover\\:border-red-500:hover { border-color: var(--color-red-500); }",
+    ".hover\\:bg-orange:hover { background-color: var(--color-orange); }",
+    ".hover\\:bg-orange\\/90:hover { background-color: rgba(245, 64, 1, 0.9); }",
+    ".hover\\:bg-orange\\/90:hover { background-color: color-mix(in oklab,var(--color-orange)90%,transparent); }",
+    ".hover\\:bg-surface-body:hover { background-color: var(--color-surface-body); }",
+    ".hover\\:bg-surface-body\\/50:hover { background-color: rgba(244, 240, 234, 0.5); }",
+    ".hover\\:bg-surface-body\\/50:hover { background-color: color-mix(in oklab,var(--color-surface-body)50%,transparent); }",
+    ".hover\\:bg-surface-body\\/60:hover { background-color: rgba(244, 240, 234, 0.6); }",
+    ".hover\\:bg-surface-body\\/60:hover { background-color: color-mix(in oklab,var(--color-surface-body)60%,transparent); }",
+    ".hover\\:bg-surface-page:hover { background-color: var(--color-surface-page); }",
+    ".hover\\:bg-surface-page\\/60:hover { background-color: rgba(236, 228, 217, 0.6); }",
+    ".hover\\:bg-surface-page\\/60:hover { background-color: color-mix(in oklab,var(--color-surface-page)60%,transparent); }",
+    ".hover\\:text-brown-dark:hover { color: var(--color-brown-dark); }",
+    ".hover\\:text-orange:hover { color: var(--color-orange); }",
+    ".hover\\:text-red-800:hover { color: var(--color-red-800); }",
+    ".hover\\:underline:hover { text-decoration-line: underline; }",
+    ".hover\\:opacity-60:hover { opacity: 0.6; }",
+    ".hover\\:opacity-100:hover { opacity: 1; }",
+    ".hover\\:shadow-\\[0px_8px_40px_0px_rgba\\(0\\,0\\,0\\,0\\.12\\)\\,0px_2px_20px_0px_rgba\\ { --tw-shadow: 0px 8px 40px 0px var(--tw-shadow-color,#0000001f),0px 2px 20px 0px var(--tw-shadow-color,#0000000f); box-shadow: var(--tw-inset-shadow),var(--tw-in }",
+    ".hover\\:shadow-\\[inset_0_0_0_1px_\\#4F483E\\]:hover { --tw-shadow: inset 0 0 0 1px var(--tw-shadow-color,#4f483e); box-shadow: var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--t }",
+    ".hover\\:brightness-110:hover { --tw-brightness: brightness(110%); filter: var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var( }",
+    ".md\\:group-hover\\:opacity-100:is(:where(.group):hover *) { opacity: 1; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": [
+   "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap",
+   "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+  ]
+ },
+ "composition": {
+  "url": "https://www.dailydispatch.app/?ref=minimal.gallery",
+  "page": {
+   "screens": 1,
+   "sections": 1,
+   "avgSectionScreens": 0.64
+  },
+  "hero": {
+   "kind": "stacked list of 3",
+   "screens": 0.64,
+   "headingPx": 40,
+   "heading": "Personalized knowledge, curated by you",
+   "imageShare": 0.42,
+   "align": "center"
+  },
+  "nav": {
+   "position": "static",
+   "links": 0,
+   "burgerOnDesktop": false,
+   "height": 425
+  },
+  "fixedOrSticky": [],
+  "outline": [
+   "0. stacked list of 3 · 0.64 screens · \"Personalized knowledge, curated by you\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.bg-surface-body",
+    "kind": "stacked list of 3",
+    "repeat": 3,
+    "screens": 0.64,
+    "fullBleed": false,
+    "bg": "rgb(244, 240, 234)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.42,
+    "textChars": 828,
+    "align": "center",
+    "headingPx": 40,
+    "heading": "Personalized knowledge, curated by you"
+   }
+  ]
+ },
+ "url": "https://www.dailydispatch.app/?ref=minimal.gallery"
+}

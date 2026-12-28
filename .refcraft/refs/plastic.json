@@ -1,0 +1,358 @@
+{
+ "tokens": {
+  "url": "https://artsexperiments.withgoogle.com/plasticair/?ref=minimal.gallery",
+  "title": "Plastic Air",
+  "viewport": "1280x900",
+  "pageHeight": 900,
+  "generator": null,
+  "previewImage": "https://artsexperiments.withgoogle.com/plasticair/assets/img/og-image.png",
+  "libs": [
+   "canvas x2"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff",
+     1152000
+    ],
+    [
+     "#000000",
+     30462
+    ],
+    [
+     "#ffffa9",
+     1152
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#ffffa9",
+     5332
+    ],
+    [
+     "#ffffff",
+     2244
+    ],
+    [
+     "#acb5c2",
+     963
+    ]
+   ],
+   "borders": [
+    [
+     "#ffffa9",
+     3
+    ],
+    [
+     "#ffffff",
+     1
+    ],
+    [
+     "#000000",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--main-yellow": "#ffffa9",
+   "--inverse-color": "white",
+   "--inverse-color-opposite": "black"
+  },
+  "type": {
+   "roles": {
+    "h1": null,
+    "h2": {
+     "sample": "You it, but it's there.",
+     "family": "Epilogue, Helvetica, sans-serif",
+     "weight": "400",
+     "size": "20px",
+     "lineHeight": "40px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffa9",
+     "maxWidth": "400px"
+    },
+    "h3": {
+     "sample": "A project by Giorgia Lupi with Talia Cotton and Phil Cox (Pe",
+     "family": "Epilogue, sans-serif",
+     "weight": "400",
+     "size": "9px",
+     "lineHeight": "12px",
+     "letterSpacing": "-2%",
+     "transform": "none",
+     "color": "#acb5c2",
+     "maxWidth": "1280px"
+    },
+    "body": null,
+    "link": null,
+    "button": null,
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Epilogue 400",
+     198
+    ],
+    [
+     "Epilogue 500",
+     129
+    ],
+    [
+     "Epilogue 600",
+     17
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "12px",
+     129
+    ],
+    [
+     "9px",
+     107
+    ],
+    [
+     "20px",
+     53
+    ],
+    [
+     "16px",
+     37
+    ],
+    [
+     "256px",
+     17
+    ],
+    [
+     "24px",
+     1
+    ]
+   ],
+   "loadedFaces": [
+    "Epilogue 400 normal",
+    "Epilogue 500 normal",
+    "Epilogue 600 normal"
+   ],
+   "fontFaces": [],
+   "fontHosts": [
+    "https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Epilogue:ital,wght@0,100;0,400;0,500;0,600;1,400&display=swap"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "20px",
+     4
+    ],
+    [
+     "5px",
+     1
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "5px",
+     6
+    ],
+    [
+     "7px",
+     2
+    ],
+    [
+     "16px",
+     2
+    ],
+    [
+     "10px",
+     1
+    ],
+    [
+     "17px",
+     1
+    ],
+    [
+     "9px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [],
+   "grids": [],
+   "sections": []
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.4s",
+     3
+    ],
+    [
+     "0.8s",
+     3
+    ],
+    [
+     "0.5s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     7
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "opacity",
+     5
+    ],
+    [
+     "width",
+     1
+    ],
+    [
+     "border",
+     1
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "fadeUp 1s ease",
+     4
+    ],
+    [
+     "switchAnimation 5s ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "type",
+     "steps": "0%{width: 0px;}"
+    },
+    {
+     "name": "type",
+     "steps": "0%{width: 0px;}"
+    },
+    {
+     "name": "computedNumber",
+     "steps": "0%{color: var(--main-yellow);} 70%{color: var(--main-yellow);} 100%{color: var(--inverse-color);}"
+    },
+    {
+     "name": "clearTooltip",
+     "steps": "0%{transform: translateX(-20px); opacity: 0;} 10%{transform: translateX(0px); opacity: 1;} 90%{transform: translateX(0px); opacity: 1;} 100%{transform: translateX(-20px); opacity: 0;}"
+    },
+    {
+     "name": "switchAnimation",
+     "steps": "0%{transform: translateX(0px);} 50%{transform: translateX(0px);} 60%{transform: translateX(10px);} 70%{transform: translateX(10px);} 80%{transform: translateX(0px);} 100%{transform: translateX(0px);}"
+    },
+    {
+     "name": "switchTextAnimation",
+     "steps": "0%{color: black;} 50%{color: black;} 60%{color: rgb(255, 255, 169);} 70%{color: rgb(255, 255, 169);} 80%{color: black;} 100%{color: black;}"
+    },
+    {
+     "name": "fadeUp",
+     "steps": "0%{opacity: 0; transform: translateY(10px);} 100%{opacity: 1; transform: translateY(0px);}"
+    },
+    {
+     "name": "unzoom",
+     "steps": "0%{width: 150vmin; height: 150vmin; transform: rotate(0deg) translateY(-50%) translateX(-50%); opacity: 1;} 50%{opacity: 1;} 100%{width: 0px; height: 0px; transform: rotate(-30deg) translateY(-50%) translateX(-50%); opacity: 0;}"
+    },
+    {
+     "name": "s-ripple",
+     "steps": "0%{opacity: 0; transform: scale(0);} 20%{transform: scale(1);} 100%{opacity: 0.01; transform: scale(1);}"
+    },
+    {
+     "name": "s-ripple-dup",
+     "steps": "0%{transform: scale(0);} 30%{transform: scale(1);} 60%{transform: scale(1);} 100%{opacity: 0; transform: scale(1);}"
+    },
+    {
+     "name": "tooltipMobile",
+     "steps": "0%{top: -300px; opacity: 0;} 10%{top: -35px; opacity: 1;} 90%{top: -35px; opacity: 1;} 100%{top: -300px; opacity: 0;}"
+    }
+   ],
+   "hoverRules": [
+    "button.btn-controls:hover { background: white; }",
+    ".input-wrapper:hover .tooltip { display: inline-block; animation: 2000ms linear 0s 1 normal both running clearTooltip; }",
+    "#clear-btn.clicked:hover + .tooltip { display: inline-block; animation: 2000ms linear 0s 1 normal both running clearTooltip; }",
+    "#time:hover + .tooltip { display: block; }",
+    "label:hover > .tooltip { display: block; }",
+    "#switch--toggle:hover .onoffswitch-inner::after { background: white; }",
+    "#switch--toggle:hover .onoffswitch-inner::before { color: white; }",
+    "#switch--toggle:hover .onoffswitch-switch { background: white; }",
+    ".onoffswitch:not(.on)#switch--toggle:hover .onoffswitch-switch { border-color: white; }",
+    "#switch--toggle:hover .onoffswitch-label { border-color: white; }",
+    ".share:hover ~ #button--deposit { display: none; }",
+    ".share svg:hover { fill: var(--main-yellow); }",
+    ".top-content:hover ~ #button--deposit, .dashboard:hover ~ #button--deposit { display: none; }",
+    ".top-content a:hover, .top-content a.active { color: white; }",
+    ".top-content:hover ~ #inspect, .dashboard:hover ~ #inspect { display: none; }",
+    ".about:not(.open):hover { left: calc(-50px + 100vw); }",
+    "#about:hover + #cta { pointer-events: none; }",
+    ".light .control:hover input ~ .control_indicator, .light .control input:focus ~  { background: black; }",
+    ".control:hover input ~ .control_indicator, .control input:focus ~ .control_indic { background: rgb(255, 255, 255); }",
+    ".control:hover input:not([disabled]):checked ~ .control_indicator, .control inpu {  }",
+    ".about:hover {  }",
+    "#about:hover + #cta {  }",
+    ".about:not(.open):hover {  }",
+    ".about:not(.open):hover { left: calc(-20px + 100vw); }",
+    "button.btn-controls.active + span.tooltip, #clear-btn.clicked:hover + .tooltip,  { position: fixed; top: -35px; left: 25px; bottom: unset; right: unset; animation: 3000ms linear 0s 1 normal both running tooltipMobile; width: calc(-90px + 100vw }",
+    "#cookieBar .cookieBarButton:not(:first-child):hover { background: rgb(255, 255, 179); }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": [
+   "https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Epilogue:ital,wght@0,100;0,400;0,500;0,600;1,400&display=swap"
+  ]
+ },
+ "composition": {
+  "url": "https://artsexperiments.withgoogle.com/plasticair/?ref=minimal.gallery",
+  "page": {
+   "screens": 1,
+   "sections": 1,
+   "avgSectionScreens": 0.72
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 0.72,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0.99,
+   "align": "n/a"
+  },
+  "nav": null,
+  "fixedOrSticky": [
+   "div#cookieBar 300x90 @top-right",
+   "div.preamble 1280x900 @top",
+   "span 1280x256 @top",
+   "span 1280x256 @bottom",
+   "h2 400x64 @top",
+   "h3 1280x24 @bottom"
+  ],
+  "outline": [
+   "0. full-bleed media · 0.72 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div#particles-js",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 0.72,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.99,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ },
+ "url": "https://artsexperiments.withgoogle.com/plasticair/?ref=minimal.gallery"
+}

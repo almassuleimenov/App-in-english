@@ -1,0 +1,16 @@
+{
+ "problems": [],
+ "contact": [
+  {
+   "to": "http://localhost:3123/topic/maps",
+   "text": "0 / 100 Карты и планировка Maps & Layout",
+   "screen": 2
+  }
+ ],
+ "prices": [],
+ "screens": 2.5,
+ "forms": 0,
+ "first_screen_text": "Слова для IELTS | 0 | / | 1700 | слов для IELTS выучено | 0 | / | 100 | Образование | Education | 0 | / | 100 | Экология и устойчивое развитие | Environment & Sustainability | 0 | / | 100 | Здоровье и образ жизни | Health & Lifestyle | 0 | / | 100 | Технологии и инновации | Technology & Innovation | 0 | / | 100 | Работа и бизнес | Work & Business | 0 | / | 100 | Города и урбанизация | Cities & Urbanisation | 0 | / | 100 | 0 | / | 100",
+ "weight_mb": 0.37,
+ "layout_shift": 0
+}

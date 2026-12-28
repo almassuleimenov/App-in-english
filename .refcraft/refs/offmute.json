@@ -1,0 +1,402 @@
+{
+ "tokens": {
+  "url": "https://offmute.basedesign.com/?ref=minimal.gallery",
+  "title": "Base Off Mute",
+  "viewport": "1280x900",
+  "pageHeight": 930,
+  "generator": null,
+  "previewImage": "https://offmute.imgix.net/uploads/off_mute_share_c16fd0f050.png",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f1f1f1",
+     3896507
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     17402
+    ],
+    [
+     "#f1f1f1",
+     14536
+    ]
+   ],
+   "borders": [
+    [
+     "#000000",
+     157
+    ]
+   ]
+  },
+  "customProperties": {
+   "--color-primary": "var(--color-white-smoke)",
+   "--color-secondary": "var(--color-black)",
+   "--color-tertiary": "var(--color-topaz)",
+   "--large-logo-height": "calc((100vw - 2 * var(--margin-l)) / var(--logo-AR))"
+  },
+  "type": {
+   "roles": {
+    "h1": null,
+    "h2": null,
+    "h3": null,
+    "body": {
+     "sample": "Paula López-Nuño and Thierry Brunfaut on turning studios int",
+     "family": "abcDiatype, \"abcDiatype Fallback\"",
+     "weight": "500",
+     "size": "16.296px",
+     "lineHeight": "20.7968px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#f1f1f1",
+     "maxWidth": "486px"
+    },
+    "link": null,
+    "button": null,
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "abcDiatype 500",
+     1141
+    ],
+    [
+     "halTimezone 400",
+     345
+    ],
+    [
+     "halTimezoneMono 400",
+     150
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "16px",
+     892
+    ],
+    [
+     "17px",
+     249
+    ],
+    [
+     "40px",
+     213
+    ],
+    [
+     "15px",
+     150
+    ],
+    [
+     "18px",
+     132
+    ]
+   ],
+   "loadedFaces": [
+    "abcDiatype 500 normal",
+    "abcDiatype Fallback normal normal",
+    "halTimezone 400 normal",
+    "halTimezone Fallback normal normal",
+    "halTimezoneMono 400 normal",
+    "halTimezoneMono Fallback normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "abcDiatype",
+     "weight": "500",
+     "src": "../media/ABCDiatype_Medium-s.p.1aragi-0jrq2m.woff2",
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "abcDiatype",
+     "weight": "500",
+     "src": "../media/ABCDiatype_MediumItalic-s.p.01prkatka8zkx.woff2",
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "abcDiatype Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "halTimezone",
+     "weight": "400",
+     "src": "../media/HALTimezone_Regular-s.p.3fu5n_6oqz606.woff2",
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "halTimezone Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "halTimezoneMono",
+     "weight": "400",
+     "src": "../media/HALTimezoneMono_Regular-s.p.3lvciqumd_3i7.woff2",
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    },
+    {
+     "family": "halTimezoneMono Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://offmute.basedesign.com/_next/static/chunks/2fl0n6iqvh51j.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "50%",
+     150
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "6px",
+     162
+    ],
+    [
+     "5px",
+     150
+    ],
+    [
+     "20px",
+     12
+    ],
+    [
+     "16px",
+     12
+    ],
+    [
+     "3px",
+     12
+    ],
+    [
+     "15px",
+     5
+    ],
+    [
+     "14px",
+     1
+    ],
+    [
+     "166px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1233px",
+     6
+    ],
+    [
+     "1046px",
+     6
+    ],
+    [
+     "614px",
+     3
+    ],
+    [
+     "620px",
+     3
+    ],
+    [
+     "1246px",
+     2
+    ]
+   ],
+   "grids": [],
+   "sections": [
+    {
+     "tag": "h1.oZb7SW_root",
+     "h": 0,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div",
+     "h": 930,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.5s",
+     481
+    ],
+    [
+     "0.25s",
+     7
+    ],
+    [
+     "0.3s",
+     5
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.33, 1, 0.68, 1)",
+     483
+    ],
+    [
+     "cubic-bezier(0.32, 0, 0.67, 0)",
+     7
+    ],
+    [
+     "ease",
+     2
+    ],
+    [
+     "cubic-bezier(0.25, 1, 0.5, 1)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     172
+    ],
+    [
+     "background-color",
+     158
+    ],
+    [
+     "border-color",
+     150
+    ],
+    [
+     "opacity",
+     7
+    ],
+    [
+     "transform",
+     5
+    ],
+    [
+     "padding",
+     1
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "AnFz3G_spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "VpoPsq_animloader",
+     "steps": "0%{opacity: 1; transform: scale(0);} 100%{opacity: 0; transform: scale(1);}"
+    },
+    {
+     "name": "_2tvHUW_floatX",
+     "steps": "0%{transform: translateX(calc(var(--translateX) * -1));} 100%{transform: translateX(var(--translateX));}"
+    },
+    {
+     "name": "_2tvHUW_floatY",
+     "steps": "0%{transform: translateY(calc(var(--translateY) * -1));} 100%{transform: translateY(var(--translateY));}"
+    }
+   ],
+   "hoverRules": [
+    ".jOQgJW_playPauseButton:hover path { fill: var(--color-white-smoke); }",
+    ".jOQgJW_playPauseButton:hover circle { fill: var(--color-black); }",
+    ".jOQgJW_seekButton:hover path { fill: var(--color-black); }",
+    ".jOQgJW_seekButton:hover circle { fill: var(--color-white-smoke); }",
+    ".sjapaG_root .sjapaG_mediaBlock:hover { z-index: 1; transition: z-index; }",
+    "._0SeHga_root a:hover { text-decoration-color: rgba(0, 0, 0, 0); }",
+    ".xvdOiG_media:hover { z-index: 1; transition: transform 0.45s cubic-bezier(0.33, 1, 0.68, 1); }",
+    "._0RqDtG_root ._0RqDtG_link:hover path { fill: var(--color-primary); }",
+    "._0RqDtG_root ._0RqDtG_link:hover circle { fill: var(--color-secondary); }",
+    ".t1AqEq_root:hover { background-color: var(--color-secondary); color: var(--color-primary); border-color: var(--color-primary); }",
+    "a.p6P8aa_letters:hover .p6P8aa_letter { background-color: var(--color-secondary); border-color: var(--color-primary); color: var(--color-primary); }",
+    "._8lf9ga_root:hover circle { scale: 1.6; }",
+    "._8lf9ga_root:hover circle { scale: 1.8; }",
+    ".KJacFG_link:hover { font-weight: 400; font-family: var(--font-hal-timezone); letter-spacing: var(--hover-letter-spacing); }",
+    ".mLZVHG_enabled .mLZVHG_externalWrp:hover { background-color: var(--color-secondary); }",
+    ".mLZVHG_enabled .mLZVHG_externalWrp:hover .mLZVHG_episodeNumber, .mLZVHG_enabled { color: var(--color-primary); }",
+    ".mLZVHG_enabled .mLZVHG_externalWrp:hover .mLZVHG_letter { color: var(--color-primary); border-color: var(--color-primary); background-color: var(--color-secondary); }",
+    ".mLZVHG_enabled .mLZVHG_externalWrp:hover .mLZVHG_slidingPanel { transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1) 0.1s; transform: translateY(0px); }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://offmute.basedesign.com/?ref=minimal.gallery",
+  "page": {
+   "screens": 1,
+   "sections": 2,
+   "avgSectionScreens": 0.52
+  },
+  "hero": {
+   "kind": "text block",
+   "screens": 0.25,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0,
+   "align": "n/a"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 1,
+   "burgerOnDesktop": false,
+   "height": 166
+  },
+  "fixedOrSticky": [
+   "div.s2tuYW_root 1280x900 @top",
+   "header#header 1246x166 @top",
+   "div.Sv23nq_cabin 1280x229 @top"
+  ],
+  "outline": [
+   "0. text block · 0.25 screens · full-bleed",
+   "1. stacked list of 6 · 0.78 screens · full-bleed · \"Part 2. The Studio As a School\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.hRQ4OG_root",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.25,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 182,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "ul.Sv23nq_episodes",
+    "kind": "stacked list of 6",
+    "repeat": 14,
+    "screens": 0.78,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 6,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1446,
+    "align": "start",
+    "headingPx": 40,
+    "heading": "Part 2. The Studio As a School"
+   }
+  ]
+ },
+ "url": "https://offmute.basedesign.com/?ref=minimal.gallery"
+}

@@ -1,0 +1,30 @@
+:root {
+  --color-table: #40a2ea; /* background · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+  --color-ink: #000000; /* text · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+  --color-card: #fffee0; /* surface · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+  --color-spot: #e80603; /* accent · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+  --color-known: #1a7444; /* success · wada:313 */
+  --color-unknown: #cc1236; /* error · wada:313 */
+  --color-night: #17181a; /* dark-theme table · https://bencho.dev/ */
+  --color-board: #434341; /* dark-theme card · https://fontsinuse.com/uses/38187/good-cards */
+  --font-display: 'Jost', sans-serif; /* SIL OFL — замена Tempo · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+  --size-display: 66px;
+  --tracking-display: -0.04em;
+  --leading-display: 1.0;
+  --weight-display: 400;
+  --font-body: 'Source Sans 3', sans-serif; /* SIL OFL · https://www.dailydispatch.app/ */
+  --size-body: 18px;
+  --tracking-body: 0;
+  --leading-body: 1.35;
+  --weight-body: 400;
+  --ease-press: cubic-bezier(0.22, 1, 0.36, 1); /* кнопки · https://bencho.dev/ */
+  --dur-press: 160ms;
+  --ease-flip: cubic-bezier(0.32, 0.72, 0, 1); /* переворот карточки · https://bencho.dev/ */
+  --dur-flip: 480ms;
+  --ease-settle: cubic-bezier(0.33, 1, 0.68, 1); /* возврат, оседание стопки · https://offmute.basedesign.com/ */
+  --dur-settle: 250ms;
+  --content-width: 480px;
+  --section-padding: 20px;
+  --radius: 14px;
+  /* layout · https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards */
+}

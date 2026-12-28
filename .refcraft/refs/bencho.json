@@ -1,0 +1,844 @@
+{
+ "tokens": {
+  "url": "https://bencho.dev/",
+  "title": "Interactive UI Components for React | Bencho",
+  "viewport": "1280x900",
+  "pageHeight": 900,
+  "generator": null,
+  "previewImage": "https://bencho.dev/share-cover-wall.png",
+  "libs": [
+   "canvas x3"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f4f4f6",
+     3820502
+    ],
+    [
+     "#17181a0f",
+     3139392
+    ],
+    [
+     "#ffffff",
+     2666371
+    ],
+    [
+     "#0a0a0a",
+     855619
+    ],
+    [
+     "#fffffff0",
+     72609
+    ],
+    [
+     "#0b0b0c",
+     46080
+    ],
+    [
+     "#ff6a3d",
+     36039
+    ],
+    [
+     "#ff9ec4",
+     30138
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#17181a",
+     9132
+    ],
+    [
+     "#6f6e68",
+     5672
+    ],
+    [
+     "#3c3b37",
+     2625
+    ],
+    [
+     "#ffffff",
+     1515
+    ],
+    [
+     "#73726d",
+     1264
+    ],
+    [
+     "#9a9a9a",
+     780
+    ],
+    [
+     "#5c5b56",
+     238
+    ],
+    [
+     "#85847e",
+     128
+    ]
+   ],
+   "borders": [
+    [
+     "#e5e7eb",
+     4
+    ],
+    [
+     "#17181a21",
+     1
+    ],
+    [
+     "#17181a1a",
+     1
+    ],
+    [
+     "#ffffff12",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--wash": ".06",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--ink-rgb": "23, 24, 26",
+   "--surface-rgb": "247, 247, 246",
+   "--elev-rgb": "255, 255, 255",
+   "--glass-rgb": "255, 255, 255",
+   "--shadow-rgb": "23, 24, 26",
+   "--bg": "#fff",
+   "--surface": "#f7f7f6",
+   "--surface-2": "#f1f1f0",
+   "--surface-3": "#ecebe7",
+   "--board": "#fff",
+   "--canvas-bg": "#f7f7f6",
+   "--pick": "#0d99ff",
+   "--pick-rgb": "13, 153, 255",
+   "--guide": "#ff3b6b",
+   "--guide-on": "#fff",
+   "--bar-slot": "38px",
+   "--bar-pad": "6px",
+   "--bar-gap": "2px",
+   "--card": "#f7f7f6",
+   "--solid": "#0e0f11",
+   "--solid-ink": "#f4f3f1",
+   "--pill-thumb": "#fff",
+   "--ink": "#17181a",
+   "--ink-2": "#3c3b37",
+   "--ink-3": "#5c5b56",
+   "--ink-4": "#6f6e68",
+   "--ink-5": "#85847e",
+   "--lock": "#adaca6",
+   "--on-ink": "#fff",
+   "--on-ink-rgb": "255, 255, 255",
+   "--slab": "var(--ink)",
+   "--on-slab": "var(--on-ink)",
+   "--on-slab-rgb": "var(--on-ink-rgb)",
+   "--glass-a": ".35",
+   "--glass-edge-a": ".4",
+   "--edge-hi": ".75",
+   "--edge-lo": ".18"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Interactive UI Libraryfor AI Agents",
+     "family": "\"Plus Jakarta Sans\", \"Google Sans\", \"Inter Head\", Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "600",
+     "size": "52px",
+     "lineHeight": "55.64px",
+     "letterSpacing": "-0.624px",
+     "transform": "none",
+     "color": "#17181a",
+     "maxWidth": "500px"
+    },
+    "h2": {
+     "sample": "BenchoPro",
+     "family": "\"Plus Jakarta Sans\", \"Google Sans\", \"Inter Head\", Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "600",
+     "size": "44px",
+     "lineHeight": "47.52px",
+     "letterSpacing": "-0.88px",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "231px"
+    },
+    "h3": {
+     "sample": "Budget",
+     "family": "Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "0.08px",
+     "transform": "none",
+     "color": "#17181a",
+     "maxWidth": "50px"
+    },
+    "body": {
+     "sample": "A library of interactive React components and micro‑interact",
+     "family": "Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24.8px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#73726d",
+     "maxWidth": "626px"
+    },
+    "link": {
+     "sample": "Finds",
+     "family": "Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "14px",
+     "lineHeight": "14px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "62px"
+    },
+    "button": {
+     "sample": "Winter Sale Forever Deal -30%",
+     "family": "Inter, \"Maison Neue\", MaisonNeue-Book, \"Instrument Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "18px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffffb8",
+     "maxWidth": "1280px"
+    },
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Inter 400",
+     928
+    ],
+    [
+     "Inter 500",
+     511
+    ],
+    [
+     "Plus Jakarta Sans 600",
+     63
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "15px",
+     444
+    ],
+    [
+     "14px",
+     411
+    ],
+    [
+     "13px",
+     302
+    ],
+    [
+     "16px",
+     191
+    ],
+    [
+     "12px",
+     72
+    ],
+    [
+     "52px",
+     36
+    ],
+    [
+     "30px",
+     13
+    ],
+    [
+     "32px",
+     10
+    ],
+    [
+     "38px",
+     8
+    ],
+    [
+     "11px",
+     6
+    ],
+    [
+     "44px",
+     6
+    ],
+    [
+     "22px",
+     3
+    ]
+   ],
+   "loadedFaces": [
+    "Instrument Sans 400 normal",
+    "Inter 300 700 normal",
+    "Plus Jakarta Sans 600 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Inter Head",
+     "weight": "500",
+     "src": "/assets/Inter-Medium-CDhBSFyE.woff2",
+     "sheet": "https://bencho.dev/assets/index-AIZJKdO4.css"
+    }
+   ],
+   "fontHosts": [
+    "https://fonts.googleapis.com/",
+    "https://fonts.gstatic.com/",
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Google+Sans:wght@400..700&family=Instrument+Sans:wght@400;500;600&family=Inter:wght@300..700&display=swap"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "999px",
+     73
+    ],
+    [
+     "28px",
+     44
+    ],
+    [
+     "50%",
+     13
+    ],
+    [
+     "7px",
+     10
+    ],
+    [
+     "16px",
+     5
+    ],
+    [
+     "6px",
+     4
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(23, 24, 26, 0.08) 0px 0px 0px 1px inset",
+     4
+    ],
+    [
+     "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset",
+     2
+    ],
+    [
+     "rgba(23, 24, 26, 0) 0px 0px 0px 0px, rgba(23, 24, 26, 0) 0px 0px 0px 0px",
+     2
+    ],
+    [
+     "rgba(23, 24, 26, 0.1) 0px 0px 0px 1px",
+     2
+    ],
+    [
+     "color(srgb 1 1 1 / 0.22) 1px 0px 0px 0px inset",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "8px",
+     39
+    ],
+    [
+     "16px",
+     35
+    ],
+    [
+     "12px",
+     27
+    ],
+    [
+     "6px",
+     26
+    ],
+    [
+     "14px",
+     24
+    ],
+    [
+     "28px",
+     10
+    ],
+    [
+     "2px",
+     9
+    ],
+    [
+     "20px",
+     8
+    ],
+    [
+     "4px",
+     7
+    ],
+    [
+     "1px",
+     6
+    ],
+    [
+     "32px",
+     5
+    ],
+    [
+     "24px",
+     5
+    ],
+    [
+     "13px",
+     4
+    ],
+    [
+     "22px",
+     4
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "640px",
+     34
+    ],
+    [
+     "1240px",
+     11
+    ],
+    [
+     "718px",
+     7
+    ],
+    [
+     "920px",
+     3
+    ],
+    [
+     "626px",
+     1
+    ]
+   ],
+   "grids": [
+    "1 cols, gap normal",
+    "4 cols, gap 24px"
+   ],
+   "sections": [
+    {
+     "tag": "div.bench-scroll",
+     "h": 900,
+     "padY": "96px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.bench-foot-stack",
+     "h": 701,
+     "padY": "64px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.15s",
+     43
+    ],
+    [
+     "0.16s",
+     28
+    ],
+    [
+     "0.26s",
+     27
+    ],
+    [
+     "0.2s",
+     19
+    ],
+    [
+     "0.52s",
+     10
+    ],
+    [
+     "0.12s",
+     4
+    ],
+    [
+     "0.48s",
+     4
+    ],
+    [
+     "0.5s",
+     4
+    ],
+    [
+     "0.45s",
+     4
+    ],
+    [
+     "0.14s",
+     3
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     108
+    ],
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     16
+    ],
+    [
+     "cubic-bezier(0.25, 1, 0.5, 1)",
+     10
+    ],
+    [
+     "cubic-bezier(0.33, 0.55, 0.2, 1)",
+     6
+    ],
+    [
+     "cubic-bezier(0.32, 0.72, 0, 1)",
+     6
+    ],
+    [
+     "cubic-bezier(0.28, 1.4, 0.36, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(0.3, 1.12, 0.4, 1)",
+     3
+    ],
+    [
+     "cubic-bezier(0.3, 0.9, 0.4, 1)",
+     1
+    ],
+    [
+     "cubic-bezier(0.6, -0.22, 0.3, 1.18)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     47
+    ],
+    [
+     "scale",
+     35
+    ],
+    [
+     "opacity",
+     13
+    ],
+    [
+     "background",
+     11
+    ],
+    [
+     "fill",
+     11
+    ],
+    [
+     "background-color",
+     10
+    ],
+    [
+     "translate",
+     9
+    ],
+    [
+     "rotate",
+     6
+    ],
+    [
+     "box-shadow",
+     3
+    ],
+    [
+     "visibility",
+     2
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "hero-rise 0.62s cubic-bezier(0.22, 1, 0.36, 1)",
+     5
+    ],
+    [
+     "pro-banner-hue 8s linear",
+     2
+    ],
+    [
+     "block-in 0.42s cubic-bezier(0.22, 1, 0.36, 1)",
+     2
+    ],
+    [
+     "logo-pop 0.36s cubic-bezier(0.34, 1.56, 0.5, 1)",
+     1
+    ],
+    [
+     "thk-shine 3.2s linear",
+     1
+    ],
+    [
+     "hdl-meta 0.22s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "prc-sweep 4.5s linear",
+     1
+    ],
+    [
+     "shw-in 0.52s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "vb-fade-in-_r_u_ 0.6s ease",
+     1
+    ],
+    [
+     "cfs-a1 5.3s ease-in-out",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "enter",
+     "steps": "0%{opacity: var(--tw-enter-opacity,1); transform: translate3d(var(--tw-enter-translate-x,0), var(--tw-enter-translate-y,0), 0) scale3d(var(--tw-enter-scale,1), var(--tw-enter-scale,1), var(--tw-enter-scale,1)) rotate(var(--tw-enter-rotate,0"
+    },
+    {
+     "name": "exit",
+     "steps": "100%{opacity: var(--tw-exit-opacity,1); transform: translate3d(var(--tw-exit-translate-x,0), var(--tw-exit-translate-y,0), 0) scale3d(var(--tw-exit-scale,1), var(--tw-exit-scale,1), var(--tw-exit-scale,1)) rotate(var(--tw-exit-rotate,0));}"
+    },
+    {
+     "name": "drift",
+     "steps": "100%{transform: translate(-5%, 3%) scale(1.1) rotate(5deg);}"
+    },
+    {
+     "name": "lock-set",
+     "steps": "0%{scale: calc(var(--lockk,1) * .98);} 38%{scale: calc(var(--lockk,1) * 1.03);} 100%{scale: var(--lockk,1);}"
+    },
+    {
+     "name": "tools-in",
+     "steps": "0%{opacity: 0; translate: -50% 8px;} 100%{opacity: 1; translate: -50%;}"
+    },
+    {
+     "name": "undo-drain",
+     "steps": "0%{width: 100%;} 100%{width: 0%;}"
+    },
+    {
+     "name": "dial-fill",
+     "steps": "0%{stroke-dashoffset: 1px;} 100%{stroke-dashoffset: 0;}"
+    },
+    {
+     "name": "bench-live-beat",
+     "steps": "0%{opacity: 0.5; scale: 1;} 70%{opacity: 0; scale: 2.8;} 100%{opacity: 0; scale: 2.8;}"
+    },
+    {
+     "name": "bar-rise",
+     "steps": "0%{opacity: 0; transform: translate(-50%) translateY(9px) scale(0.965);} 55%{opacity: 1;} 100%{opacity: 1; transform: translate(-50%) translateY(0px) scale(1);}"
+    },
+    {
+     "name": "say-burn",
+     "steps": "0%{width: 100%;} 100%{width: 0px;}"
+    },
+    {
+     "name": "dtl-tip-in",
+     "steps": "0%{opacity: 0; translate: 0px calc(-100% + 4px);}"
+    },
+    {
+     "name": "dtl-tip-in-under",
+     "steps": "0%{opacity: 0; translate: 0px -4px;}"
+    }
+   ],
+   "hoverRules": [
+    ".nav-link:hover, .nav-link[data-active=\"true\"] { color: var(--nav-text); }",
+    ".nav-icon-btn:hover { background: var(--nav-surface-2); color: var(--nav-text); }",
+    ".rule-link:hover { color: var(--nav-text); }",
+    ".glass-nav:hover .glass-sheen, .glass-nav:focus-within .glass-sheen { opacity: 1; }",
+    ".glass-item:hover, .glass-item:focus-visible { opacity: 1; transform: translateY(-0.5px); }",
+    ".canvas-swatch:hover { transform: translateY(-1px); }",
+    ".index-row:hover, .index-row[data-on=\"true\"] { color: var(--ink); }",
+    ".hint-x:hover { background: rgba(var(--ink-rgb), .07); color: var(--ink); }",
+    ".hud-btn:hover { background: rgba(var(--ink-rgb),.07); color: var(--ink); }",
+    ".ckeys-btn:hover { color: var(--ink); }",
+    ".board:hover::after { border-color: rgba(var(--ink-rgb), .2); }",
+    ".board[data-locked]:not([data-picked]):hover::after { border-color: rgba(229, 72, 77, 0.8); }",
+    ".canvas-root[data-rims=\"off\"] .board::after, .canvas-root[data-rims=\"off\"] .boar { border-color: rgba(0, 0, 0, 0); }",
+    ".tool-btn:hover:not(:disabled) { background: rgba(var(--ink-rgb), .07); color: var(--ink); }",
+    ".tool-btn[data-on], .tool-btn[data-on]:hover:not(:disabled) { color: rgb(229, 72, 77); }",
+    ".tool-word:hover { background: rgba(var(--pick-rgb), .12); }",
+    ".tool-warn:hover:not(:disabled) { color: var(--ember); background: rgba(184, 67, 28, 0.12); }",
+    ".alloc-grip:hover::before, .alloc-grip[data-dragging=\"true\"]::before { opacity: 1; height: 20px; }",
+    ".cmd-mic:hover { color: var(--fill-on,var(--ink)); }",
+    ".gnav-item:hover { opacity: 0.72; }",
+    ".bench-navlink:hover, .bench-navlink[data-on=\"true\"] { color: var(--ink); }",
+    ".foot-me:hover { box-shadow: inset 0 0 0 1px rgba(var(--ink-rgb), .16); }",
+    ".foot-me:hover .foot-me-say, .foot-me:hover .foot-me-go { color: var(--ink); }",
+    ".bench-by:hover { color: var(--ink); }",
+    ".bench-signup:hover { background: var(--ink); color: var(--on-ink); }",
+    ".bench-footlink:hover { color: var(--ink-3); }",
+    ".bench-theme:hover::before, .bench-theme:focus-visible::before, .bench-soc:hover { opacity: 1; scale: 1; }",
+    ".bench-theme:hover > svg, .bench-soc:hover > svg, .dtl-x:hover > svg, .fnd-keep: { scale: 1.04; }",
+    ".bench-theme:hover, .bench-soc:hover, .dtl-x:hover, .fnd-keep:hover { color: var(--ink); }",
+    ".find-wipe:hover { background: rgba(var(--ink-rgb), .09); color: var(--ink); }",
+    ".bench-active:hover { background: rgba(var(--ink-rgb), .1); color: var(--ink); }",
+    ".bench-active:hover > svg { opacity: 1; }",
+    ".bench-theme:hover > svg { scale: 1; }",
+    ".bench-theme:hover .bench-tip, .bench-theme:focus-visible .bench-tip { opacity: 1; transition-delay: 0.42s; translate: -50%; }",
+    ".bench-chip:hover { color: var(--ink); }",
+    ".bench-clear:hover { background: rgba(var(--ink-rgb), .1); }",
+    ".bench-round:hover::before, .bench-round:focus-visible::before { opacity: 1; scale: 1; }",
+    ".bench-round:hover > svg { scale: 1.04; }",
+    ".bench-card:hover .bench-round, .bench-card:hover .bench-open, .bench-card:hover { opacity: 1; }",
+    ".bench-round:hover, .bench-round[data-on=\"true\"] { color: var(--ink); }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": [
+   "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Google+Sans:wght@400..700&family=Instrument+Sans:wght@400;500;600&family=Inter:wght@300..700&display=swap"
+  ]
+ },
+ "composition": {
+  "url": "https://bencho.dev/",
+  "page": {
+   "screens": 1,
+   "sections": 6,
+   "avgSectionScreens": 1.1
+  },
+  "hero": {
+   "kind": "heading + grid of 7 equal items",
+   "screens": 3.05,
+   "headingPx": 16,
+   "heading": "Budget",
+   "imageShare": 0.06,
+   "align": "start"
+  },
+  "nav": {
+   "position": "relative",
+   "links": 3,
+   "burgerOnDesktop": true,
+   "height": 36
+  },
+  "fixedOrSticky": [],
+  "outline": [
+   "0. header · 0.64 screens · \"Interactive UI Library for AI Agents\"",
+   "1. heading + grid of 7 equal items · 3.05 screens · \"Budget\"",
+   "2. stacked list of 3 · 0.77 screens · \"Bencho Pro\"",
+   "3. grid of 4 equal items · 0.91 screens · \"Bencho MCP\"",
+   "4. stacked list of 3 · 0.48 screens · \"Questions\"",
+   "5. footer · 0.78 screens · \"Free blocks\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "header.hero",
+    "kind": "header",
+    "repeat": 4,
+    "screens": 0.64,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 5,
+    "items": 6,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 234,
+    "align": "center",
+    "headingPx": 52,
+    "heading": "Interactive UI Library for AI Agents"
+   },
+   {
+    "i": 1,
+    "el": "div.bench-cut",
+    "kind": "heading + grid of 7 equal items",
+    "repeat": 7,
+    "screens": 3.05,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 3,
+    "imageShare": 0.06,
+    "textChars": 317,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "Budget"
+   },
+   {
+    "i": 2,
+    "el": "section.bench-lock",
+    "kind": "stacked list of 3",
+    "repeat": 0,
+    "screens": 0.77,
+    "fullBleed": false,
+    "bg": "rgb(10, 10, 10)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 95,
+    "align": "center",
+    "headingPx": 44,
+    "heading": "Bencho Pro"
+   },
+   {
+    "i": 3,
+    "el": "section.bnt",
+    "kind": "grid of 4 equal items",
+    "repeat": 4,
+    "screens": 0.91,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 4,
+    "mediaCount": 3,
+    "imageShare": 1.22,
+    "textChars": 27067,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "Bencho MCP"
+   },
+   {
+    "i": 4,
+    "el": "section.prc-faq",
+    "kind": "stacked list of 3",
+    "repeat": 6,
+    "screens": 0.48,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1197,
+    "align": "center",
+    "headingPx": 30,
+    "heading": "Questions"
+   },
+   {
+    "i": 5,
+    "el": "footer.bench-foot-stack",
+    "kind": "footer",
+    "repeat": 6,
+    "screens": 0.78,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.56,
+    "textChars": 296,
+    "align": "start",
+    "headingPx": 15,
+    "heading": "Free blocks"
+   }
+  ]
+ },
+ "url": "https://bencho.dev/"
+}

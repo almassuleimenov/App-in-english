@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "maps-001",
+    "word": "to the north of",
+    "partOfSpeech": "phrase",
+    "translation": "к северу от",
+    "transcription": "/tə ðə ˈnɔːθ əv/",
+    "example": "A new housing estate was built to the north of the river.",
+    "exampleTranslation": "К северу от реки построили новый жилой район.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-002",
+    "word": "to the south of",
+    "partOfSpeech": "phrase",
+    "translation": "к югу от",
+    "transcription": "/tə ðə ˈsaʊθ əv/",
+    "example": "The farmland to the south of the village remained unchanged.",
+    "exampleTranslation": "Сельхозугодья к югу от деревни остались без изменений.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-003",
+    "word": "in the east of",
+    "partOfSpeech": "phrase",
+    "translation": "на востоке (внутри территории)",
+    "transcription": "/ɪn ði ˈiːst əv/",
+    "example": "A small wood once stood in the east of the island.",
+    "exampleTranslation": "Когда-то на востоке острова рос небольшой лес.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-004",
+    "word": "in the western part of",
+    "partOfSpeech": "phrase",
+    "translation": "в западной части",
+    "transcription": "/ɪn ðə ˈwestən pɑːt əv/",
+    "example": "Most factories are located in the western part of the town.",
+    "exampleTranslation": "Большинство заводов расположено в западной части города.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-005",
+    "word": "north-east",
+    "partOfSpeech": "noun",
+    "translation": "северо-восток",
+    "transcription": "/ˌnɔːθ ˈiːst/",
+    "example": "The main road enters the town from the north-east.",
+    "exampleTranslation": "Главная дорога входит в город с северо-востока.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-006",
+    "word": "south-west",
+    "partOfSpeech": "noun",
+    "translation": "юго-запад",
+    "transcription": "/ˌsaʊθ ˈwest/",
+    "example": "The golf course in the south-west has doubled in size.",
+    "exampleTranslation": "Поле для гольфа на юго-западе увеличилось вдвое.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-007",
+    "word": "be located",
+    "partOfSpeech": "verb",
+    "translation": "располагаться",
+    "transcription": "/bi ləʊˈkeɪtɪd/",
+    "example": "The reception is located opposite the main entrance.",
+    "exampleTranslation": "Стойка регистрации расположена напротив главного входа в здание.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-008",
+    "word": "be situated",
+    "partOfSpeech": "verb",
+    "translation": "находиться, быть расположенным",
+    "transcription": "/bi ˈsɪtʃueɪtɪd/",
+    "example": "The school is situated on the corner of two main roads.",
+    "exampleTranslation": "Школа находится на углу двух главных дорог.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-009",
+    "word": "be surrounded by",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть окружённым",
+    "transcription": "/bi səˈraʊndɪd baɪ/",
+    "example": "In 1950 the farmhouse was surrounded by open fields.",
+    "exampleTranslation": "В 1950 году ферма была окружена открытыми полями.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-010",
+    "word": "adjacent to",
+    "partOfSpeech": "phrase",
+    "translation": "примыкающий к, рядом с",
+    "transcription": "/əˈdʒeɪsnt tə/",
+    "example": "The new library is adjacent to the primary school.",
+    "exampleTranslation": "Новая библиотека примыкает к зданию начальной школы.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-011",
+    "word": "next to",
+    "partOfSpeech": "preposition",
+    "translation": "рядом с",
+    "transcription": "/ˈnekst tə/",
+    "example": "A bicycle shed was added next to the staff room.",
+    "exampleTranslation": "Рядом с учительской поставили навес для велосипедов.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-012",
+    "word": "opposite",
+    "partOfSpeech": "preposition",
+    "translation": "напротив",
+    "transcription": "/ˈɒpəzɪt/",
+    "example": "The bus stop opposite the museum has been removed.",
+    "exampleTranslation": "Автобусную остановку напротив музея недавно убрали.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-013",
+    "word": "in front of",
+    "partOfSpeech": "preposition",
+    "translation": "перед",
+    "transcription": "/ɪn ˈfrʌnt əv/",
+    "example": "There is now a fountain in front of the town hall.",
+    "exampleTranslation": "Теперь перед ратушей есть фонтан.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-014",
+    "word": "behind",
+    "partOfSpeech": "preposition",
+    "translation": "за, позади",
+    "transcription": "/bɪˈhaɪnd/",
+    "example": "The garden behind the hotel was replaced by tennis courts.",
+    "exampleTranslation": "Сад за гостиницей уступил место теннисным кортам.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-015",
+    "word": "in the centre of",
+    "partOfSpeech": "phrase",
+    "translation": "в центре",
+    "transcription": "/ɪn ðə ˈsentər əv/",
+    "example": "A large courtyard lies in the centre of the building.",
+    "exampleTranslation": "В центре здания находится большой внутренний двор.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-016",
+    "word": "in the top left-hand corner",
+    "partOfSpeech": "phrase",
+    "translation": "в верхнем левом углу",
+    "transcription": "/ɪn ðə ˌtɒp ˌleft hænd ˈkɔːnə/",
+    "example": "The storeroom is in the top left-hand corner of the plan.",
+    "exampleTranslation": "Кладовая находится в верхнем левом углу плана.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-017",
+    "word": "in the bottom right-hand corner",
+    "partOfSpeech": "phrase",
+    "translation": "в нижнем правом углу",
+    "transcription": "/ɪn ðə ˌbɒtəm ˌraɪt hænd ˈkɔːnə/",
+    "example": "A pond appears in the bottom right-hand corner of the second map.",
+    "exampleTranslation": "На второй карте в нижнем правом углу появляется пруд.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-018",
+    "word": "on either side of",
+    "partOfSpeech": "phrase",
+    "translation": "по обе стороны от",
+    "transcription": "/ɒn ˈaɪðə saɪd əv/",
+    "example": "Trees were planted on either side of the central path.",
+    "exampleTranslation": "По обе стороны от центральной дорожки посадили деревья.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-019",
+    "word": "on the opposite bank",
+    "partOfSpeech": "phrase",
+    "translation": "на противоположном берегу (реки)",
+    "transcription": "/ɒn ði ˈɒpəzɪt bæŋk/",
+    "example": "A row of cottages can be seen on the opposite bank.",
+    "exampleTranslation": "На противоположном берегу виден ряд домиков.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-020",
+    "word": "along the coast",
+    "partOfSpeech": "phrase",
+    "translation": "вдоль побережья",
+    "transcription": "/əˈlɒŋ ðə kəʊst/",
+    "example": "Several hotels were constructed along the coast after 1990.",
+    "exampleTranslation": "После 1990 года вдоль побережья построили несколько гостиниц.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-021",
+    "word": "along the river",
+    "partOfSpeech": "phrase",
+    "translation": "вдоль реки",
+    "transcription": "/əˈlɒŋ ðə ˈrɪvə/",
+    "example": "A footpath runs along the river as far as the bridge.",
+    "exampleTranslation": "Вдоль реки до самого моста идёт пешеходная дорожка.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-022",
+    "word": "run parallel to",
+    "partOfSpeech": "phrase",
+    "translation": "идти параллельно",
+    "transcription": "/rʌn ˈpærəlel tə/",
+    "example": "The railway tracks run parallel to the main road.",
+    "exampleTranslation": "Железнодорожные пути идут параллельно главной дороге через весь город.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-023",
+    "word": "lead to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "вести к (о дороге)",
+    "transcription": "/liːd tə/",
+    "example": "Two narrow paths lead to the beach from the car park.",
+    "exampleTranslation": "От парковки к пляжу ведут две узкие тропинки.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-024",
+    "word": "stretch from",
+    "partOfSpeech": "phrasal verb",
+    "translation": "простираться от",
+    "transcription": "/stretʃ frɒm/",
+    "example": "The woods stretch from the lake to the northern boundary.",
+    "exampleTranslation": "Лес простирается от озера до северной границы участка.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-025",
+    "word": "be converted into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть переделанным в",
+    "transcription": "/bi kənˈvɜːtɪd ˈɪntə/",
+    "example": "The old warehouse was converted into a block of apartments.",
+    "exampleTranslation": "Старый склад переделали в многоквартирный жилой дом.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-026",
+    "word": "be replaced by",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть заменённым на",
+    "transcription": "/bi rɪˈpleɪst baɪ/",
+    "example": "The row of shops was replaced by a large supermarket.",
+    "exampleTranslation": "Ряд магазинчиков уступил место большому супермаркету.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-027",
+    "word": "be transformed into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "превратиться в",
+    "transcription": "/bi trænsˈfɔːmd ˈɪntə/",
+    "example": "The quiet village was transformed into a busy tourist centre.",
+    "exampleTranslation": "Тихая деревня превратилась в оживлённый туристический центр.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-028",
+    "word": "be turned into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть превращённым в",
+    "transcription": "/bi tɜːnd ˈɪntə/",
+    "example": "The former garage will be turned into a children's library.",
+    "exampleTranslation": "Бывший гараж превратят в детскую библиотеку.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-029",
+    "word": "be demolished",
+    "partOfSpeech": "verb",
+    "translation": "быть снесённым",
+    "transcription": "/bi dɪˈmɒlɪʃt/",
+    "example": "The factory was demolished to make space for new homes.",
+    "exampleTranslation": "Завод снесли, чтобы освободить место для нового жилья.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-030",
+    "word": "be knocked down",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть снесённым",
+    "transcription": "/bi nɒkt daʊn/",
+    "example": "Three houses were knocked down when the road was widened.",
+    "exampleTranslation": "При расширении дороги снесли три дома.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-031",
+    "word": "be pulled down",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть снесённым, разобранным",
+    "transcription": "/bi pʊld daʊn/",
+    "example": "The old grandstand was pulled down between 1995 and 2005.",
+    "exampleTranslation": "Старую трибуну разобрали между 1995 и 2005 годами.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-032",
+    "word": "be cleared",
+    "partOfSpeech": "verb",
+    "translation": "быть расчищенным",
+    "transcription": "/bi klɪəd/",
+    "example": "A large area of forest was cleared for the new golf course.",
+    "exampleTranslation": "Под новое поле для гольфа вырубили большой участок леса.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-033",
+    "word": "be cut down",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть срубленным",
+    "transcription": "/bi kʌt daʊn/",
+    "example": "All the trees near the entrance were cut down.",
+    "exampleTranslation": "Все деревья возле входа со временем срубили.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-034",
+    "word": "make way for",
+    "partOfSpeech": "phrase",
+    "translation": "освободить место для",
+    "transcription": "/meɪk weɪ fɔː/",
+    "example": "The tennis courts were removed to make way for a car park.",
+    "exampleTranslation": "Теннисные корты убрали, чтобы освободить место для парковки.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-035",
+    "word": "be constructed",
+    "partOfSpeech": "verb",
+    "translation": "быть построенным",
+    "transcription": "/bi kənˈstrʌktɪd/",
+    "example": "A second bridge was constructed further down the river.",
+    "exampleTranslation": "Ниже по реке построили второй мост.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-036",
+    "word": "be erected",
+    "partOfSpeech": "verb",
+    "translation": "быть возведённым",
+    "transcription": "/bi ɪˈrektɪd/",
+    "example": "Wind turbines were erected on the hill above the town.",
+    "exampleTranslation": "На холме над городом возвели ветряные турбины.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-037",
+    "word": "be extended",
+    "partOfSpeech": "verb",
+    "translation": "быть расширенным, продлённым",
+    "transcription": "/bi ɪkˈstendɪd/",
+    "example": "The main building was extended towards the playing field.",
+    "exampleTranslation": "Главное здание расширили в сторону спортивной площадки.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-038",
+    "word": "extension",
+    "partOfSpeech": "noun",
+    "translation": "пристройка, продление",
+    "transcription": "/ɪkˈstenʃn/",
+    "example": "The plan shows a two-storey extension on the eastern side.",
+    "exampleTranslation": "На плане показана двухэтажная пристройка с восточной стороны.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-039",
+    "word": "be enlarged",
+    "partOfSpeech": "verb",
+    "translation": "быть увеличенным",
+    "transcription": "/bi ɪnˈlɑːdʒd/",
+    "example": "The kitchen was enlarged by removing the wall of the pantry.",
+    "exampleTranslation": "Кухню увеличили, убрав стену кладовой.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-040",
+    "word": "expand",
+    "partOfSpeech": "verb",
+    "translation": "расширяться",
+    "transcription": "/ɪkˈspænd/",
+    "example": "The town expanded rapidly to the west after the war.",
+    "exampleTranslation": "После войны город быстро разрастался на запад.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-041",
+    "word": "be widened",
+    "partOfSpeech": "verb",
+    "translation": "быть расширенным (о дороге)",
+    "transcription": "/bi ˈwaɪdnd/",
+    "example": "The road to the port was widened to carry more traffic.",
+    "exampleTranslation": "Дорогу в порт расширили, чтобы увеличить её пропускную способность.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-042",
+    "word": "be relocated",
+    "partOfSpeech": "verb",
+    "translation": "быть перенесённым",
+    "transcription": "/bi ˌriːləʊˈkeɪtɪd/",
+    "example": "The café was relocated to the ground floor of the museum.",
+    "exampleTranslation": "Кафе перенесли на первый этаж музея.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-043",
+    "word": "be moved to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть перемещённым в",
+    "transcription": "/bi muːvd tə/",
+    "example": "The children's area was moved to the opposite end of the room.",
+    "exampleTranslation": "Детскую зону переместили в противоположный конец зала.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-044",
+    "word": "be added",
+    "partOfSpeech": "verb",
+    "translation": "быть добавленным",
+    "transcription": "/bi ˈædɪd/",
+    "example": "Two meeting rooms were added on the left of the corridor.",
+    "exampleTranslation": "Слева от коридора добавили две переговорные комнаты.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-045",
+    "word": "be removed",
+    "partOfSpeech": "verb",
+    "translation": "быть убранным",
+    "transcription": "/bi rɪˈmuːvd/",
+    "example": "The wall between the two offices has been removed.",
+    "exampleTranslation": "Стену между двумя кабинетами полностью убрали.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-046",
+    "word": "be introduced",
+    "partOfSpeech": "verb",
+    "translation": "появиться, быть введённым",
+    "transcription": "/bi ˌɪntrəˈdjuːst/",
+    "example": "A one-way system was introduced around the main square.",
+    "exampleTranslation": "Вокруг главной площади ввели одностороннее движение.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-047",
+    "word": "be redeveloped",
+    "partOfSpeech": "verb",
+    "translation": "быть перестроенным, реконструированным",
+    "transcription": "/bi ˌriːdɪˈveləpt/",
+    "example": "The entire dock area was redeveloped between 1980 and 2000.",
+    "exampleTranslation": "С 1980 по 2000 год весь район доков перестроили.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-048",
+    "word": "be modernised",
+    "partOfSpeech": "verb",
+    "translation": "быть модернизированным",
+    "transcription": "/bi ˈmɒdənaɪzd/",
+    "example": "The railway station was modernised and given two new platforms.",
+    "exampleTranslation": "Вокзал модернизировали и добавили две новые платформы.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-049",
+    "word": "remain unchanged",
+    "partOfSpeech": "phrase",
+    "translation": "остаться без изменений",
+    "transcription": "/rɪˈmeɪn ʌnˈtʃeɪndʒd/",
+    "example": "The position of the church will remain unchanged in the new plan.",
+    "exampleTranslation": "В новом плане расположение церкви останется прежним.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-050",
+    "word": "retain",
+    "partOfSpeech": "verb",
+    "translation": "сохранять",
+    "transcription": "/rɪˈteɪn/",
+    "example": "The designers retained the original entrance on the north side.",
+    "exampleTranslation": "Проектировщики сохранили первоначальный вход с северной стороны.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-051",
+    "word": "no longer exist",
+    "partOfSpeech": "phrase",
+    "translation": "больше не существовать",
+    "transcription": "/nəʊ ˈlɒŋɡər ɪɡˈzɪst/",
+    "example": "The fish market and the old pier no longer exist.",
+    "exampleTranslation": "Рыбного рынка и старого причала больше не существует.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-052",
+    "word": "disappear",
+    "partOfSpeech": "verb",
+    "translation": "исчезнуть",
+    "transcription": "/ˌdɪsəˈpɪə/",
+    "example": "All the farmland around the village had disappeared by 2010.",
+    "exampleTranslation": "К 2010 году все сельхозугодья вокруг деревни исчезли.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-053",
+    "word": "undergo changes",
+    "partOfSpeech": "phrase",
+    "translation": "претерпеть изменения",
+    "transcription": "/ˌʌndəˈɡəʊ ˈtʃeɪndʒɪz/",
+    "example": "The seaside town has undergone changes of many kinds since 1970.",
+    "exampleTranslation": "С 1970 года приморский город претерпел самые разные изменения.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-054",
+    "word": "dramatic transformation",
+    "partOfSpeech": "noun",
+    "translation": "кардинальное преобразование",
+    "transcription": "/drəˌmætɪk ˌtrænsfəˈmeɪʃn/",
+    "example": "The maps reveal a dramatic transformation of the harbour area.",
+    "exampleTranslation": "Карты показывают кардинальное преобразование района гавани.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-055",
+    "word": "significant development",
+    "partOfSpeech": "noun",
+    "translation": "значительное развитие",
+    "transcription": "/sɪɡˌnɪfɪkənt dɪˈveləpmənt/",
+    "example": "The island saw significant development after the airport opened.",
+    "exampleTranslation": "После открытия аэропорта остров значительно застроили и развили.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-056",
+    "word": "layout",
+    "partOfSpeech": "noun",
+    "translation": "планировка",
+    "transcription": "/ˈleɪaʊt/",
+    "example": "The layout of the ground floor has changed considerably.",
+    "exampleTranslation": "Планировка первого этажа за это время значительно изменилась.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-057",
+    "word": "floor plan",
+    "partOfSpeech": "noun",
+    "translation": "поэтажный план",
+    "transcription": "/ˈflɔː plæn/",
+    "example": "The floor plan shows six classrooms and a central hall.",
+    "exampleTranslation": "На поэтажном плане показаны шесть классов и центральный зал.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-058",
+    "word": "ground floor",
+    "partOfSpeech": "noun",
+    "translation": "первый этаж",
+    "transcription": "/ˌɡraʊnd ˈflɔː/",
+    "example": "The ground floor now contains a gift shop and toilets.",
+    "exampleTranslation": "Сейчас на первом этаже находятся сувенирный магазин и туалеты.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-059",
+    "word": "first floor",
+    "partOfSpeech": "noun",
+    "translation": "второй этаж",
+    "transcription": "/ˌfɜːst ˈflɔː/",
+    "example": "A reading room occupies most of the first floor.",
+    "exampleTranslation": "Читальный зал занимает бо́льшую часть второго этажа.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-060",
+    "word": "main entrance",
+    "partOfSpeech": "noun",
+    "translation": "главный вход",
+    "transcription": "/ˌmeɪn ˈentrəns/",
+    "example": "The main entrance faces the street rather than the garden.",
+    "exampleTranslation": "Главный вход выходит на улицу, а не в сад.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-061",
+    "word": "corridor",
+    "partOfSpeech": "noun",
+    "translation": "коридор",
+    "transcription": "/ˈkɒrɪdɔː/",
+    "example": "A long corridor connects the two wings of the hospital.",
+    "exampleTranslation": "Два крыла больницы соединяет длинный коридор.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-062",
+    "word": "staircase",
+    "partOfSpeech": "noun",
+    "translation": "лестница",
+    "transcription": "/ˈsteəkeɪs/",
+    "example": "A new staircase was built to the left of the lifts.",
+    "exampleTranslation": "Слева от лифтов построили новую лестницу.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-063",
+    "word": "reception area",
+    "partOfSpeech": "noun",
+    "translation": "зона приёма, ресепшен",
+    "transcription": "/rɪˈsepʃn ˌeəriə/",
+    "example": "The reception area is twice as large as it was before.",
+    "exampleTranslation": "Зона ресепшена стала вдвое больше, чем прежде.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-064",
+    "word": "courtyard",
+    "partOfSpeech": "noun",
+    "translation": "внутренний двор",
+    "transcription": "/ˈkɔːtjɑːd/",
+    "example": "The courtyard was covered with a glass roof in 2015.",
+    "exampleTranslation": "В 2015 году внутренний двор накрыли стеклянной крышей.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-065",
+    "word": "storage room",
+    "partOfSpeech": "noun",
+    "translation": "кладовая",
+    "transcription": "/ˈstɔːrɪdʒ ruːm/",
+    "example": "The smallest office is going to become a storage room.",
+    "exampleTranslation": "Самый маленький кабинет станет кладовой после ремонта.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-066",
+    "word": "footpath",
+    "partOfSpeech": "noun",
+    "translation": "пешеходная дорожка",
+    "transcription": "/ˈfʊtpɑːθ/",
+    "example": "A footpath links the campsite with the beach.",
+    "exampleTranslation": "Кемпинг с пляжем соединяет удобная пешеходная дорожка.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-067",
+    "word": "access road",
+    "partOfSpeech": "noun",
+    "translation": "подъездная дорога",
+    "transcription": "/ˈækses rəʊd/",
+    "example": "The access road now ends in a small turning circle.",
+    "exampleTranslation": "Подъездная дорога теперь заканчивается небольшой площадкой для разворота.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-068",
+    "word": "main road",
+    "partOfSpeech": "noun",
+    "translation": "главная дорога",
+    "transcription": "/ˌmeɪn ˈrəʊd/",
+    "example": "Shops were built on both sides of the main road.",
+    "exampleTranslation": "По обеим сторонам главной дороги построили магазины.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-069",
+    "word": "railway track",
+    "partOfSpeech": "noun",
+    "translation": "железнодорожные пути",
+    "transcription": "/ˈreɪlweɪ træk/",
+    "example": "The railway track divides the town into two halves.",
+    "exampleTranslation": "Железнодорожные пути делят город на две половины.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-070",
+    "word": "crossroads",
+    "partOfSpeech": "noun",
+    "translation": "перекрёсток",
+    "transcription": "/ˈkrɒsrəʊdz/",
+    "example": "The post office stands at the crossroads in the village centre.",
+    "exampleTranslation": "Почта стоит на перекрёстке в центре деревни.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-071",
+    "word": "pier",
+    "partOfSpeech": "noun",
+    "translation": "пирс, причал",
+    "transcription": "/pɪə/",
+    "example": "The pier allows larger boats to reach the island.",
+    "exampleTranslation": "Благодаря причалу к острову могут подходить более крупные суда.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-072",
+    "word": "coastline",
+    "partOfSpeech": "noun",
+    "translation": "береговая линия",
+    "transcription": "/ˈkəʊstlaɪn/",
+    "example": "The northern coastline has been left completely undeveloped.",
+    "exampleTranslation": "Северную береговую линию полностью оставили без застройки по просьбе жителей.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-073",
+    "word": "farmland",
+    "partOfSpeech": "noun",
+    "translation": "сельскохозяйственные угодья",
+    "transcription": "/ˈfɑːmlænd/",
+    "example": "Over half of the farmland was sold for housing.",
+    "exampleTranslation": "Более половины сельхозугодий продали под жилую застройку.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-074",
+    "word": "woodland",
+    "partOfSpeech": "noun",
+    "translation": "лес, лесистая местность",
+    "transcription": "/ˈwʊdlənd/",
+    "example": "A strip of woodland separates the houses from the motorway.",
+    "exampleTranslation": "Полоса леса отделяет дома от автомагистрали.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-075",
+    "word": "field",
+    "partOfSpeech": "noun",
+    "translation": "поле",
+    "transcription": "/fiːld/",
+    "example": "The field beside the school is now a sports ground.",
+    "exampleTranslation": "Поле рядом со школой теперь стало спортивной площадкой.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-076",
+    "word": "housing estate",
+    "partOfSpeech": "noun",
+    "translation": "жилой массив",
+    "transcription": "/ˈhaʊzɪŋ ɪˌsteɪt/",
+    "example": "A large housing estate covers the land where the airfield was.",
+    "exampleTranslation": "Там, где был аэродром, теперь большой жилой массив.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-077",
+    "word": "terraced houses",
+    "partOfSpeech": "noun",
+    "translation": "дома ленточной застройки (стена к стене)",
+    "transcription": "/ˌterəst ˈhaʊzɪz/",
+    "example": "Rows of terraced houses were built for the factory workers.",
+    "exampleTranslation": "Для рабочих фабрики построили ряды домов с общими стенами.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-078",
+    "word": "detached house",
+    "partOfSpeech": "noun",
+    "translation": "отдельно стоящий дом",
+    "transcription": "/dɪˌtætʃt ˈhaʊs/",
+    "example": "Each detached house on the plan has its own garage.",
+    "exampleTranslation": "У каждого отдельно стоящего дома на плане есть свой гараж.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-079",
+    "word": "warehouse",
+    "partOfSpeech": "noun",
+    "translation": "склад",
+    "transcription": "/ˈweəhaʊs/",
+    "example": "The warehouse near the docks is shown only on the first map.",
+    "exampleTranslation": "Склад у доков показан только на первой карте.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-080",
+    "word": "industrial estate",
+    "partOfSpeech": "noun",
+    "translation": "промзона, индустриальный парк",
+    "transcription": "/ɪnˈdʌstriəl ɪˌsteɪt/",
+    "example": "The industrial estate has spread as far as the ring road.",
+    "exampleTranslation": "Промзона разрослась до самой кольцевой дороги.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-081",
+    "word": "ring road",
+    "partOfSpeech": "noun",
+    "translation": "кольцевая дорога",
+    "transcription": "/ˈrɪŋ rəʊd/",
+    "example": "Since 2005 a ring road has taken traffic away from the centre.",
+    "exampleTranslation": "С 2005 года кольцевая дорога разгружает центр от машин.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-082",
+    "word": "sports ground",
+    "partOfSpeech": "noun",
+    "translation": "спортивная площадка",
+    "transcription": "/ˈspɔːts ɡraʊnd/",
+    "example": "The proposed sports ground would lie between the school and the river.",
+    "exampleTranslation": "Предлагаемая спортивная площадка разместилась бы между школой и рекой.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-083",
+    "word": "picnic area",
+    "partOfSpeech": "noun",
+    "translation": "место для пикника",
+    "transcription": "/ˈpɪknɪk ˌeəriə/",
+    "example": "A picnic area was created beside the lake for visitors.",
+    "exampleTranslation": "Для посетителей у озера устроили место для пикника.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-084",
+    "word": "seating area",
+    "partOfSpeech": "noun",
+    "translation": "зона с местами для сидения",
+    "transcription": "/ˈsiːtɪŋ ˌeəriə/",
+    "example": "The bookshelves were replaced with a comfortable seating area.",
+    "exampleTranslation": "Вместо книжных полок сделали удобную зону отдыха с креслами.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-085",
+    "word": "site",
+    "partOfSpeech": "noun",
+    "translation": "участок, площадка",
+    "transcription": "/saɪt/",
+    "example": "Two possible sites for the supermarket are marked on the map.",
+    "exampleTranslation": "На карте отмечены два возможных участка для супермаркета.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-086",
+    "word": "proposed",
+    "partOfSpeech": "adjective",
+    "translation": "предлагаемый, планируемый",
+    "transcription": "/prəˈpəʊzd/",
+    "example": "The proposed changes would double the number of parking spaces.",
+    "exampleTranslation": "Предлагаемые изменения удвоили бы число парковочных мест.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-087",
+    "word": "former",
+    "partOfSpeech": "adjective",
+    "translation": "бывший",
+    "transcription": "/ˈfɔːmə/",
+    "example": "A shopping mall occupies the site of the former hospital.",
+    "exampleTranslation": "На месте бывшей больницы стоит торговый центр.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-088",
+    "word": "current",
+    "partOfSpeech": "adjective",
+    "translation": "нынешний, текущий",
+    "transcription": "/ˈkʌrənt/",
+    "example": "The current plan includes only one entrance for visitors.",
+    "exampleTranslation": "В нынешнем плане только один вход для посетителей.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-089",
+    "word": "formerly",
+    "partOfSpeech": "adverb",
+    "translation": "прежде, ранее",
+    "transcription": "/ˈfɔːməli/",
+    "example": "The land formerly used for grazing is now a car park.",
+    "exampleTranslation": "На земле, где раньше пасли скот, теперь парковка.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-090",
+    "word": "originally",
+    "partOfSpeech": "adverb",
+    "translation": "первоначально",
+    "transcription": "/əˈrɪdʒənəli/",
+    "example": "The theatre was originally separated from the café by a wall.",
+    "exampleTranslation": "Первоначально театр был отделён от кафе стеной.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-091",
+    "word": "by contrast",
+    "partOfSpeech": "phrase",
+    "translation": "напротив, в отличие от этого",
+    "transcription": "/baɪ ˈkɒntrɑːst/",
+    "example": "The south, by contrast, has hardly been developed at all.",
+    "exampleTranslation": "Юг же, напротив, почти совсем не застроили.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-092",
+    "word": "over the period",
+    "partOfSpeech": "phrase",
+    "translation": "за этот период",
+    "transcription": "/ˌəʊvə ðə ˈpɪəriəd/",
+    "example": "The number of buildings doubled over the period.",
+    "exampleTranslation": "За этот период количество зданий в деревне удвоилось.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-093",
+    "word": "in the meantime",
+    "partOfSpeech": "phrase",
+    "translation": "тем временем",
+    "transcription": "/ɪn ðə ˈmiːntaɪm/",
+    "example": "In the meantime, the marina had become twice as large.",
+    "exampleTranslation": "Тем временем пристань для яхт стала вдвое больше.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-094",
+    "word": "marina",
+    "partOfSpeech": "noun",
+    "translation": "пристань для яхт",
+    "transcription": "/məˈriːnə/",
+    "example": "A marina has been built where fishing boats used to land.",
+    "exampleTranslation": "Там, где раньше причаливали рыбацкие лодки, построили пристань для яхт.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-095",
+    "word": "be linked to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть соединённым с",
+    "transcription": "/bi lɪŋkt tə/",
+    "example": "The two halls are linked to each other by a glass walkway.",
+    "exampleTranslation": "Два зала соединены друг с другом стеклянным переходом.",
+    "level": "B2"
+  },
+  {
+    "id": "maps-096",
+    "word": "be divided into",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть разделённым на",
+    "transcription": "/bi dɪˈvaɪdɪd ˈɪntə/",
+    "example": "The large hall was divided into three smaller classrooms.",
+    "exampleTranslation": "Большой зал разделили на три класса поменьше.",
+    "level": "B1"
+  },
+  {
+    "id": "maps-097",
+    "word": "overlook",
+    "partOfSpeech": "verb",
+    "translation": "выходить на (об окнах), возвышаться над",
+    "transcription": "/ˌəʊvəˈlʊk/",
+    "example": "The new apartments overlook the bay and the lighthouse.",
+    "exampleTranslation": "Новые квартиры выходят окнами на залив и маяк.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-098",
+    "word": "boundary",
+    "partOfSpeech": "noun",
+    "translation": "граница (участка)",
+    "transcription": "/ˈbaʊndri/",
+    "example": "A fence marks the southern boundary of the park.",
+    "exampleTranslation": "Южную границу парка обозначает высокий деревянный забор.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-099",
+    "word": "rectangular",
+    "partOfSpeech": "adjective",
+    "translation": "прямоугольный",
+    "transcription": "/rekˈtæŋɡjələ/",
+    "example": "The museum has a rectangular shape with a round tower.",
+    "exampleTranslation": "Музей имеет прямоугольную форму с круглой башней.",
+    "level": "C1"
+  },
+  {
+    "id": "maps-100",
+    "word": "a short distance from",
+    "partOfSpeech": "phrase",
+    "translation": "недалеко от",
+    "transcription": "/ə ˌʃɔːt ˈdɪstəns frɒm/",
+    "example": "The new hotel stands a short distance from the ferry port.",
+    "exampleTranslation": "Новая гостиница стоит недалеко от паромного порта.",
+    "level": "B2"
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "fashion-001",
+    "word": "fashion industry",
+    "partOfSpeech": "noun",
+    "translation": "индустрия моды",
+    "transcription": "/ˈfæʃn ˌɪndəstri/",
+    "example": "The fashion industry uses huge amounts of water and chemicals.",
+    "exampleTranslation": "Индустрия моды расходует огромное количество воды и химикатов.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-002",
+    "word": "fast fashion",
+    "partOfSpeech": "noun",
+    "translation": "быстрая мода",
+    "transcription": "/ˌfɑːst ˈfæʃn/",
+    "example": "Fast fashion encourages people to wear clothes only a few times.",
+    "exampleTranslation": "Быстрая мода приучает людей надевать вещи всего несколько раз.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-003",
+    "word": "fashionable",
+    "partOfSpeech": "adjective",
+    "translation": "модный",
+    "transcription": "/ˈfæʃnəbl/",
+    "example": "Wide trousers became fashionable again after twenty years.",
+    "exampleTranslation": "Спустя двадцать лет широкие брюки снова вошли в моду.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-004",
+    "word": "trendy",
+    "partOfSpeech": "adjective",
+    "translation": "модный, трендовый",
+    "transcription": "/ˈtrendi/",
+    "example": "He wears trendy trainers with a very old suit.",
+    "exampleTranslation": "Он носит модные кроссовки с очень старым костюмом.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-005",
+    "word": "old-fashioned",
+    "partOfSpeech": "adjective",
+    "translation": "старомодный",
+    "transcription": "/ˌəʊld ˈfæʃnd/",
+    "example": "Her old-fashioned winter coat once belonged to her grandmother.",
+    "exampleTranslation": "Её старомодное зимнее пальто когда-то принадлежало её бабушке.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-006",
+    "word": "out of fashion",
+    "partOfSpeech": "phrase",
+    "translation": "вышедший из моды",
+    "transcription": "/aʊt əv ˈfæʃn/",
+    "example": "A good white shirt never goes out of fashion.",
+    "exampleTranslation": "Хорошая белая рубашка никогда не выходит из моды.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-007",
+    "word": "timeless",
+    "partOfSpeech": "adjective",
+    "translation": "вневременной, вечный",
+    "transcription": "/ˈtaɪmləs/",
+    "example": "The designer is known for timeless dresses in simple colours.",
+    "exampleTranslation": "Дизайнер известна платьями простых цветов, которые не выходят из моды.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-008",
+    "word": "elegant",
+    "partOfSpeech": "adjective",
+    "translation": "элегантный",
+    "transcription": "/ˈelɪɡənt/",
+    "example": "She looked elegant in a plain black dress.",
+    "exampleTranslation": "В простом чёрном платье она выглядела очень элегантно.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-009",
+    "word": "stylish",
+    "partOfSpeech": "adjective",
+    "translation": "стильный",
+    "transcription": "/ˈstaɪlɪʃ/",
+    "example": "You can look stylish without spending a lot of money.",
+    "exampleTranslation": "Выглядеть стильно можно и без больших трат на одежду.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-010",
+    "word": "smart clothes",
+    "partOfSpeech": "noun",
+    "translation": "нарядная, деловая одежда",
+    "transcription": "/ˌsmɑːt ˈkləʊðz/",
+    "example": "Guests are expected to wear smart clothes in the evening.",
+    "exampleTranslation": "Вечером гостям следует приходить в нарядной одежде.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-011",
+    "word": "casual clothes",
+    "partOfSpeech": "noun",
+    "translation": "повседневная одежда",
+    "transcription": "/ˈkæʒuəl kləʊðz/",
+    "example": "Staff can wear casual clothes to work on Fridays.",
+    "exampleTranslation": "По пятницам сотрудники могут приходить на работу в повседневной одежде.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-012",
+    "word": "formal wear",
+    "partOfSpeech": "noun",
+    "translation": "официальная одежда",
+    "transcription": "/ˈfɔːml weə/",
+    "example": "The shop hires out formal wear for weddings and balls.",
+    "exampleTranslation": "Магазин даёт напрокат официальную одежду для свадеб и балов.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-013",
+    "word": "dress code",
+    "partOfSpeech": "noun",
+    "translation": "дресс-код",
+    "transcription": "/ˈdres kəʊd/",
+    "example": "The restaurant has a strict dress code after seven o'clock.",
+    "exampleTranslation": "После семи вечера в ресторане действует строгий дресс-код.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-014",
+    "word": "dress up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "нарядиться",
+    "transcription": "/dres ʌp/",
+    "example": "There is no need to dress up for a family dinner.",
+    "exampleTranslation": "Для семейного ужина нет нужды наряжаться.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-015",
+    "word": "well-dressed",
+    "partOfSpeech": "adjective",
+    "translation": "хорошо одетый",
+    "transcription": "/ˌwel ˈdrest/",
+    "example": "A well-dressed man asked me the way to the opera.",
+    "exampleTranslation": "Хорошо одетый мужчина спросил у меня дорогу к опере.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-016",
+    "word": "scruffy",
+    "partOfSpeech": "adjective",
+    "translation": "неряшливый, потрёпанный",
+    "transcription": "/ˈskrʌfi/",
+    "example": "He turned up at the interview in scruffy jeans.",
+    "exampleTranslation": "На собеседование он явился в потрёпанных джинсах.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-017",
+    "word": "outfit",
+    "partOfSpeech": "noun",
+    "translation": "наряд, комплект одежды",
+    "transcription": "/ˈaʊtfɪt/",
+    "example": "It took her an hour to choose an outfit for the party.",
+    "exampleTranslation": "Наряд для вечеринки она выбирала целый час.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-018",
+    "word": "garment",
+    "partOfSpeech": "noun",
+    "translation": "предмет одежды",
+    "transcription": "/ˈɡɑːmənt/",
+    "example": "Wash each garment separately the first time you wear it.",
+    "exampleTranslation": "Перед первой ноской стирайте каждую вещь отдельно.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-019",
+    "word": "clothing",
+    "partOfSpeech": "noun",
+    "translation": "одежда",
+    "transcription": "/ˈkləʊðɪŋ/",
+    "example": "Warm clothing is essential even on summer evenings.",
+    "exampleTranslation": "Тёплая одежда необходима даже летними вечерами в этих горах.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-020",
+    "word": "wardrobe",
+    "partOfSpeech": "noun",
+    "translation": "гардероб; платяной шкаф",
+    "transcription": "/ˈwɔːdrəʊb/",
+    "example": "Half the clothes in my wardrobe have never been worn.",
+    "exampleTranslation": "Половину вещей из своего гардероба я ни разу не надевала.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-021",
+    "word": "accessory",
+    "partOfSpeech": "noun",
+    "translation": "аксессуар",
+    "transcription": "/əkˈsesəri/",
+    "example": "A silk scarf is an accessory that suits almost everyone.",
+    "exampleTranslation": "Шёлковый платок — аксессуар, который идёт почти всем.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-022",
+    "word": "jewellery",
+    "partOfSpeech": "noun",
+    "translation": "украшения",
+    "transcription": "/ˈdʒuːəlri/",
+    "example": "She makes jewellery from sea glass and silver wire.",
+    "exampleTranslation": "Она делает украшения из морского стекла и серебряной проволоки.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-023",
+    "word": "footwear",
+    "partOfSpeech": "noun",
+    "translation": "обувь",
+    "transcription": "/ˈfʊtweə/",
+    "example": "Suitable footwear is required for the walk up the mountain.",
+    "exampleTranslation": "Для подъёма на гору нужна подходящая обувь.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-024",
+    "word": "high heels",
+    "partOfSpeech": "noun",
+    "translation": "туфли на высоком каблуке",
+    "transcription": "/ˌhaɪ ˈhiːlz/",
+    "example": "Wearing high heels every day can damage your feet.",
+    "exampleTranslation": "Если каждый день ходить на каблуках, можно испортить ноги.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-025",
+    "word": "fabric",
+    "partOfSpeech": "noun",
+    "translation": "ткань",
+    "transcription": "/ˈfæbrɪk/",
+    "example": "This fabric feels soft but does not last long.",
+    "exampleTranslation": "Эта ткань мягкая на ощупь, но быстро изнашивается.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-026",
+    "word": "cotton",
+    "partOfSpeech": "noun",
+    "translation": "хлопок",
+    "transcription": "/ˈkɒtn/",
+    "example": "Shirts made of cotton are comfortable in hot weather.",
+    "exampleTranslation": "В жаркую погоду удобно носить рубашки из хлопка.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-027",
+    "word": "wool",
+    "partOfSpeech": "noun",
+    "translation": "шерсть",
+    "transcription": "/wʊl/",
+    "example": "These socks are knitted from the wool of local sheep.",
+    "exampleTranslation": "Эти носки связаны из шерсти местных овец.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-028",
+    "word": "silk",
+    "partOfSpeech": "noun",
+    "translation": "шёлк",
+    "transcription": "/sɪlk/",
+    "example": "The kimono is made of silk and painted by hand.",
+    "exampleTranslation": "Кимоно сшито из шёлка и расписано вручную.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-029",
+    "word": "leather",
+    "partOfSpeech": "noun",
+    "translation": "кожа (материал)",
+    "transcription": "/ˈleðə/",
+    "example": "Good leather becomes softer and more beautiful with age.",
+    "exampleTranslation": "Хорошая кожа с годами становится мягче и красивее.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-030",
+    "word": "denim",
+    "partOfSpeech": "noun",
+    "translation": "деним, джинсовая ткань",
+    "transcription": "/ˈdenɪm/",
+    "example": "Denim was first used to make clothes for workers.",
+    "exampleTranslation": "Сначала из джинсовой ткани шили одежду для рабочих.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-031",
+    "word": "synthetic",
+    "partOfSpeech": "adjective",
+    "translation": "синтетический",
+    "transcription": "/sɪnˈθetɪk/",
+    "example": "Synthetic materials dry faster but are hard to recycle.",
+    "exampleTranslation": "Синтетические материалы быстрее сохнут, но их трудно переработать.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-032",
+    "word": "textile",
+    "partOfSpeech": "noun",
+    "translation": "текстиль, ткань",
+    "transcription": "/ˈtekstaɪl/",
+    "example": "The town grew rich from the textile trade.",
+    "exampleTranslation": "Город разбогател на торговле текстилем ещё в прошлом веке.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-033",
+    "word": "sew",
+    "partOfSpeech": "verb",
+    "translation": "шить",
+    "transcription": "/səʊ/",
+    "example": "My grandmother taught me to sew before I could read.",
+    "exampleTranslation": "Бабушка научила меня шить раньше, чем я научился читать.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-034",
+    "word": "knit",
+    "partOfSpeech": "verb",
+    "translation": "вязать",
+    "transcription": "/nɪt/",
+    "example": "She can knit a pair of gloves in one evening.",
+    "exampleTranslation": "За один вечер она может связать пару перчаток.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-035",
+    "word": "tailor",
+    "partOfSpeech": "noun",
+    "translation": "портной",
+    "transcription": "/ˈteɪlə/",
+    "example": "The tailor shortened the sleeves while I waited.",
+    "exampleTranslation": "Портной укоротил рукава прямо при мне, пока я ждал.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-036",
+    "word": "made to measure",
+    "partOfSpeech": "phrase",
+    "translation": "сшитый на заказ",
+    "transcription": "/ˌmeɪd tə ˈmeʒə/",
+    "example": "His suits are made to measure by a shop in Milan.",
+    "exampleTranslation": "Костюмы ему шьют на заказ в ателье в Милане.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-037",
+    "word": "ready-to-wear",
+    "partOfSpeech": "adjective",
+    "translation": "готовый (об одежде)",
+    "transcription": "/ˌredi tə ˈweə/",
+    "example": "The designer launched a cheaper ready-to-wear collection last autumn.",
+    "exampleTranslation": "Прошлой осенью дизайнер выпустил более доступную коллекцию готовой одежды.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-038",
+    "word": "fashion designer",
+    "partOfSpeech": "noun",
+    "translation": "модельер",
+    "transcription": "/ˈfæʃn dɪˌzaɪnə/",
+    "example": "The fashion designer began by selling hats at a market.",
+    "exampleTranslation": "Модельер начинала с продажи шляп на рынке.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-039",
+    "word": "catwalk",
+    "partOfSpeech": "noun",
+    "translation": "подиум",
+    "transcription": "/ˈkætwɔːk/",
+    "example": "Models of all ages walked down the catwalk in Paris.",
+    "exampleTranslation": "По парижскому подиуму прошли модели самых разных возрастов.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-040",
+    "word": "fashion show",
+    "partOfSpeech": "noun",
+    "translation": "показ мод",
+    "transcription": "/ˈfæʃn ʃəʊ/",
+    "example": "Students organised a fashion show using only recycled materials.",
+    "exampleTranslation": "Студенты устроили показ мод, использовав только переработанные материалы.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-041",
+    "word": "collection",
+    "partOfSpeech": "noun",
+    "translation": "коллекция",
+    "transcription": "/kəˈlekʃn/",
+    "example": "Her latest collection was inspired by sailors and fishermen.",
+    "exampleTranslation": "На последнюю коллекцию её вдохновили моряки и рыбаки.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-042",
+    "word": "pattern",
+    "partOfSpeech": "noun",
+    "translation": "узор",
+    "transcription": "/ˈpætn/",
+    "example": "The carpet has the same pattern as my mother's scarf.",
+    "exampleTranslation": "На ковре такой же узор, как на мамином платке.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-043",
+    "word": "striped",
+    "partOfSpeech": "adjective",
+    "translation": "полосатый",
+    "transcription": "/straɪpt/",
+    "example": "Everyone recognised him by his striped trousers and red cap.",
+    "exampleTranslation": "Все узнавали его по полосатым брюкам и красной кепке.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-044",
+    "word": "plain",
+    "partOfSpeech": "adjective",
+    "translation": "однотонный, простой",
+    "transcription": "/pleɪn/",
+    "example": "A plain shirt goes well with a colourful tie.",
+    "exampleTranslation": "Однотонная рубашка хорошо сочетается с ярким галстуком.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-045",
+    "word": "match",
+    "partOfSpeech": "verb",
+    "translation": "сочетаться, подходить по цвету",
+    "transcription": "/mætʃ/",
+    "example": "The bag does not match the shoes, but nobody noticed.",
+    "exampleTranslation": "Сумка не подходит к туфлям, но никто этого не заметил.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-046",
+    "word": "suit",
+    "partOfSpeech": "verb",
+    "translation": "идти, быть к лицу",
+    "transcription": "/suːt/",
+    "example": "Dark green really does suit you better than grey.",
+    "exampleTranslation": "Тёмно-зелёный действительно идёт вам больше, чем серый.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-047",
+    "word": "fit",
+    "partOfSpeech": "verb",
+    "translation": "подходить по размеру",
+    "transcription": "/fɪt/",
+    "example": "These boots do not fit me any more.",
+    "exampleTranslation": "Эти ботинки мне больше не подходят по размеру.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-048",
+    "word": "try on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "примерять",
+    "transcription": "/traɪ ɒn/",
+    "example": "You should always try on shoes in the afternoon.",
+    "exampleTranslation": "Обувь всегда лучше примерять во второй половине дня.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-049",
+    "word": "changing room",
+    "partOfSpeech": "noun",
+    "translation": "примерочная",
+    "transcription": "/ˈtʃeɪndʒɪŋ ruːm/",
+    "example": "There was only one changing room in the whole shop.",
+    "exampleTranslation": "Во всём магазине была только одна примерочная.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-050",
+    "word": "tight-fitting",
+    "partOfSpeech": "adjective",
+    "translation": "облегающий",
+    "transcription": "/ˌtaɪt ˈfɪtɪŋ/",
+    "example": "Cyclists wear tight-fitting clothes to reduce wind resistance.",
+    "exampleTranslation": "Велосипедисты носят облегающую одежду, чтобы уменьшить сопротивление ветра.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-051",
+    "word": "loose",
+    "partOfSpeech": "adjective",
+    "translation": "свободный (об одежде)",
+    "transcription": "/luːs/",
+    "example": "Loose clothes keep you cooler than tight ones in summer.",
+    "exampleTranslation": "Летом в свободной одежде прохладнее, чем в тесной.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-052",
+    "word": "comfortable",
+    "partOfSpeech": "adjective",
+    "translation": "удобный",
+    "transcription": "/ˈkʌmftəbl/",
+    "example": "Nurses need comfortable shoes because they stand all day.",
+    "exampleTranslation": "Медсёстрам нужна удобная обувь, ведь они весь день на ногах.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-053",
+    "word": "baggy",
+    "partOfSpeech": "adjective",
+    "translation": "мешковатый",
+    "transcription": "/ˈbæɡi/",
+    "example": "In the nineties, teenagers loved baggy jeans and huge jumpers.",
+    "exampleTranslation": "В девяностые подростки обожали мешковатые джинсы и огромные свитера.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-054",
+    "word": "worn out",
+    "partOfSpeech": "adjective",
+    "translation": "изношенный",
+    "transcription": "/ˌwɔːn ˈaʊt/",
+    "example": "His favourite shoes were worn out but still comfortable.",
+    "exampleTranslation": "Его любимые туфли износились, но оставались удобными.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-055",
+    "word": "second-hand clothes",
+    "partOfSpeech": "noun",
+    "translation": "одежда из вторых рук",
+    "transcription": "/ˌsekənd hænd ˈkləʊðz/",
+    "example": "Buying second-hand clothes is cheaper and better for the planet.",
+    "exampleTranslation": "Покупать одежду из вторых рук дешевле и полезнее для планеты.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-056",
+    "word": "vintage",
+    "partOfSpeech": "adjective",
+    "translation": "винтажный",
+    "transcription": "/ˈvɪntɪdʒ/",
+    "example": "She runs a stall that sells vintage dresses from the forties.",
+    "exampleTranslation": "Она держит прилавок, где продаёт винтажные платья сороковых годов.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-057",
+    "word": "designer label",
+    "partOfSpeech": "noun",
+    "translation": "дизайнерская марка",
+    "transcription": "/dɪˌzaɪnə ˈleɪbl/",
+    "example": "A designer label does not always mean better quality.",
+    "exampleTranslation": "Известная дизайнерская марка не всегда означает лучшее качество.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-058",
+    "word": "high-end",
+    "partOfSpeech": "adjective",
+    "translation": "премиальный, дорогой",
+    "transcription": "/ˌhaɪ ˈend/",
+    "example": "High-end shops line both sides of the avenue.",
+    "exampleTranslation": "По обеим сторонам проспекта тянутся дорогие магазины.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-059",
+    "word": "sweatshop",
+    "partOfSpeech": "noun",
+    "translation": "потогонная фабрика",
+    "transcription": "/ˈswetʃɒp/",
+    "example": "The shirts were made in a sweatshop with no windows.",
+    "exampleTranslation": "Рубашки шили на потогонной фабрике, где не было окон.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-060",
+    "word": "garment worker",
+    "partOfSpeech": "noun",
+    "translation": "работник швейной фабрики",
+    "transcription": "/ˈɡɑːmənt ˌwɜːkə/",
+    "example": "A garment worker in the region earns three pounds a day.",
+    "exampleTranslation": "Швея в этом регионе зарабатывает три фунта в день.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-061",
+    "word": "sustainable fashion",
+    "partOfSpeech": "noun",
+    "translation": "экологичная мода",
+    "transcription": "/səˌsteɪnəbl ˈfæʃn/",
+    "example": "Sustainable fashion is about buying less and choosing better.",
+    "exampleTranslation": "Экологичная мода — это покупать меньше и выбирать лучше.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-062",
+    "word": "self-expression",
+    "partOfSpeech": "noun",
+    "translation": "самовыражение",
+    "transcription": "/ˌself ɪkˈspreʃn/",
+    "example": "For many teenagers, clothes are a form of self-expression.",
+    "exampleTranslation": "Для многих подростков одежда — это форма самовыражения.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-063",
+    "word": "follow the crowd",
+    "partOfSpeech": "phrase",
+    "translation": "следовать за толпой",
+    "transcription": "/ˈfɒləʊ ðə kraʊd/",
+    "example": "She has her own style and refuses to follow the crowd.",
+    "exampleTranslation": "У неё свой стиль, и она не хочет быть как все.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-064",
+    "word": "first impression",
+    "partOfSpeech": "noun",
+    "translation": "первое впечатление",
+    "transcription": "/ˌfɜːst ɪmˈpreʃn/",
+    "example": "Clean shoes help you to make a good first impression.",
+    "exampleTranslation": "Чистая обувь помогает произвести хорошее первое впечатление.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-065",
+    "word": "personal appearance",
+    "partOfSpeech": "noun",
+    "translation": "внешний вид",
+    "transcription": "/ˌpɜːsənl əˈpɪərəns/",
+    "example": "He takes little interest in his personal appearance.",
+    "exampleTranslation": "Он почти не заботится о своём внешнем виде.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-066",
+    "word": "sense of style",
+    "partOfSpeech": "noun",
+    "translation": "чувство стиля",
+    "transcription": "/ˌsens əv ˈstaɪl/",
+    "example": "Her sense of style comes from old French films.",
+    "exampleTranslation": "Её чувство стиля родом из старых французских фильмов.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-067",
+    "word": "body image",
+    "partOfSpeech": "noun",
+    "translation": "представление о своём теле",
+    "transcription": "/ˈbɒdi ˌɪmɪdʒ/",
+    "example": "Edited photographs can harm the body image of young girls.",
+    "exampleTranslation": "Обработанные фотографии могут внушить девочкам недовольство своим телом.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-068",
+    "word": "peer influence",
+    "partOfSpeech": "noun",
+    "translation": "влияние сверстников",
+    "transcription": "/ˈpɪər ˌɪnfluəns/",
+    "example": "Peer influence is strongest when children choose their clothes.",
+    "exampleTranslation": "Влияние сверстников сильнее всего, когда дети выбирают одежду.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-069",
+    "word": "traditional costume",
+    "partOfSpeech": "noun",
+    "translation": "национальный костюм",
+    "transcription": "/trəˌdɪʃənl ˈkɒstjuːm/",
+    "example": "The dancers wore traditional costume and heavy silver jewellery.",
+    "exampleTranslation": "Танцоры были в национальных костюмах и тяжёлых серебряных украшениях.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-070",
+    "word": "fancy dress",
+    "partOfSpeech": "noun",
+    "translation": "маскарадный костюм",
+    "transcription": "/ˌfænsi ˈdres/",
+    "example": "Everyone came to the birthday party in fancy dress.",
+    "exampleTranslation": "На день рождения все пришли в маскарадных костюмах.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-071",
+    "word": "cosmetics",
+    "partOfSpeech": "noun",
+    "translation": "косметика",
+    "transcription": "/kɒzˈmetɪks/",
+    "example": "The company does not test its cosmetics on animals.",
+    "exampleTranslation": "Эта компания не испытывает косметику на животных.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-072",
+    "word": "hairstyle",
+    "partOfSpeech": "noun",
+    "translation": "причёска",
+    "transcription": "/ˈheəstaɪl/",
+    "example": "A new hairstyle made him look ten years younger.",
+    "exampleTranslation": "Новая причёска сделала его на десять лет моложе.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-073",
+    "word": "tattoo",
+    "partOfSpeech": "noun",
+    "translation": "татуировка",
+    "transcription": "/təˈtuː/",
+    "example": "Think carefully before you get a tattoo on your neck.",
+    "exampleTranslation": "Хорошо подумайте, прежде чем делать татуировку на шее.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-074",
+    "word": "glamorous",
+    "partOfSpeech": "adjective",
+    "translation": "гламурный, эффектный",
+    "transcription": "/ˈɡlæmərəs/",
+    "example": "Modelling is less glamorous than it looks in magazines.",
+    "exampleTranslation": "Работа модели не такая гламурная, как кажется по журналам.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-075",
+    "word": "tasteful",
+    "partOfSpeech": "adjective",
+    "translation": "сделанный со вкусом",
+    "transcription": "/ˈteɪstfl/",
+    "example": "The jacket is simple, tasteful and very well made.",
+    "exampleTranslation": "Пиджак простой, со вкусом и очень хорошо сшит.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-076",
+    "word": "tacky",
+    "partOfSpeech": "adjective",
+    "translation": "безвкусный",
+    "transcription": "/ˈtæki/",
+    "example": "Gold buttons can look tacky on a cheap jacket.",
+    "exampleTranslation": "На дешёвом пиджаке золотые пуговицы могут выглядеть безвкусно.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-077",
+    "word": "eye-catching",
+    "partOfSpeech": "adjective",
+    "translation": "броский, привлекающий внимание",
+    "transcription": "/ˈaɪ ˌkætʃɪŋ/",
+    "example": "She always wears one eye-catching ring and nothing else.",
+    "exampleTranslation": "Она всегда носит одно броское кольцо и больше ничего.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-078",
+    "word": "vivid colours",
+    "partOfSpeech": "noun",
+    "translation": "яркие цвета",
+    "transcription": "/ˌvɪvɪd ˈkʌləz/",
+    "example": "The market stalls were covered in fabrics in vivid colours.",
+    "exampleTranslation": "Прилавки на рынке были завалены тканями ярких цветов.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-079",
+    "word": "faded",
+    "partOfSpeech": "adjective",
+    "translation": "выцветший",
+    "transcription": "/ˈfeɪdɪd/",
+    "example": "He was wearing a faded blue shirt and sandals.",
+    "exampleTranslation": "На нём были выцветшая синяя рубашка и сандалии.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-080",
+    "word": "waterproof",
+    "partOfSpeech": "adjective",
+    "translation": "непромокаемый",
+    "transcription": "/ˈwɔːtəpruːf/",
+    "example": "Take a waterproof jacket in case it rains.",
+    "exampleTranslation": "Возьмите с собой непромокаемую куртку на случай дождя.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-081",
+    "word": "hard-wearing",
+    "partOfSpeech": "adjective",
+    "translation": "износостойкий",
+    "transcription": "/ˌhɑːd ˈweərɪŋ/",
+    "example": "Work trousers must be hard-wearing and easy to clean.",
+    "exampleTranslation": "Рабочие брюки должны быть прочными и легко отстирываться.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-082",
+    "word": "shrink",
+    "partOfSpeech": "verb",
+    "translation": "сесть (при стирке)",
+    "transcription": "/ʃrɪŋk/",
+    "example": "Wool will shrink if you wash it in hot water.",
+    "exampleTranslation": "Шерсть сядет, если постирать её в горячей воде.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-083",
+    "word": "iron",
+    "partOfSpeech": "verb",
+    "translation": "гладить (утюгом)",
+    "transcription": "/ˈaɪən/",
+    "example": "I never iron anything except shirts for work.",
+    "exampleTranslation": "Я не глажу ничего, кроме рубашек для работы.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-084",
+    "word": "mend",
+    "partOfSpeech": "verb",
+    "translation": "чинить, штопать",
+    "transcription": "/mend/",
+    "example": "Few people bother to mend their socks these days.",
+    "exampleTranslation": "В наши дни уже мало кто утруждает себя штопкой носков.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-085",
+    "word": "stain",
+    "partOfSpeech": "noun",
+    "translation": "пятно",
+    "transcription": "/steɪn/",
+    "example": "Cold water removes a blood stain better than hot.",
+    "exampleTranslation": "Холодная вода выводит пятна крови лучше, чем горячая.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-086",
+    "word": "dry-clean",
+    "partOfSpeech": "verb",
+    "translation": "отдавать в химчистку",
+    "transcription": "/ˌdraɪ ˈkliːn/",
+    "example": "You have to dry-clean this coat twice a year.",
+    "exampleTranslation": "Это пальто нужно дважды в год отдавать в химчистку.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-087",
+    "word": "sleeve",
+    "partOfSpeech": "noun",
+    "translation": "рукав",
+    "transcription": "/sliːv/",
+    "example": "He rolled up his sleeve to show us the scar.",
+    "exampleTranslation": "Он закатал рукав, чтобы показать нам шрам.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-088",
+    "word": "collar",
+    "partOfSpeech": "noun",
+    "translation": "воротник",
+    "transcription": "/ˈkɒlə/",
+    "example": "She turned up her collar against the wind.",
+    "exampleTranslation": "От ветра она подняла воротник своего пальто.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-089",
+    "word": "zip",
+    "partOfSpeech": "noun",
+    "translation": "молния (застёжка)",
+    "transcription": "/zɪp/",
+    "example": "The zip on my tent broke on the first night.",
+    "exampleTranslation": "Молния на моей палатке сломалась в первую же ночь.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-090",
+    "word": "button",
+    "partOfSpeech": "noun",
+    "translation": "пуговица",
+    "transcription": "/ˈbʌtn/",
+    "example": "The top button of his shirt was missing.",
+    "exampleTranslation": "На его рубашке не хватало верхней пуговицы.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-091",
+    "word": "knitwear",
+    "partOfSpeech": "noun",
+    "translation": "трикотаж",
+    "transcription": "/ˈnɪtweə/",
+    "example": "The islands are famous for their thick patterned knitwear.",
+    "exampleTranslation": "Острова славятся плотным трикотажем с красивыми узорами.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-092",
+    "word": "sportswear",
+    "partOfSpeech": "noun",
+    "translation": "спортивная одежда",
+    "transcription": "/ˈspɔːtsweə/",
+    "example": "Many people now wear sportswear outside the gym as well.",
+    "exampleTranslation": "Сейчас многие носят спортивную одежду и вне спортзала.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-093",
+    "word": "uniform",
+    "partOfSpeech": "noun",
+    "translation": "форма (одежда)",
+    "transcription": "/ˈjuːnɪfɔːm/",
+    "example": "The hotel staff wear a dark green uniform.",
+    "exampleTranslation": "Сотрудники гостиницы носят тёмно-зелёную форму с золотыми пуговицами.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-094",
+    "word": "seasonal collection",
+    "partOfSpeech": "noun",
+    "translation": "сезонная коллекция",
+    "transcription": "/ˌsiːzənl kəˈlekʃn/",
+    "example": "Each seasonal collection is designed almost a year ahead.",
+    "exampleTranslation": "Каждую сезонную коллекцию разрабатывают почти за год вперёд.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-095",
+    "word": "mass-produced",
+    "partOfSpeech": "adjective",
+    "translation": "массового производства",
+    "transcription": "/ˌmæs prəˈdjuːst/",
+    "example": "Mass-produced clothes are cheap because labour is cheap.",
+    "exampleTranslation": "Одежда массового производства дешёвая, потому что дёшев труд.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-096",
+    "word": "handmade",
+    "partOfSpeech": "adjective",
+    "translation": "ручной работы",
+    "transcription": "/ˌhændˈmeɪd/",
+    "example": "These handmade shoes will last at least ten years.",
+    "exampleTranslation": "Эти туфли ручной работы прослужат не меньше десяти лет.",
+    "level": "B2"
+  },
+  {
+    "id": "fashion-097",
+    "word": "craftsmanship",
+    "partOfSpeech": "noun",
+    "translation": "мастерство",
+    "transcription": "/ˈkrɑːftsmənʃɪp/",
+    "example": "Customers pay for the craftsmanship as well as the materials.",
+    "exampleTranslation": "Покупатели платят не только за материалы, но и за мастерство.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-098",
+    "word": "fur coat",
+    "partOfSpeech": "noun",
+    "translation": "шуба",
+    "transcription": "/ˌfɜː ˈkəʊt/",
+    "example": "Protesters shouted at a woman wearing a fur coat.",
+    "exampleTranslation": "Протестующие кричали на женщину, одетую в шубу.",
+    "level": "B1"
+  },
+  {
+    "id": "fashion-099",
+    "word": "make a statement",
+    "partOfSpeech": "phrase",
+    "translation": "заявить о себе",
+    "transcription": "/meɪk ə ˈsteɪtmənt/",
+    "example": "Some people wear bright colours simply to make a statement.",
+    "exampleTranslation": "Некоторые носят яркие цвета просто для того, чтобы заявить о себе.",
+    "level": "C1"
+  },
+  {
+    "id": "fashion-100",
+    "word": "clothes swap",
+    "partOfSpeech": "noun",
+    "translation": "обмен одеждой",
+    "transcription": "/ˈkləʊðz swɒp/",
+    "example": "The library organises a clothes swap every spring.",
+    "exampleTranslation": "Каждую весну библиотека устраивает обмен одеждой для всех желающих.",
+    "level": "C1"
+  }
+]

@@ -1,0 +1,689 @@
+{
+ "tokens": {
+  "url": "https://www.makingsoftware.com/",
+  "title": "Making Software",
+  "viewport": "1280x900",
+  "pageHeight": 7050,
+  "generator": null,
+  "previewImage": "https://www.makingsoftware.com/opengraph-image.jpg?7ac6b4d2519aa2da",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#fbfbfb",
+     2489834
+    ],
+    [
+     "#000000",
+     922
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     114558
+    ]
+   ],
+   "borders": [
+    [
+     "#000000",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--background": "#fbfbfb",
+   "--foreground": "#171717",
+   "--font-scale": "1",
+   "--animate-delay": "0s",
+   "--animate-duration": ".25s",
+   "--lb-vt-open-duration": ".4s",
+   "--lb-vt-close-duration": ".2s",
+   "--lb-vt-ease": "cubic-bezier(.32,.72,0,1)",
+   "--lb-vt-duration": "var(--lb-vt-open-duration)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Making Software",
+     "family": "arizona, \"arizona Fallback\", \"EB Garamond\", serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "28.8px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "1px"
+    },
+    "h2": null,
+    "h3": {
+     "sample": "Early Access",
+     "family": "arizona, \"arizona Fallback\", \"EB Garamond\", serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "352px"
+    },
+    "body": {
+     "sample": "A reference manual for people who design and build software.",
+     "family": "arizona, \"arizona Fallback\", \"EB Garamond\", serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "28.8px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "564px"
+    },
+    "link": null,
+    "button": {
+     "sample": "progress",
+     "family": "departureMono, \"departureMono Fallback\", monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "16px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#000000",
+     "maxWidth": "61px"
+    },
+    "small": {
+     "sample": "FIG_001",
+     "family": "departureMono, \"departureMono Fallback\", monospace",
+     "weight": "400",
+     "size": "10px",
+     "lineHeight": "28.8px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": null,
+     "maxWidth": "29px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "arizona 400",
+     6770
+    ],
+    [
+     "departureMono 400",
+     940
+    ],
+    [
+     "arizona 600",
+     288
+    ],
+    [
+     "arizona 400 italic",
+     208
+    ],
+    [
+     "arizona 500",
+     63
+    ],
+    [
+     "arizona 700",
+     14
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "14px",
+     4166
+    ],
+    [
+     "16px",
+     3281
+    ],
+    [
+     "10px",
+     552
+    ],
+    [
+     "12px",
+     269
+    ],
+    [
+     "60px",
+     15
+    ]
+   ],
+   "loadedFaces": [
+    "arizona 400 normal",
+    "arizona 700 normal",
+    "arizona 400 italic",
+    "arizona 500 normal",
+    "arizona Fallback normal normal",
+    "departureMono 500 normal",
+    "departureMono Fallback normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "arizona",
+     "weight": "400",
+     "src": "/_next/static/media/d67da450e4b24daa-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona",
+     "weight": "700",
+     "src": "/_next/static/media/91a8e3a36fc7a9f9-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona",
+     "weight": "400",
+     "src": "/_next/static/media/0ad8e1830bc58fbc-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona",
+     "weight": "700",
+     "src": "/_next/static/media/49c172c42ce48e42-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona",
+     "weight": "500",
+     "src": "/_next/static/media/ac00133dc6915bc9-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona",
+     "weight": "500",
+     "src": "/_next/static/media/e994f51b7a0e8175-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "arizona Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "departureMono",
+     "weight": "500",
+     "src": "/_next/static/media/4df1fe70433cf083-s.p.woff2",
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    },
+    {
+     "family": "departureMono Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://www.makingsoftware.com/_next/static/css/380290d7185747fc.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "4px",
+     3
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(255, 255, 255, 0.75) 1px 1px 0px 2px inset, rgba(0, 0, 0, 0.1) -1px -1px 0px 2px inset",
+     2
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "4px",
+     36
+    ],
+    [
+     "16px",
+     20
+    ],
+    [
+     "32px",
+     17
+    ],
+    [
+     "8px",
+     11
+    ],
+    [
+     "6px",
+     9
+    ],
+    [
+     "256px",
+     8
+    ],
+    [
+     "28px",
+     7
+    ],
+    [
+     "24px",
+     6
+    ],
+    [
+     "96px",
+     5
+    ],
+    [
+     "64px",
+     3
+    ],
+    [
+     "40px",
+     3
+    ],
+    [
+     "128px",
+     2
+    ],
+    [
+     "80px",
+     2
+    ],
+    [
+     "44px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1200px",
+     15
+    ],
+    [
+     "776px",
+     5
+    ],
+    [
+     "775px",
+     4
+    ],
+    [
+     "936px",
+     4
+    ],
+    [
+     "800px",
+     4
+    ]
+   ],
+   "grids": [
+    "1 cols, gap 64px",
+    "2 cols, gap 6%",
+    "1 cols, gap normal",
+    "3 cols, gap 16px"
+   ],
+   "sections": [
+    {
+     "tag": "nav",
+     "h": 128,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.relative",
+     "h": 1344,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.mt-32",
+     "h": 16,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.mt-64",
+     "h": 402,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.relative",
+     "h": 1058,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "figure.relative",
+     "h": 462,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.mt-64",
+     "h": 416,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.justify-items-center",
+     "h": 997,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.mt-32",
+     "h": 508,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     8
+    ],
+    [
+     "0.15s",
+     2
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     10
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "all",
+     7
+    ],
+    [
+     "color",
+     2
+    ],
+    [
+     "background-color",
+     2
+    ],
+    [
+     "border-color",
+     2
+    ],
+    [
+     "outline-color",
+     2
+    ],
+    [
+     "text-decoration-color",
+     2
+    ],
+    [
+     "fill",
+     2
+    ],
+    [
+     "stroke",
+     2
+    ],
+    [
+     "--tw-gradient-from",
+     2
+    ],
+    [
+     "--tw-gradient-via",
+     2
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "blur-in 0.5s ease-out",
+     3
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "fadeIn",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    },
+    {
+     "name": "highlight",
+     "steps": "0%{background-color: var(--color-amber-200);} 50%{background-color: var(--color-amber-300);} 100%{background-color: var(--color-amber-200);}"
+    },
+    {
+     "name": "course-landing-layer-enter",
+     "steps": "100%{opacity: 1; transform: translate(0px);}"
+    },
+    {
+     "name": "shortenTooltipDelay",
+     "steps": "0%{--tooltip-delay: 1000;} 100%{--tooltip-delay: 100;}"
+    },
+    {
+     "name": "resetTooltipDelay",
+     "steps": "0%{--tooltip-delay: 100;} 100%{--tooltip-delay: 1000;}"
+    },
+    {
+     "name": "card-ticker-marquee",
+     "steps": "100%{transform: translate(-50%);}"
+    },
+    {
+     "name": "lightbox-vt-group",
+     "steps": "0%{width: var(--lb-vt-from-w); height: var(--lb-vt-from-h); transform: translate(var(--lb-vt-from-x),var(--lb-vt-from-y));} 100%{width: var(--lb-vt-to-w); height: var(--lb-vt-to-h); transform: translate(var(--lb-vt-to-x),var(--lb-vt-to-y));"
+    },
+    {
+     "name": "lightbox-vt-fade-in",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    },
+    {
+     "name": "spin",
+     "steps": "100%{transform: rotate(1turn);}"
+    },
+    {
+     "name": "pulse",
+     "steps": "50%{opacity: 0.5;}"
+    },
+    {
+     "name": "blur-in",
+     "steps": "0%{opacity: 0; filter: blur(4px); mask-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0) 100%);} 100%{opacity: 1; filter: blur(); mask-image: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0) 100%);}"
+    }
+   ],
+   "hoverRules": [
+    ".prose:where(:not(.not-prose, .not-prose *)) a:hover:where(:not(.not-prose, .not { text-decoration-color: var(--prose-link-underline-hover-color); max-width: var(--container-xl); }",
+    ".group-hover\\:translate-y-1\\/2:is(:where(.group):hover *) { --tw-translate-y: calc(1/2*100%); translate: var(--tw-translate-x)var(--tw-translate-y); }",
+    ".group-hover\\:scale-120:is(:where(.group):hover *) { --tw-scale-x: 120%; --tw-scale-y: 120%; --tw-scale-z: 120%; scale: var(--tw-scale-x)var(--tw-scale-y); }",
+    ".group-hover\\:border-black\\/10:is(:where(.group):hover *) { border-color: rgba(0, 0, 0, 0.1); }",
+    ".group-hover\\:border-black\\/10:is(:where(.group):hover *) { border-color: color-mix(in oklab,var(--color-black)10%,transparent); }",
+    ".group-hover\\:text-cobalt-600:is(:where(.group):hover *) { color: oklch(0.5058 0.2886 264.84); }",
+    ".group-hover\\:underline:is(:where(.group):hover *) { text-decoration-line: underline; }",
+    ".group-hover\\:decoration-cobalt-600:is(:where(.group):hover *) { text-decoration-color: oklch(0.5058 0.2886 264.84); }",
+    ".group-hover\\:opacity-0:is(:where(.group):hover *) { opacity: 0; }",
+    ".group-hover\\:opacity-100:is(:where(.group):hover *) { opacity: 1; }",
+    ".group-hover\\:outline-black:is(:where(.group):hover *) { outline-color: var(--color-black); }",
+    ".group-hover\\:outline-cobalt-600:is(:where(.group):hover *) { outline-color: oklch(0.5058 0.2886 264.84); }",
+    ".group-hover\\/tick\\:w-4:is(:where(.group\\/tick):hover *) { width: calc(var(--spacing)*4); }",
+    ".group-hover\\/tick\\:bg-black:is(:where(.group\\/tick):hover *) { background-color: var(--color-black); }",
+    ".hover\\:-translate-x-0\\.5:hover { --tw-translate-x: calc(var(--spacing)*-.5); translate: var(--tw-translate-x)var(--tw-translate-y); }",
+    ".hover\\:translate-x-0:hover { --tw-translate-x: calc(var(--spacing)*0); translate: var(--tw-translate-x)var(--tw-translate-y); }",
+    ".hover\\:scale-100:hover { --tw-scale-x: 100%; --tw-scale-y: 100%; --tw-scale-z: 100%; scale: var(--tw-scale-x)var(--tw-scale-y); }",
+    ".hover\\:border-black:hover { border-color: var(--color-black); }",
+    ".hover\\:border-black\\/10:hover { border-color: rgba(0, 0, 0, 0.1); }",
+    ".hover\\:border-black\\/10:hover { border-color: color-mix(in oklab,var(--color-black)10%,transparent); }",
+    ".hover\\:border-black\\/15:hover { border-color: rgba(0, 0, 0, 0.15); }",
+    ".hover\\:border-black\\/15:hover { border-color: color-mix(in oklab,var(--color-black)15%,transparent); }",
+    ".hover\\:border-black\\/20:hover { border-color: rgba(0, 0, 0, 0.2); }",
+    ".hover\\:border-black\\/20:hover { border-color: color-mix(in oklab,var(--color-black)20%,transparent); }",
+    ".hover\\:border-cobalt-500:hover { border-color: oklch(0.5766 0.2443 267.62); }",
+    ".hover\\:bg-black\\/5:hover { background-color: rgba(0, 0, 0, 0.05); }",
+    ".hover\\:bg-black\\/5:hover { background-color: color-mix(in oklab,var(--color-black)5%,transparent); }",
+    ".hover\\:bg-cobalt-50:hover { background-color: oklch(0.9705 0.0054 274.97); }",
+    ".hover\\:bg-gray-100:hover { background-color: var(--color-gray-100); }",
+    ".hover\\:bg-white:hover { background-color: var(--color-white); }",
+    ".hover\\:text-black:hover { color: var(--color-black); }",
+    ".hover\\:text-blue-600:hover { color: var(--color-blue-600); }",
+    ".hover\\:text-cobalt-600:hover { color: oklch(0.5058 0.2886 264.84); }",
+    ".hover\\:underline:hover { text-decoration-line: underline; }",
+    ".hover\\:decoration-cobalt-600:hover { text-decoration-color: oklch(0.5058 0.2886 264.84); }",
+    ".hover\\:decoration-white:hover { text-decoration-color: var(--color-white); }",
+    ".hover\\:opacity-75:hover { opacity: 0.75; }",
+    ".hover\\:opacity-80:hover { opacity: 0.8; }",
+    ".hover\\:opacity-85:hover { opacity: 0.85; }",
+    ".hover\\:opacity-100:hover { opacity: 1; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://www.makingsoftware.com/",
+  "page": {
+   "screens": 7.8,
+   "sections": 7,
+   "avgSectionScreens": 0.76
+  },
+  "hero": {
+   "kind": "split text + media",
+   "screens": 1.49,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0.51,
+   "align": "justify"
+  },
+  "nav": {
+   "position": "static",
+   "links": 0,
+   "burgerOnDesktop": false,
+   "height": 128
+  },
+  "fixedOrSticky": [],
+  "outline": [
+   "0. nav bar · 0.14 screens",
+   "1. split text + media · 1.49 screens",
+   "2. split text + media · 0.45 screens · \"Early Access\"",
+   "3. stacked list of 3 · 1.18 screens · \"Table of Contents. V1.0\"",
+   "4. grid of 4 equal items · 0.51 screens",
+   "5. heading + grid of 7 equal items · 0.46 screens · \"Common Questions.\"",
+   "6. split text + media · 1.11 screens · \"Early Access\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "nav",
+    "kind": "nav bar",
+    "repeat": 0,
+    "screens": 0.14,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.28,
+    "textChars": 130,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "div.relative",
+    "kind": "split text + media",
+    "repeat": 5,
+    "screens": 1.49,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 5,
+    "imageShare": 0.51,
+    "textChars": 2460,
+    "align": "justify",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "div.mt-64",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 0.45,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.65,
+    "textChars": 277,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "Early Access"
+   },
+   {
+    "i": 3,
+    "el": "div.relative",
+    "kind": "stacked list of 3",
+    "repeat": 8,
+    "screens": 1.18,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1179,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "Table of Contents. V1.0"
+   },
+   {
+    "i": 4,
+    "el": "figure.relative",
+    "kind": "grid of 4 equal items",
+    "repeat": 0,
+    "screens": 0.51,
+    "fullBleed": false,
+    "bg": "image/gradient",
+    "cols": 1,
+    "items": 4,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 34,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 5,
+    "el": "div.mt-64",
+    "kind": "heading + grid of 7 equal items",
+    "repeat": 7,
+    "screens": 0.46,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 3726,
+    "align": "center",
+    "headingPx": 16,
+    "heading": "Common Questions."
+   },
+   {
+    "i": 6,
+    "el": "div.justify-items-center",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 1.11,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.38,
+    "textChars": 273,
+    "align": "center",
+    "headingPx": 16,
+    "heading": "Early Access"
+   }
+  ]
+ },
+ "url": "https://www.makingsoftware.com/"
+}

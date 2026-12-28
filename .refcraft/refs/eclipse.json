@@ -1,0 +1,994 @@
+{
+ "tokens": {
+  "url": "https://www.eclipse.xyz/",
+  "title": "Eclipse",
+  "viewport": "1280x900",
+  "pageHeight": 7304,
+  "generator": null,
+  "previewImage": "https://cdn.prod.website-files.com/667150f66409572775122b43/667bc18ec5217fcc20971c7c_opengraph.svg",
+  "libs": [
+   "gsap 3.12.5",
+   "gsap ScrollTrigger",
+   "Webflow site",
+   "Swiper",
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff",
+     12146974
+    ],
+    [
+     "#000000",
+     6427185
+    ],
+    [
+     "#a1fea0",
+     1313158
+    ],
+    [
+     "#000000cc",
+     1152000
+    ],
+    [
+     "#ebbd45",
+     97280
+    ],
+    [
+     "#ffffff15",
+     72160
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     266545
+    ],
+    [
+     "#ffffff",
+     14480
+    ],
+    [
+     "#1a1a1a",
+     1800
+    ]
+   ],
+   "borders": [
+    [
+     "#000000",
+     74
+    ],
+    [
+     "#ffffff",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--type-body--font": "var(--type-all-fonts--secondary-font)",
+   "--colors-all--black": "black",
+   "--type-body--font-size-lg": "1rem",
+   "--type-body--line-height": "1em",
+   "--type-body--letter-spacing": "-.03em",
+   "--type-body--font-size-md": "1rem",
+   "--type-body--font-size-sm": "12px",
+   "--type-body--font-size-xs": "12px",
+   "--type-h1--bottom-margin": "1.5rem",
+   "--type-h1--font": "var(--type-all-fonts--primary-font)",
+   "--type-h1--font-size-lg": "5.5rem",
+   "--type-h1--line-height": "1.1em",
+   "--type-h1--letter-spacing": "0em",
+   "--type-h1--font-size-md": "4.8rem",
+   "--type-h1--font-size-sm": "3.6rem",
+   "--type-h1--font-size-xs": "2.8rem",
+   "--type-h2--bottom-margin": "1.5rem",
+   "--type-h2--font": "var(--type-all-fonts--primary-font)",
+   "--type-h2--font-size-lg": "3.8rem",
+   "--type-h2--line-height": "1.1em",
+   "--type-h2--letter-spacing": "0em",
+   "--type-h2--font-size-md": "3.2rem",
+   "--type-h2--font-size-sm": "2.5rem",
+   "--type-h2--font-size-xs": "2rem",
+   "--type-h3--bottom-margin": "1rem",
+   "--type-h3--font": "var(--type-all-fonts--primary-font)",
+   "--type-h3--font-size-lg": "2rem",
+   "--type-h3--line-height": "1.2em",
+   "--type-h3--letter-spacing": "0em",
+   "--type-h3--font-size-md": "2rem",
+   "--type-h3--font-size-sm": "1.4rem",
+   "--type-h3--font-size-xs": "1.4rem",
+   "--type-h4--bottom-margin": "1rem",
+   "--type-h4--font": "var(--type-all-fonts--primary-font)",
+   "--type-h4--font-size-lg": "1.25rem",
+   "--type-h4--line-height": "1.4em",
+   "--type-h4--letter-spacing": "0em",
+   "--type-h4--font-size-md": "1.25rem",
+   "--type-h4--font-size-sm": "1.25rem",
+   "--type-h4--font-size-xs": "1.25rem"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "ECLIPSE IS SOLANA ON ETHEREUM Ethereum’s First SVM L2",
+     "family": "\"Gt Alpina Condensed\", sans-serif",
+     "weight": "100",
+     "size": "77.5304px",
+     "lineHeight": "85.2834px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "1px"
+    },
+    "h2": {
+     "sample": "Terms of Service",
+     "family": "\"Gt Alpina Condensed\", sans-serif",
+     "weight": "400",
+     "size": "21.1446px",
+     "lineHeight": "21.1446px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "264px"
+    },
+    "h3": {
+     "sample": "$500B+",
+     "family": "\"Barlow Condensed\", sans-serif",
+     "weight": "700",
+     "size": "42.2893px",
+     "lineHeight": "50.7471px",
+     "letterSpacing": "-1.26868px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "106px"
+    },
+    "body": {
+     "sample": "By using this site, you agree to the storing of cookies on y",
+     "family": "\"Atlas Typewriter\", sans-serif",
+     "weight": "400",
+     "size": "10.5723px",
+     "lineHeight": "16.9157px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "793px"
+    },
+    "link": {
+     "sample": "Careers",
+     "family": "\"Barlow Condensed\", sans-serif",
+     "weight": "500",
+     "size": "10.5723px",
+     "lineHeight": "16.9157px",
+     "letterSpacing": "1.05723px",
+     "transform": "uppercase",
+     "color": "#ffffff",
+     "maxWidth": "40px"
+    },
+    "button": {
+     "sample": "×",
+     "family": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+     "weight": "400",
+     "size": "24px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#1a1a1a",
+     "maxWidth": "32px"
+    },
+    "small": {
+     "sample": "Backed bygreat investors & ANGELS",
+     "family": "\"Atlas Typewriter\", sans-serif",
+     "weight": "400",
+     "size": "14.0964px",
+     "lineHeight": "22.0257px",
+     "letterSpacing": "2.81929px",
+     "transform": "uppercase",
+     "color": "#000000",
+     "maxWidth": "1280px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Atlas Typewriter 400",
+     15526
+    ],
+    [
+     "Gt Alpina Condensed 100",
+     3429
+    ],
+    [
+     "Barlow Condensed 700",
+     528
+    ],
+    [
+     "Barlow Condensed 500",
+     196
+    ],
+    [
+     "math 400",
+     161
+    ],
+    [
+     "GT Alpina Condensed 100",
+     91
+    ],
+    [
+     "Inter 700",
+     71
+    ],
+    [
+     "Atlas Typewriter 700",
+     60
+    ],
+    [
+     "Inter 400",
+     41
+    ],
+    [
+     "Gt Alpina Condensed 100 italic",
+     18
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "11px",
+     15214
+    ],
+    [
+     "21px",
+     3252
+    ],
+    [
+     "14px",
+     653
+    ],
+    [
+     "39px",
+     304
+    ],
+    [
+     "12px",
+     161
+    ],
+    [
+     "16px",
+     144
+    ],
+    [
+     "46px",
+     91
+    ],
+    [
+     "42px",
+     78
+    ],
+    [
+     "106px",
+     72
+    ],
+    [
+     "78px",
+     53
+    ],
+    [
+     "54px",
+     32
+    ],
+    [
+     "70px",
+     24
+    ]
+   ],
+   "loadedFaces": [
+    "webflow-icons normal normal",
+    "Gt Alpina Condensed 100 italic",
+    "Barlow Condensed 700 normal",
+    "Gt Alpina Condensed 400 normal",
+    "Barlow Condensed 500 normal",
+    "Gt Alpina Condensed 100 normal",
+    "MJXZERO normal normal",
+    "MJXTEX normal normal",
+    "MJXTEX-I normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "webflow-icons",
+     "weight": "normal",
+     "src": "data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "General Sans",
+     "weight": "500",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/667150f66409572775122b5a_GeneralSans-Medium.woff2",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "General Sans",
+     "weight": "400",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/667150f66409572775122b62_GeneralSans-Regular.woff2",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Gt Alpina Condensed",
+     "weight": "100",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/66a11f4b6d76d15d97368c2a_GT-Alpina-Condensed-Thin-Italic.woff2",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Barlow Condensed",
+     "weight": "700",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/66717c8773978729ad938613_BarlowCondensed-Bold.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Atlas Typewriter",
+     "weight": "500",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6671f091a4990f6b81f19c7f_AtlasTypewriter-Medium-Web.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Atlas Typewriter",
+     "weight": "400",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6671f09149c1b5c22b41fa6e_AtlasTypewriter-Regular-Web.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Gt Alpina Condensed",
+     "weight": "300",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6671f0d2fb63cd11fb3f957d_GT-Alpina-Condensed-Light.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Gt Alpina Condensed",
+     "weight": "400",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6671f0d2fbc98cfbee5c894d_GT-Alpina-Condensed-Regular.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Barlow Condensed",
+     "weight": "500",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6673d90d259d4e83738c748b_BarlowCondensed-Medium.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Barlow Condensed",
+     "weight": "300",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6673d9117506302f805d1efd_BarlowCondensed-Light.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Gt Alpina Condensed",
+     "weight": "100",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/667e6f7042f6951f67dad68c_GT-Alpina-Condensed-Thin.woff",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Ibmplexsans",
+     "weight": "600",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6734cf7d8d103c0ae8c7d0ec_IBMPlexSans-SemiBold.ttf",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    },
+    {
+     "family": "Ibmplexsans",
+     "weight": "500",
+     "src": "https://cdn.prod.website-files.com/667150f66409572775122b43/6734cf7d1bd9c6be2e75435c_IBMPlexSans-MediumItalic.ttf",
+     "sheet": "https://cdn.prod.website-files.com/667150f66409572775122b43/css/ext-eclipse-staging.shared.204e82855.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "22.0257px",
+     142
+    ],
+    [
+     "50%",
+     80
+    ],
+    [
+     "88.1027px",
+     10
+    ],
+    [
+     "21.1446px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+     10
+    ],
+    [
+     "rgba(0, 0, 0, 0.1) 7px 7px 12px 0px",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "9px",
+     155
+    ],
+    [
+     "28px",
+     148
+    ],
+    [
+     "4px",
+     27
+    ],
+    [
+     "14px",
+     19
+    ],
+    [
+     "16px",
+     13
+    ],
+    [
+     "35px",
+     12
+    ],
+    [
+     "18px",
+     10
+    ],
+    [
+     "21px",
+     10
+    ],
+    [
+     "1px",
+     9
+    ],
+    [
+     "42px",
+     7
+    ],
+    [
+     "56px",
+     4
+    ],
+    [
+     "46px",
+     4
+    ],
+    [
+     "2px",
+     4
+    ],
+    [
+     "12px",
+     2
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1216px",
+     20
+    ],
+    [
+     "1134px",
+     4
+    ],
+    [
+     "640px",
+     4
+    ],
+    [
+     "1195px",
+     3
+    ],
+    [
+     "1215px",
+     1
+    ]
+   ],
+   "grids": [
+    "2 cols, gap 51.0996px",
+    "2 cols, gap 1px",
+    "3 cols, gap 1px",
+    "2 cols, gap 16px",
+    "2 cols, gap 8.81027px",
+    "3 cols, gap 21.1446px",
+    "1 cols, gap 42.2893px"
+   ],
+   "sections": [
+    {
+     "tag": "nav.nav",
+     "h": 57,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "header.section",
+     "h": 900,
+     "padY": "112.771px 211.446px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "section.section",
+     "h": 74,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.section",
+     "h": 761,
+     "padY": "21.1446px 21.1446px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "section.section",
+     "h": 74,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.section",
+     "h": 1280,
+     "padY": "0px 0px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "section.section",
+     "h": 406,
+     "padY": "105.723px 105.723px",
+     "bg": null
+    },
+    {
+     "tag": "section.section",
+     "h": 580,
+     "padY": "1px 1px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "section.section",
+     "h": 589,
+     "padY": "21.1446px 21.1446px",
+     "bg": null
+    },
+    {
+     "tag": "section.section",
+     "h": 861,
+     "padY": "132.154px 63.4339px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "section.section",
+     "h": 717,
+     "padY": "21.1446px 21.1446px",
+     "bg": null
+    },
+    {
+     "tag": "section.section",
+     "h": 564,
+     "padY": "105.723px 105.723px",
+     "bg": "#000000"
+    },
+    {
+     "tag": "footer.footer",
+     "h": 365,
+     "padY": "42.2893px 42.2893px",
+     "bg": "#a1fea0"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     114
+    ],
+    [
+     "0.2s",
+     101
+    ],
+    [
+     "0.8s",
+     9
+    ],
+    [
+     "0.15s",
+     3
+    ],
+    [
+     "1s",
+     3
+    ],
+    [
+     "0.1s",
+     1
+    ],
+    [
+     "0.4s",
+     1
+    ],
+    [
+     "0.5s",
+     1
+    ],
+    [
+     "0.7s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     202
+    ],
+    [
+     "cubic-bezier(0.165, 0.84, 0.44, 1)",
+     20
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     9
+    ],
+    [
+     "cubic-bezier(0.4, 0.01, 0.165, 0.99)",
+     2
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "opacity",
+     105
+    ],
+    [
+     "transform",
+     78
+    ],
+    [
+     "color",
+     11
+    ],
+    [
+     "background-color",
+     10
+    ],
+    [
+     "box-shadow",
+     10
+    ],
+    [
+     "border-color",
+     10
+    ],
+    [
+     "all",
+     9
+    ],
+    [
+     "stroke-dashoffset",
+     1
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "scroll 20s linear",
+     4
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "scroll",
+     "steps": "0%{transform: translateX(0px);} 100%{transform: translateX(-50%);}"
+    },
+    {
+     "name": "spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    }
+   ],
+   "hoverRules": [
+    "a:active, a:hover { outline: 0px; }",
+    ".w-lightbox-control:hover { opacity: 1; }",
+    ".w-lightbox-inactive, .w-lightbox-inactive:hover { opacity: 0; pointer-events: none; }",
+    "a:hover { text-decoration: none; }",
+    ".btn:hover { background-color: var(--colors-all--mint-green); color: var(--colors-all--black); }",
+    ".btn.cc-light:hover { background-color: var(--colors-all--mint-green); }",
+    ".btn.cc-secondary:hover { border-color: var(--colors-all--mint-green); background-color: var(--colors-all--mint-green); }",
+    ".btn.cc-secondary.cc-light:hover { box-shadow: rgba(255, 255, 255, 0.15) 0px 0px 0px 100px inset; }",
+    ".btn.cc-large:hover { background-color: var(--colors-all--white); }",
+    ".btn.cc-tertiary:hover { background-color: var(--colors-all--black); color: var(--colors-all--mint-green); }",
+    ".btn.cc-accent:hover { background-color: var(--colors-all--white); }",
+    ".btn.cc-inverse:hover { border-color: var(--colors-all--black); background-color: rgba(161, 254, 160, 0); }",
+    ".btn.cc-outline:hover { border-color: var(--colors-all--mint-green); background-color: var(--colors-all--mint-green); }",
+    ".btn.cc-accent-inverse:hover { border-color: var(--colors-all--black); background-color: var(--colors-all--white); }",
+    ".btn.cc-inverse-outline:hover { background-color: var(--colors-all--white); color: var(--colors-all--black); }",
+    ".input:hover, .input:focus { border-color: var(--colors-all--primary); }",
+    ".input-radio:hover { border-color: var(--colors-all--primary); background-color: var(--colors-all--light-gray); }",
+    ".input-radio.cc-light:hover { background-color: var(--colors-all--mid-gray); }",
+    ".input-check:hover { border-color: var(--colors-all--primary); background-color: var(--colors-all--light-gray); }",
+    ".input-check.cc-light:hover { background-color: var(--colors-all--mid-gray); }",
+    ".styles__nav-link:hover, .styles__nav-link.w--current { text-decoration: underline; }",
+    ".styles__nav-link.cc-cta:hover { background-color: var(--colors-all--dark-gray); text-decoration: none; }",
+    ".nav-link:hover { opacity: 0.7; }",
+    ".d_nav-brand:hover { color: var(--colors-all--mint-green); }",
+    ".b-logo:hover { font-style: italic; }",
+    ".footer-link:hover { opacity: 0.7; }",
+    ".footer-social:hover { opacity: 0.7; }",
+    ".blog-slide:hover { transform: translate(0px, -0.25rem); }",
+    ".nav-social:hover { color: var(--colors-all--mint-green); }",
+    ".b_cta-social:hover { color: var(--colors-all--white); }",
+    ".fs-cc-prefs_close:hover { background-color: var(--colors-all--black); color: var(--colors-all--white); }",
+    ".fs-cc-prefs_checkbox:hover { background-color: rgba(0, 0, 0, 0.05); }",
+    ".inline-cookie-button:hover { background-color: var(--colors-all--white); color: rgb(0, 0, 0) !important; }",
+    ".collection-item:hover { background-color: rgb(161, 254, 160); padding-left: 1rem; padding-right: 22px; }",
+    ".eco-link.text-20.u-mb-0:hover { color: var(--colors-all--primary); }",
+    ".eco-web:hover { opacity: 1; }",
+    ".eco-discord:hover { opacity: 1; }",
+    ".eco-x:hover { opacity: 1; }",
+    ".eco-filter-button:hover { color: var(--colors-all--white); background-color: rgb(0, 0, 0); }",
+    ".eco-filter-button.fs-cmsfilter_active:hover { background-color: rgb(0, 0, 0); }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": [
+   "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+ },
+ "composition": {
+  "url": "https://www.eclipse.xyz/",
+  "page": {
+   "screens": 8.1,
+   "sections": 12,
+   "avgSectionScreens": 0.66
+  },
+  "hero": {
+   "kind": "marquee",
+   "screens": 0.08,
+   "headingPx": 39,
+   "heading": "ETHEREUM’S FASTEST LAYER 2",
+   "imageShare": 0,
+   "align": "n/a"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 23,
+   "burgerOnDesktop": false,
+   "height": 57
+  },
+  "fixedOrSticky": [
+   "div.eclipse-notice 1280x76 @top",
+   "div.fs-cc-banner_component 1280x64 @bottom",
+   "div.terms_banner 1280x900 @top",
+   "nav.nav 1280x57 @top"
+  ],
+  "outline": [
+   "0. header · 1 screens · full-bleed · \"SOLANA\"",
+   "1. marquee · 0.08 screens · full-bleed · \"ETHEREUM’S FASTEST LAYER 2\"",
+   "2. full-bleed media · 0.85 screens · full-bleed",
+   "3. marquee · 0.08 screens · full-bleed · \"ETHEREUM’S FASTEST LAYER 2\"",
+   "4. split text + media · 1.42 screens · full-bleed · \"SOLANA’S SPEED\"",
+   "5. split text + media · 0.45 screens · full-bleed · \"PUSH ONCHAIN WITH ECLIPSE\"",
+   "6. grid of 3 equal items · 0.64 screens · full-bleed · \"Defi\"",
+   "7. heading + grid of 3 equal items · 0.65 screens · full-bleed · \"BUILD\"",
+   "8. heading + grid of 71 equal items · 0.96 screens · full-bleed",
+   "9. stacked list of 3 · 0.8 screens · full-bleed · \"GREAT INVESTORS & ANGELS\"",
+   "10. stacked list of 3 · 0.63 screens · full-bleed · \"JOIN THE\"",
+   "11. footer · 0.41 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "header.section",
+    "kind": "header",
+    "repeat": 6,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 5,
+    "imageShare": 2.69,
+    "textChars": 135,
+    "align": "center",
+    "headingPx": 160,
+    "heading": "SOLANA"
+   },
+   {
+    "i": 1,
+    "el": "section.section",
+    "kind": "marquee",
+    "repeat": 4,
+    "screens": 0.08,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 148,
+    "align": "n/a",
+    "headingPx": 39,
+    "heading": "ETHEREUM’S FASTEST LAYER 2"
+   },
+   {
+    "i": 2,
+    "el": "section.section",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 0.85,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.97,
+    "textChars": 1537,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 3,
+    "el": "section.section",
+    "kind": "marquee",
+    "repeat": 4,
+    "screens": 0.08,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 148,
+    "align": "n/a",
+    "headingPx": 39,
+    "heading": "ETHEREUM’S FASTEST LAYER 2"
+   },
+   {
+    "i": 4,
+    "el": "section.section",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 1.42,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 2,
+    "items": 4,
+    "mediaCount": 2,
+    "imageShare": 0.5,
+    "textChars": 327,
+    "align": "start",
+    "headingPx": 106,
+    "heading": "SOLANA’S SPEED"
+   },
+   {
+    "i": 5,
+    "el": "section.section",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 0.45,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.26,
+    "textChars": 23,
+    "align": "start",
+    "headingPx": 106,
+    "heading": "PUSH ONCHAIN WITH ECLIPSE"
+   },
+   {
+    "i": 6,
+    "el": "section.section",
+    "kind": "grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.64,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 3,
+    "imageShare": 0.22,
+    "textChars": 263,
+    "align": "center",
+    "headingPx": 56,
+    "heading": "Defi"
+   },
+   {
+    "i": 7,
+    "el": "section.section",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.65,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 184,
+    "align": "center",
+    "headingPx": 106,
+    "heading": "BUILD"
+   },
+   {
+    "i": 8,
+    "el": "section.section",
+    "kind": "heading + grid of 71 equal items",
+    "repeat": 71,
+    "screens": 0.96,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.42,
+    "textChars": 35917,
+    "align": "start",
+    "headingPx": 499,
+    "heading": ""
+   },
+   {
+    "i": 9,
+    "el": "section.section",
+    "kind": "stacked list of 3",
+    "repeat": 14,
+    "screens": 0.8,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 199,
+    "align": "center",
+    "headingPx": 70,
+    "heading": "GREAT INVESTORS & ANGELS"
+   },
+   {
+    "i": 10,
+    "el": "section.section",
+    "kind": "stacked list of 3",
+    "repeat": 7,
+    "screens": 0.63,
+    "fullBleed": true,
+    "bg": "rgb(0, 0, 0)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.05,
+    "textChars": 67,
+    "align": "center",
+    "headingPx": 85,
+    "heading": "JOIN THE"
+   },
+   {
+    "i": 11,
+    "el": "footer.footer",
+    "kind": "footer",
+    "repeat": 7,
+    "screens": 0.41,
+    "fullBleed": true,
+    "bg": "rgb(161, 254, 160)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.33,
+    "textChars": 126,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ },
+ "url": "https://www.eclipse.xyz/"
+}

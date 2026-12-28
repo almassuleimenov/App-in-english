@@ -1,0 +1,85 @@
+{
+  "lineup": {
+    "ranking": ["D", "E", "B", "A", "C"],
+    "notes": {
+      "D": "Strongest: the drawn 'Design Quiz' lettering, the thick-line play button and the bare grid are one voice, and there is exactly one thing to press; the footer logos and links are tiny.",
+      "E": "The custom LEXI'S WORLD wordmark, the character and the on-card keyboard explain the product without reading; the plain white shell and default cyan pill are weaker than the artwork.",
+      "B": "Two flat colours and one object, a pile of cards, hold both screens together and the big 100 lands; the topic tiles are uniform, their icons are stock line icons, and the back of the card is two small text groups with a hole between them.",
+      "A": "Neat type and spacing, but the first screen is a blurred gradient with a ghosted word and a cropped tab, and the second is the usual heading, paragraph, rounded screenshot sequence.",
+      "C": "Lively portraits, but at this size the first screen is three stamps on an empty page and on the second the FILTROS and BUSCAR labels run into the pictures and cannot be read."
+    },
+    "looks_machine_made": [
+      { "entry": "A", "because": "Mildly: blurred blue gradient behind a translucent panel, then repeated heading + grey paragraph + rounded screenshot on a gradient. It reads as a product-page template, though the logo and interface content look authored." }
+    ]
+  },
+  "remembered": "A cream pile of cards on flat blue, with red tabs sticking out of its side.",
+  "scores": {
+    "design": { "score": 7, "evidence": "Light theme has a firm two-colour scheme, one repeated object and a confident large word set low on the card. It loses ground on the back (example about 22 px and its translation about 18 px around a void of roughly 250 px), in the dark theme (dull grey card outshone by solid red and green buttons) and on the result screen (saturated red slab on saturated blue)." },
+    "usability": { "score": 7, "evidence": "Card, two labelled buttons in the thumb zone, undo and a counter make the loop obvious, and the buttons mirror the swipe directions. But the home screen shows 100 learned words above eight tiles that all say 0 / 100, with no way back into the started topic in view; the tap hint sits on top of the answer buttons; swiping is never mentioned in the screens shown." },
+    "creativity": { "score": 7, "evidence": "The pile is a real idea for this product and is carried through: topics are piles, the result splits into a thick pile of 97 and a thin one of 3, missed words become tabs. The tabs are the most original part and also the least legible: about 12 px slivers." },
+    "content": { "score": 7, "evidence": "Real words, transcriptions and natural example sentences with good Russian ('Экотуризм приносит деревням деньги и не вредит лесу'). Interface wording is weaker: 'Ответы с первого раза' is a cryptic subtitle and 'Повторить сложные' does not say how many words." }
+  },
+  "issues": [
+    {
+      "severity": "major",
+      "where": "Card back, light and dark",
+      "what": "Translation and transcription are pinned to the top, the example and its translation to the bottom, with about 250 px of nothing between. The example is about 22 px and its translation about 18 px, on a card whose front carries a word at nearly 60 px. The translation also changes size from card to card ('достопримечательность' is far smaller than 'экотуризм').",
+      "why": "This is the side where learning happens. The eye has to jump across a hole to link the meaning to its use, and the text is small although large type was asked for and space is free.",
+      "fix": "Keep the order. Set the example at 28-30 px and its Russian translation at 20-22 px, so the lower group grows upward and the gap falls to about 80-120 px. Use one translation size of about 32 px for ordinary words and step down only for words that do not fit the card width."
+    },
+    {
+      "severity": "major",
+      "where": "Dark theme, card screens",
+      "what": "The card is flat mid-grey on near-black and the pile's lower edges almost disappear, while 'Не знаю' and 'Знаю' become solid saturated red and green blocks. In light the same buttons are quiet cream with coloured words.",
+      "why": "The buttons become the brightest thing on the screen and the card, meant to be the main element, recedes. The theme feels like a different, more ordinary app.",
+      "fix": "Use the light theme's button logic: card-coloured buttons with red and green lettering lightened until readable on the grey. Lighten the edges of the cards beneath so each layer of the pile is visible against the background."
+    },
+    {
+      "severity": "major",
+      "where": "Topic list, first screen",
+      "what": "The header says 100 words learned, but all eight visible topics read 0 / 100. The topic in which those words were learned is somewhere below, and nothing leads back to it. '0 / 100' is as heavy as the topic name and repeats eight times.",
+      "why": "A daily user opens the app to continue. Here they must scroll and search among identical tiles, and their progress appears to contradict itself.",
+      "fix": "Place the most recently opened unfinished topic first, as a full-width pile, then the other started topics, then untouched ones, with completed topics last. Set '0 / 100' in regular weight and reserve bold for topics with progress."
+    },
+    {
+      "severity": "major",
+      "where": "Coloured tabs at the pile's right edge",
+      "what": "The tabs are blank red slivers about 12 px wide, jammed between the pile and the screen edge. Three are showing while the counter reads 1 / 100, and their spacing is even in the light frame but irregular in the dark one.",
+      "why": "This is the app's own idea, yet a new user cannot tell whether it means three missed words, three repeats or a rendering error.",
+      "fix": "Narrow the pile by about 12 px on the right so tabs project 20-24 px and stop at least 8 px from the screen edge. Show exactly one tab per word waiting to return, and make the tab visibly slide out of the pile when 'Не знаю' is pressed so its meaning is learned once."
+    },
+    {
+      "severity": "major",
+      "where": "Result screen",
+      "what": "The strongest element is a full-width pure red 'Повторить сложные' button on bright blue. Above it 'Ответы с первого раза' needs decoding, and the finished progress bar, 100 / 100 and back arrow remain although 'К темам' does the same job.",
+      "why": "Red elsewhere means 'I don't know', and on a wide button it reads as delete or warning. It pulls attention from 97, the number the user earned.",
+      "fix": "Make the main button black with cream text, inverted in dark, and word it 'Повторить 3 слова'. Leave 'Начать тему заново' as a plain text link. Replace the subtitle with 'Сразу вспомнили 97 из 100'. Drop the progress bar and counter here."
+    },
+    {
+      "severity": "minor",
+      "where": "Card front, hint under the pile",
+      "what": "'Нажмите, чтобы увидеть перевод' sits about 12 px above the answer buttons and about 60 px below the card, and does not say what to press.",
+      "why": "By proximity it describes the buttons, so a first-time user may press 'Знаю' to see the translation and record an answer by mistake.",
+      "fix": "Move it to about 16 px under the pile, leave the larger gap above the buttons, and write 'Коснитесь карточки, чтобы увидеть перевод'. Show it only for the first few cards."
+    },
+    {
+      "severity": "minor",
+      "where": "Marked word on the back, and the pile's upper right edge",
+      "what": "The blue mark sticks out left of the text margin and nearly touches the following word ('Ecotourism' against 'brings'). A dark shadow sliver shows along the upper right edge of the pile in the light theme.",
+      "why": "With so few elements on screen, each small misfit is noticed, and the user sees them a hundred times per topic.",
+      "fix": "Reduce the mark's side padding to about 2 px so a normal word space remains visible after it. Remove the dark sliver, or give that edge the same soft shadow as the bottom of the pile."
+    }
+  ],
+  "remove": [
+    "Progress bar and 100 / 100 counter on the result screen",
+    "The tap hint after the first few cards",
+    "Solid red and green button fills in the dark theme",
+    "Two or three of the stacked edge lines under each topic tile: at tile size they become stripes"
+  ],
+  "keep": [
+    "Cream pile on flat blue, with pile thickness showing quantity (97 against 3)",
+    "The large English word set low and left on an otherwise empty card front",
+    "Two answer buttons in the thumb zone, placed on the same sides as the swipes"
+  ],
+  "one_change": "Recompose the card back: enlarge the example and its translation to fill the void, so the side where the user learns is as confident as the front."
+}

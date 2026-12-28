@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "family-001",
+    "word": "upbringing",
+    "partOfSpeech": "noun",
+    "translation": "воспитание",
+    "transcription": "/ˈʌpbrɪŋɪŋ/",
+    "example": "His strict upbringing taught him to be careful with money.",
+    "exampleTranslation": "Строгое воспитание научило его бережно относиться к деньгам.",
+    "level": "B2"
+  },
+  {
+    "id": "family-002",
+    "word": "bring up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "воспитывать, растить",
+    "transcription": "/brɪŋ ʌp/",
+    "example": "It is not easy to bring up three children alone.",
+    "exampleTranslation": "Нелегко одной растить троих детей.",
+    "level": "B1"
+  },
+  {
+    "id": "family-003",
+    "word": "nuclear family",
+    "partOfSpeech": "noun",
+    "translation": "нуклеарная семья (родители и дети)",
+    "transcription": "/ˌnjuːkliə ˈfæməli/",
+    "example": "The nuclear family became the normal pattern in industrial towns.",
+    "exampleTranslation": "В промышленных городах нормой стала семья из родителей и детей.",
+    "level": "C1"
+  },
+  {
+    "id": "family-004",
+    "word": "extended family",
+    "partOfSpeech": "noun",
+    "translation": "большая семья (со всеми родственниками)",
+    "transcription": "/ɪkˌstendɪd ˈfæməli/",
+    "example": "Our extended family gathers in the village every New Year.",
+    "exampleTranslation": "Вся наша большая родня каждый Новый год собирается в деревне.",
+    "level": "B2"
+  },
+  {
+    "id": "family-005",
+    "word": "single parent",
+    "partOfSpeech": "noun",
+    "translation": "одинокий родитель",
+    "transcription": "/ˌsɪŋɡl ˈpeərənt/",
+    "example": "A single parent often has to balance two jobs and childcare.",
+    "exampleTranslation": "Одинокому родителю часто приходится совмещать две работы и заботу о детях.",
+    "level": "B2"
+  },
+  {
+    "id": "family-006",
+    "word": "sibling",
+    "partOfSpeech": "noun",
+    "translation": "брат или сестра",
+    "transcription": "/ˈsɪblɪŋ/",
+    "example": "Having an older sibling helps many children to talk earlier.",
+    "exampleTranslation": "Старший брат или сестра помогает многим детям раньше заговорить.",
+    "level": "B2"
+  },
+  {
+    "id": "family-007",
+    "word": "only child",
+    "partOfSpeech": "noun",
+    "translation": "единственный ребёнок",
+    "transcription": "/ˌəʊnli ˈtʃaɪld/",
+    "example": "As an only child, she learned to entertain herself.",
+    "exampleTranslation": "Будучи единственным ребёнком, она научилась сама себя развлекать.",
+    "level": "B1"
+  },
+  {
+    "id": "family-008",
+    "word": "relative",
+    "partOfSpeech": "noun",
+    "translation": "родственник",
+    "transcription": "/ˈrelətɪv/",
+    "example": "A distant relative left him a house in Wales.",
+    "exampleTranslation": "Дальний родственник оставил ему в наследство дом в Уэльсе.",
+    "level": "B1"
+  },
+  {
+    "id": "family-009",
+    "word": "ancestor",
+    "partOfSpeech": "noun",
+    "translation": "предок",
+    "transcription": "/ˈænsestə/",
+    "example": "One ancestor of mine was a sailor from Portugal.",
+    "exampleTranslation": "Один из моих предков был моряком из Португалии.",
+    "level": "B2"
+  },
+  {
+    "id": "family-010",
+    "word": "descendant",
+    "partOfSpeech": "noun",
+    "translation": "потомок",
+    "transcription": "/dɪˈsendənt/",
+    "example": "She claims to be a descendant of a famous Scottish poet.",
+    "exampleTranslation": "Она утверждает, что является потомком знаменитого шотландского поэта.",
+    "level": "C1"
+  },
+  {
+    "id": "family-011",
+    "word": "childhood",
+    "partOfSpeech": "noun",
+    "translation": "детство",
+    "transcription": "/ˈtʃaɪldhʊd/",
+    "example": "He spent most of his childhood on a small farm.",
+    "exampleTranslation": "Большую часть детства он провёл на маленькой ферме.",
+    "level": "B1"
+  },
+  {
+    "id": "family-012",
+    "word": "adolescence",
+    "partOfSpeech": "noun",
+    "translation": "подростковый возраст",
+    "transcription": "/ˌædəˈlesns/",
+    "example": "For most people, friendships become especially important during adolescence.",
+    "exampleTranslation": "Для большинства людей дружба становится особенно важной в подростковом возрасте.",
+    "level": "C1"
+  },
+  {
+    "id": "family-013",
+    "word": "adolescent",
+    "partOfSpeech": "noun",
+    "translation": "подросток",
+    "transcription": "/ˌædəˈlesnt/",
+    "example": "An adolescent needs more sleep than most adults realise.",
+    "exampleTranslation": "Подростку нужно больше сна, чем думает большинство взрослых.",
+    "level": "C1"
+  },
+  {
+    "id": "family-014",
+    "word": "toddler",
+    "partOfSpeech": "noun",
+    "translation": "малыш (1–3 лет)",
+    "transcription": "/ˈtɒdlə/",
+    "example": "The toddler took his first steps in the garden.",
+    "exampleTranslation": "Малыш сделал свои первые шаги в саду.",
+    "level": "B2"
+  },
+  {
+    "id": "family-015",
+    "word": "infant",
+    "partOfSpeech": "noun",
+    "translation": "младенец",
+    "transcription": "/ˈɪnfənt/",
+    "example": "An infant recognises its mother's voice from birth.",
+    "exampleTranslation": "Младенец узнаёт голос матери с самого рождения.",
+    "level": "B2"
+  },
+  {
+    "id": "family-016",
+    "word": "parenthood",
+    "partOfSpeech": "noun",
+    "translation": "родительство",
+    "transcription": "/ˈpeərənthʊd/",
+    "example": "Nothing really prepares you for the challenges of parenthood.",
+    "exampleTranslation": "Ничто по-настоящему не готовит к трудностям родительства.",
+    "level": "C1"
+  },
+  {
+    "id": "family-017",
+    "word": "childcare",
+    "partOfSpeech": "noun",
+    "translation": "уход за детьми",
+    "transcription": "/ˈtʃaɪldkeə/",
+    "example": "The high cost of childcare keeps many mothers at home.",
+    "exampleTranslation": "Из-за дорогих детских садов и нянь многие матери сидят дома.",
+    "level": "B2"
+  },
+  {
+    "id": "family-018",
+    "word": "nursery",
+    "partOfSpeech": "noun",
+    "translation": "детский сад, ясли",
+    "transcription": "/ˈnɜːsəri/",
+    "example": "Our daughter goes to nursery three mornings a week.",
+    "exampleTranslation": "Наша дочь ходит в детский сад три раза в неделю по утрам.",
+    "level": "B1"
+  },
+  {
+    "id": "family-019",
+    "word": "babysitter",
+    "partOfSpeech": "noun",
+    "translation": "няня (на время)",
+    "transcription": "/ˈbeɪbisɪtə/",
+    "example": "We could not go out because the babysitter was ill.",
+    "exampleTranslation": "Мы не смогли никуда пойти, потому что няня заболела.",
+    "level": "B1"
+  },
+  {
+    "id": "family-020",
+    "word": "maternity leave",
+    "partOfSpeech": "noun",
+    "translation": "отпуск по беременности и родам",
+    "transcription": "/məˈtɜːnəti liːv/",
+    "example": "She returned to the office after a year of maternity leave.",
+    "exampleTranslation": "Она вернулась в офис после года отпуска по уходу за ребёнком.",
+    "level": "B2"
+  },
+  {
+    "id": "family-021",
+    "word": "paternity leave",
+    "partOfSpeech": "noun",
+    "translation": "отпуск для отцов",
+    "transcription": "/pəˈtɜːnəti liːv/",
+    "example": "Few fathers take the full paternity leave they are offered.",
+    "exampleTranslation": "Мало кто из отцов полностью использует положенный им отпуск.",
+    "level": "C1"
+  },
+  {
+    "id": "family-022",
+    "word": "stay-at-home parent",
+    "partOfSpeech": "noun",
+    "translation": "родитель-домохозяин",
+    "transcription": "/ˌsteɪ ət həʊm ˈpeərənt/",
+    "example": "He enjoys being a stay-at-home parent while his wife works.",
+    "exampleTranslation": "Ему нравится сидеть дома с детьми, пока жена работает.",
+    "level": "B2"
+  },
+  {
+    "id": "family-023",
+    "word": "breadwinner",
+    "partOfSpeech": "noun",
+    "translation": "кормилец семьи",
+    "transcription": "/ˈbredwɪnə/",
+    "example": "In many households the woman is now the main breadwinner.",
+    "exampleTranslation": "Во многих семьях теперь главный кормилец — женщина.",
+    "level": "C1"
+  },
+  {
+    "id": "family-024",
+    "word": "household chores",
+    "partOfSpeech": "noun",
+    "translation": "домашние дела",
+    "transcription": "/ˌhaʊshəʊld ˈtʃɔːz/",
+    "example": "Children should help with household chores from an early age.",
+    "exampleTranslation": "Дети должны с малых лет помогать по дому.",
+    "level": "B2"
+  },
+  {
+    "id": "family-025",
+    "word": "role model",
+    "partOfSpeech": "noun",
+    "translation": "пример для подражания",
+    "transcription": "/ˈrəʊl ˌmɒdl/",
+    "example": "An older cousin can be a powerful role model.",
+    "exampleTranslation": "Старший двоюродный брат может стать сильным примером для подражания.",
+    "level": "B2"
+  },
+  {
+    "id": "family-026",
+    "word": "take after",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть похожим на (родственника)",
+    "transcription": "/teɪk ˈɑːftə/",
+    "example": "I take after my father in both looks and temper.",
+    "exampleTranslation": "Я похож на отца и внешностью, и характером.",
+    "level": "B2"
+  },
+  {
+    "id": "family-027",
+    "word": "look after",
+    "partOfSpeech": "phrasal verb",
+    "translation": "присматривать за",
+    "transcription": "/lʊk ˈɑːftə/",
+    "example": "My grandparents look after the twins on Fridays.",
+    "exampleTranslation": "По пятницам за близнецами присматривают мои бабушка и дедушка.",
+    "level": "B1"
+  },
+  {
+    "id": "family-028",
+    "word": "grow up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "вырасти, расти",
+    "transcription": "/ɡrəʊ ʌp/",
+    "example": "Children who grow up with animals are often more patient.",
+    "exampleTranslation": "Дети, которые растут рядом с животными, часто терпеливее.",
+    "level": "B1"
+  },
+  {
+    "id": "family-029",
+    "word": "get on well with",
+    "partOfSpeech": "phrasal verb",
+    "translation": "ладить с",
+    "transcription": "/ɡet ɒn wel wɪð/",
+    "example": "I get on well with my brother, although we rarely agree.",
+    "exampleTranslation": "Я хорошо лажу с братом, хотя мы редко соглашаемся.",
+    "level": "B1"
+  },
+  {
+    "id": "family-030",
+    "word": "fall out with",
+    "partOfSpeech": "phrasal verb",
+    "translation": "поссориться с",
+    "transcription": "/fɔːl aʊt wɪð/",
+    "example": "Teenagers often fall out with their parents over small things.",
+    "exampleTranslation": "Подростки часто ссорятся с родителями из-за мелочей.",
+    "level": "B2"
+  },
+  {
+    "id": "family-031",
+    "word": "look up to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "уважать, равняться на",
+    "transcription": "/lʊk ʌp tə/",
+    "example": "Younger children naturally look up to their older brothers and sisters.",
+    "exampleTranslation": "Младшие дети обычно равняются на старших братьев и сестёр.",
+    "level": "B2"
+  },
+  {
+    "id": "family-032",
+    "word": "tell off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "отчитать, отругать",
+    "transcription": "/tel ɒf/",
+    "example": "Do not tell off a child in front of other people.",
+    "exampleTranslation": "Не отчитывайте ребёнка при посторонних людях.",
+    "level": "B2"
+  },
+  {
+    "id": "family-033",
+    "word": "spoil",
+    "partOfSpeech": "verb",
+    "translation": "баловать",
+    "transcription": "/spɔɪl/",
+    "example": "Grandparents tend to spoil their grandchildren with sweets.",
+    "exampleTranslation": "Бабушки и дедушки часто балуют внуков сладостями и подарками.",
+    "level": "B2"
+  },
+  {
+    "id": "family-034",
+    "word": "strict",
+    "partOfSpeech": "adjective",
+    "translation": "строгий",
+    "transcription": "/strɪkt/",
+    "example": "Her parents were strict about homework but relaxed about clothes.",
+    "exampleTranslation": "Её родители были строги к домашним заданиям, но не к одежде.",
+    "level": "B1"
+  },
+  {
+    "id": "family-035",
+    "word": "lenient",
+    "partOfSpeech": "adjective",
+    "translation": "снисходительный, мягкий",
+    "transcription": "/ˈliːniənt/",
+    "example": "My mother was far more lenient with my little sister.",
+    "exampleTranslation": "С моей младшей сестрой мама была гораздо снисходительнее.",
+    "level": "C1"
+  },
+  {
+    "id": "family-036",
+    "word": "overprotective",
+    "partOfSpeech": "adjective",
+    "translation": "чрезмерно опекающий",
+    "transcription": "/ˌəʊvəprəˈtektɪv/",
+    "example": "Overprotective parents may prevent children from learning from mistakes.",
+    "exampleTranslation": "Чрезмерно опекающие родители могут помешать детям учиться на своих ошибках.",
+    "level": "C1"
+  },
+  {
+    "id": "family-037",
+    "word": "supportive",
+    "partOfSpeech": "adjective",
+    "translation": "поддерживающий, заботливый",
+    "transcription": "/səˈpɔːtɪv/",
+    "example": "A supportive family makes it easier to take risks.",
+    "exampleTranslation": "Когда семья тебя поддерживает, рисковать становится легче.",
+    "level": "B2"
+  },
+  {
+    "id": "family-038",
+    "word": "affectionate",
+    "partOfSpeech": "adjective",
+    "translation": "ласковый, нежный",
+    "transcription": "/əˈfekʃənət/",
+    "example": "He was an affectionate father who hugged his sons every day.",
+    "exampleTranslation": "Он был ласковым отцом и каждый день обнимал сыновей.",
+    "level": "C1"
+  },
+  {
+    "id": "family-039",
+    "word": "obedient",
+    "partOfSpeech": "adjective",
+    "translation": "послушный",
+    "transcription": "/əˈbiːdiənt/",
+    "example": "An obedient child is not always a happy one.",
+    "exampleTranslation": "Послушный ребёнок — это не всегда счастливый ребёнок.",
+    "level": "B2"
+  },
+  {
+    "id": "family-040",
+    "word": "rebellious",
+    "partOfSpeech": "adjective",
+    "translation": "непокорный, бунтарский",
+    "transcription": "/rɪˈbeljəs/",
+    "example": "She went through a rebellious phase when she was fourteen.",
+    "exampleTranslation": "В четырнадцать лет у неё был бунтарский период.",
+    "level": "C1"
+  },
+  {
+    "id": "family-041",
+    "word": "stubborn",
+    "partOfSpeech": "adjective",
+    "translation": "упрямый",
+    "transcription": "/ˈstʌbən/",
+    "example": "My son is too stubborn to admit he was wrong.",
+    "exampleTranslation": "Мой сын слишком упрям, чтобы признать свою ошибку.",
+    "level": "B2"
+  },
+  {
+    "id": "family-042",
+    "word": "well-behaved",
+    "partOfSpeech": "adjective",
+    "translation": "воспитанный, послушный",
+    "transcription": "/ˌwel bɪˈheɪvd/",
+    "example": "The children were surprisingly well-behaved during the long flight.",
+    "exampleTranslation": "Во время долгого перелёта дети вели себя на удивление хорошо.",
+    "level": "B2"
+  },
+  {
+    "id": "family-043",
+    "word": "mischievous",
+    "partOfSpeech": "adjective",
+    "translation": "озорной",
+    "transcription": "/ˈmɪstʃɪvəs/",
+    "example": "The mischievous boy hid his teacher's glasses in a plant pot.",
+    "exampleTranslation": "Озорной мальчик спрятал очки учителя в цветочный горшок.",
+    "level": "C1"
+  },
+  {
+    "id": "family-044",
+    "word": "marital status",
+    "partOfSpeech": "noun",
+    "translation": "семейное положение",
+    "transcription": "/ˌmærɪtl ˈsteɪtəs/",
+    "example": "You do not have to state your marital status on the form.",
+    "exampleTranslation": "Указывать семейное положение в анкете необязательно.",
+    "level": "B2"
+  },
+  {
+    "id": "family-045",
+    "word": "divorce rate",
+    "partOfSpeech": "noun",
+    "translation": "уровень разводов",
+    "transcription": "/dɪˈvɔːs reɪt/",
+    "example": "The divorce rate is highest among couples who marry young.",
+    "exampleTranslation": "Чаще всего разводятся пары, которые поженились молодыми.",
+    "level": "B2"
+  },
+  {
+    "id": "family-046",
+    "word": "get divorced",
+    "partOfSpeech": "phrase",
+    "translation": "развестись",
+    "transcription": "/ɡet dɪˈvɔːst/",
+    "example": "His parents decided to get divorced when he was seven.",
+    "exampleTranslation": "Его родители решили развестись, когда ему было семь лет.",
+    "level": "B1"
+  },
+  {
+    "id": "family-047",
+    "word": "arranged marriage",
+    "partOfSpeech": "noun",
+    "translation": "брак по договорённости",
+    "transcription": "/əˌreɪndʒd ˈmærɪdʒ/",
+    "example": "My grandparents met through an arranged marriage in Delhi.",
+    "exampleTranslation": "Мои бабушка и дедушка познакомились благодаря браку по договорённости в Дели.",
+    "level": "B2"
+  },
+  {
+    "id": "family-048",
+    "word": "spouse",
+    "partOfSpeech": "noun",
+    "translation": "супруг, супруга",
+    "transcription": "/spaʊs/",
+    "example": "Your spouse can use the gym at a reduced price.",
+    "exampleTranslation": "Ваш супруг или супруга может посещать спортзал со скидкой.",
+    "level": "C1"
+  },
+  {
+    "id": "family-049",
+    "word": "in-laws",
+    "partOfSpeech": "noun",
+    "translation": "родня мужа или жены",
+    "transcription": "/ˈɪn lɔːz/",
+    "example": "We spend every second Christmas with my in-laws.",
+    "exampleTranslation": "Каждое второе Рождество мы проводим с родителями моего супруга.",
+    "level": "B2"
+  },
+  {
+    "id": "family-050",
+    "word": "stepmother",
+    "partOfSpeech": "noun",
+    "translation": "мачеха",
+    "transcription": "/ˈstepmʌðə/",
+    "example": "His stepmother taught him to play the piano.",
+    "exampleTranslation": "Играть на пианино его научила мачеха ещё в детстве.",
+    "level": "B1"
+  },
+  {
+    "id": "family-051",
+    "word": "foster parents",
+    "partOfSpeech": "noun",
+    "translation": "приёмные родители (временная опека)",
+    "transcription": "/ˈfɒstə ˌpeərənts/",
+    "example": "He lived with foster parents until he was eighteen.",
+    "exampleTranslation": "До восемнадцати лет он жил в приёмной семье.",
+    "level": "C1"
+  },
+  {
+    "id": "family-052",
+    "word": "adopt a child",
+    "partOfSpeech": "phrase",
+    "translation": "усыновить ребёнка",
+    "transcription": "/əˈdɒpt ə tʃaɪld/",
+    "example": "They waited four years before they could adopt a child.",
+    "exampleTranslation": "Прежде чем усыновить ребёнка, им пришлось ждать четыре года.",
+    "level": "B2"
+  },
+  {
+    "id": "family-053",
+    "word": "orphan",
+    "partOfSpeech": "noun",
+    "translation": "сирота",
+    "transcription": "/ˈɔːfn/",
+    "example": "The main character is an orphan who grows up at sea.",
+    "exampleTranslation": "Главный герой — сирота, который вырос в море.",
+    "level": "B2"
+  },
+  {
+    "id": "family-054",
+    "word": "legal guardian",
+    "partOfSpeech": "noun",
+    "translation": "законный опекун",
+    "transcription": "/ˌliːɡl ˈɡɑːdiən/",
+    "example": "The form must be signed by a parent or legal guardian.",
+    "exampleTranslation": "Бланк должен подписать родитель или законный опекун.",
+    "level": "C1"
+  },
+  {
+    "id": "family-055",
+    "word": "start a family",
+    "partOfSpeech": "phrase",
+    "translation": "завести детей",
+    "transcription": "/stɑːt ə ˈfæməli/",
+    "example": "Many couples wait until their thirties to start a family.",
+    "exampleTranslation": "Многие пары откладывают рождение детей до тридцати с лишним лет.",
+    "level": "B1"
+  },
+  {
+    "id": "family-056",
+    "word": "expecting a baby",
+    "partOfSpeech": "phrase",
+    "translation": "ждать ребёнка",
+    "transcription": "/ɪkˈspektɪŋ ə ˈbeɪbi/",
+    "example": "My sister is expecting a baby at the end of March.",
+    "exampleTranslation": "Моя сестра ждёт ребёнка в конце марта.",
+    "level": "B1"
+  },
+  {
+    "id": "family-057",
+    "word": "pregnancy",
+    "partOfSpeech": "noun",
+    "translation": "беременность",
+    "transcription": "/ˈpreɡnənsi/",
+    "example": "Doctors advise women to avoid alcohol completely during pregnancy.",
+    "exampleTranslation": "Врачи советуют женщинам полностью отказаться от алкоголя во время беременности.",
+    "level": "B2"
+  },
+  {
+    "id": "family-058",
+    "word": "close-knit",
+    "partOfSpeech": "adjective",
+    "translation": "дружный, сплочённый",
+    "transcription": "/ˌkləʊs ˈnɪt/",
+    "example": "They are a close-knit family who phone each other daily.",
+    "exampleTranslation": "Они дружная семья и каждый день созваниваются.",
+    "level": "C1"
+  },
+  {
+    "id": "family-059",
+    "word": "family ties",
+    "partOfSpeech": "noun",
+    "translation": "семейные узы",
+    "transcription": "/ˌfæməli ˈtaɪz/",
+    "example": "Family ties are particularly strong in southern Italy.",
+    "exampleTranslation": "Семейные узы особенно крепки на юге Италии.",
+    "level": "B2"
+  },
+  {
+    "id": "family-060",
+    "word": "family gathering",
+    "partOfSpeech": "noun",
+    "translation": "семейная встреча",
+    "transcription": "/ˌfæməli ˈɡæðərɪŋ/",
+    "example": "Every family gathering ends with my uncle singing old songs.",
+    "exampleTranslation": "Каждая семейная встреча заканчивается тем, что дядя поёт старые песни.",
+    "level": "B2"
+  },
+  {
+    "id": "family-061",
+    "word": "quality time",
+    "partOfSpeech": "noun",
+    "translation": "время, проведённое вместе с близкими",
+    "transcription": "/ˈkwɒləti taɪm/",
+    "example": "Parents who work late find it hard to spend quality time with children.",
+    "exampleTranslation": "Родителям, которые поздно работают, трудно полноценно проводить время с детьми.",
+    "level": "B2"
+  },
+  {
+    "id": "family-062",
+    "word": "keep in touch",
+    "partOfSpeech": "phrase",
+    "translation": "поддерживать связь",
+    "transcription": "/kiːp ɪn tʌtʃ/",
+    "example": "I keep in touch with my cousins through a group chat.",
+    "exampleTranslation": "С двоюродными братьями и сёстрами я поддерживаю связь через общий чат.",
+    "level": "B1"
+  },
+  {
+    "id": "family-063",
+    "word": "have a lot in common",
+    "partOfSpeech": "phrase",
+    "translation": "иметь много общего",
+    "transcription": "/hæv ə lɒt ɪn ˈkɒmən/",
+    "example": "My sister and I have a lot in common these days.",
+    "exampleTranslation": "Сейчас у нас с сестрой много общего.",
+    "level": "B1"
+  },
+  {
+    "id": "family-064",
+    "word": "sibling rivalry",
+    "partOfSpeech": "noun",
+    "translation": "соперничество между братьями и сёстрами",
+    "transcription": "/ˌsɪblɪŋ ˈraɪvəlri/",
+    "example": "Sibling rivalry usually fades once children leave home.",
+    "exampleTranslation": "Соперничество братьев и сестёр обычно проходит, когда дети уезжают из дома.",
+    "level": "C1"
+  },
+  {
+    "id": "family-065",
+    "word": "family values",
+    "partOfSpeech": "noun",
+    "translation": "семейные ценности",
+    "transcription": "/ˌfæməli ˈvæljuːz/",
+    "example": "Honesty and hard work were our most important family values.",
+    "exampleTranslation": "Честность и труд были нашими главными семейными ценностями.",
+    "level": "B2"
+  },
+  {
+    "id": "family-066",
+    "word": "respect for elders",
+    "partOfSpeech": "phrase",
+    "translation": "уважение к старшим",
+    "transcription": "/rɪˈspekt fər ˈeldəz/",
+    "example": "Respect for elders is taught to children from an early age.",
+    "exampleTranslation": "Уважению к старшим детей учат с раннего возраста.",
+    "level": "B2"
+  },
+  {
+    "id": "family-067",
+    "word": "set an example",
+    "partOfSpeech": "phrase",
+    "translation": "подавать пример",
+    "transcription": "/set ən ɪɡˈzɑːmpl/",
+    "example": "Parents should set an example by reading at home themselves.",
+    "exampleTranslation": "Родители должны подавать пример и сами читать дома.",
+    "level": "B2"
+  },
+  {
+    "id": "family-068",
+    "word": "set boundaries",
+    "partOfSpeech": "phrase",
+    "translation": "устанавливать границы",
+    "transcription": "/set ˈbaʊndriz/",
+    "example": "Children feel safer when adults set boundaries clearly.",
+    "exampleTranslation": "Дети чувствуют себя спокойнее, когда взрослые чётко устанавливают границы.",
+    "level": "C1"
+  },
+  {
+    "id": "family-069",
+    "word": "punishment",
+    "partOfSpeech": "noun",
+    "translation": "наказание",
+    "transcription": "/ˈpʌnɪʃmənt/",
+    "example": "The worst punishment was a weekend without television.",
+    "exampleTranslation": "Самым страшным наказанием были выходные без телевизора.",
+    "level": "B2"
+  },
+  {
+    "id": "family-070",
+    "word": "reward",
+    "partOfSpeech": "verb",
+    "translation": "вознаграждать",
+    "transcription": "/rɪˈwɔːd/",
+    "example": "It is better to reward good behaviour than to criticise mistakes.",
+    "exampleTranslation": "Лучше поощрять хорошее поведение, чем критиковать за ошибки.",
+    "level": "B2"
+  },
+  {
+    "id": "family-071",
+    "word": "praise",
+    "partOfSpeech": "noun",
+    "translation": "похвала",
+    "transcription": "/preɪz/",
+    "example": "Children need honest praise more than expensive toys.",
+    "exampleTranslation": "Искренняя похвала нужна детям больше, чем дорогие игрушки.",
+    "level": "B2"
+  },
+  {
+    "id": "family-072",
+    "word": "encourage",
+    "partOfSpeech": "verb",
+    "translation": "поощрять, подбадривать",
+    "transcription": "/ɪnˈkʌrɪdʒ/",
+    "example": "My parents always encouraged me to ask difficult questions.",
+    "exampleTranslation": "Родители всегда поощряли меня задавать трудные вопросы.",
+    "level": "B1"
+  },
+  {
+    "id": "family-073",
+    "word": "nurture",
+    "partOfSpeech": "verb",
+    "translation": "заботливо растить, развивать",
+    "transcription": "/ˈnɜːtʃə/",
+    "example": "Good schools nurture creativity as well as knowledge.",
+    "exampleTranslation": "Хорошие школы развивают не только знания, но и творческие способности.",
+    "level": "C1"
+  },
+  {
+    "id": "family-074",
+    "word": "neglect",
+    "partOfSpeech": "verb",
+    "translation": "пренебрегать, не заботиться",
+    "transcription": "/nɪˈɡlekt/",
+    "example": "Busy parents sometimes neglect their own health for years.",
+    "exampleTranslation": "Занятые родители иногда годами не заботятся о собственном здоровье.",
+    "level": "C1"
+  },
+  {
+    "id": "family-075",
+    "word": "formative years",
+    "partOfSpeech": "noun",
+    "translation": "годы становления личности",
+    "transcription": "/ˈfɔːmətɪv jɪəz/",
+    "example": "She spent her formative years in a small mountain village.",
+    "exampleTranslation": "Годы становления она провела в маленькой горной деревне.",
+    "level": "C1"
+  },
+  {
+    "id": "family-076",
+    "word": "child development",
+    "partOfSpeech": "noun",
+    "translation": "развитие ребёнка",
+    "transcription": "/ˈtʃaɪld dɪˌveləpmənt/",
+    "example": "Playing with others is essential for healthy child development.",
+    "exampleTranslation": "Для здорового развития ребёнка просто необходима игра с другими детьми.",
+    "level": "B2"
+  },
+  {
+    "id": "family-077",
+    "word": "social skills",
+    "partOfSpeech": "noun",
+    "translation": "навыки общения",
+    "transcription": "/ˈsəʊʃl skɪlz/",
+    "example": "Team games teach social skills that children need for life.",
+    "exampleTranslation": "Командные игры дают навыки общения, которые нужны детям на всю жизнь.",
+    "level": "B2"
+  },
+  {
+    "id": "family-078",
+    "word": "emotional bond",
+    "partOfSpeech": "noun",
+    "translation": "эмоциональная связь",
+    "transcription": "/ɪˌməʊʃənl ˈbɒnd/",
+    "example": "Reading aloud creates a strong emotional bond with a child.",
+    "exampleTranslation": "Чтение вслух создаёт крепкую эмоциональную связь с ребёнком.",
+    "level": "C1"
+  },
+  {
+    "id": "family-079",
+    "word": "unconditional love",
+    "partOfSpeech": "noun",
+    "translation": "безусловная любовь",
+    "transcription": "/ˌʌnkənˌdɪʃənl ˈlʌv/",
+    "example": "All children need unconditional love and a sense of security.",
+    "exampleTranslation": "Всем детям нужны безусловная любовь и чувство защищённости.",
+    "level": "C1"
+  },
+  {
+    "id": "family-080",
+    "word": "independence",
+    "partOfSpeech": "noun",
+    "translation": "самостоятельность",
+    "transcription": "/ˌɪndɪˈpendəns/",
+    "example": "Walking to school alone gives children a feeling of independence.",
+    "exampleTranslation": "Когда дети сами ходят в школу, они чувствуют себя самостоятельными.",
+    "level": "B2"
+  },
+  {
+    "id": "family-081",
+    "word": "leave home",
+    "partOfSpeech": "phrase",
+    "translation": "уехать от родителей",
+    "transcription": "/liːv həʊm/",
+    "example": "Young Italians often do not leave home until they are thirty.",
+    "exampleTranslation": "Молодые итальянцы часто живут с родителями до тридцати лет.",
+    "level": "B1"
+  },
+  {
+    "id": "family-082",
+    "word": "responsible parenting",
+    "partOfSpeech": "noun",
+    "translation": "ответственное воспитание",
+    "transcription": "/rɪˌspɒnsəbl ˈpeərəntɪŋ/",
+    "example": "Responsible parenting means knowing when to say no.",
+    "exampleTranslation": "Ответственное воспитание — это умение вовремя сказать «нет».",
+    "level": "B2"
+  },
+  {
+    "id": "family-083",
+    "word": "parenting style",
+    "partOfSpeech": "noun",
+    "translation": "стиль воспитания",
+    "transcription": "/ˈpeərəntɪŋ staɪl/",
+    "example": "Each parenting style has its own strengths and weaknesses.",
+    "exampleTranslation": "У каждого стиля воспитания есть свои сильные и слабые стороны.",
+    "level": "C1"
+  },
+  {
+    "id": "family-084",
+    "word": "family-friendly",
+    "partOfSpeech": "adjective",
+    "translation": "удобный для семей с детьми",
+    "transcription": "/ˌfæməli ˈfrendli/",
+    "example": "The hotel is family-friendly and has a shallow pool.",
+    "exampleTranslation": "Гостиница удобна для семей с детьми: в ней есть неглубокий бассейн.",
+    "level": "B2"
+  },
+  {
+    "id": "family-085",
+    "word": "work long hours",
+    "partOfSpeech": "phrase",
+    "translation": "много работать, работать допоздна",
+    "transcription": "/wɜːk lɒŋ ˈaʊəz/",
+    "example": "Fathers who work long hours often miss bedtime stories.",
+    "exampleTranslation": "Отцы, которые работают допоздна, часто не успевают почитать детям на ночь.",
+    "level": "B1"
+  },
+  {
+    "id": "family-086",
+    "word": "share responsibilities",
+    "partOfSpeech": "phrase",
+    "translation": "делить обязанности",
+    "transcription": "/ʃeə rɪˌspɒnsəˈbɪlətiz/",
+    "example": "Modern couples usually share responsibilities at home more equally.",
+    "exampleTranslation": "Современные пары обычно более поровну делят домашние обязанности.",
+    "level": "B2"
+  },
+  {
+    "id": "family-087",
+    "word": "gender roles",
+    "partOfSpeech": "noun",
+    "translation": "гендерные роли",
+    "transcription": "/ˈdʒendə rəʊlz/",
+    "example": "Traditional gender roles are changing faster in cities than in villages.",
+    "exampleTranslation": "Традиционные гендерные роли меняются в городах быстрее, чем в деревнях.",
+    "level": "C1"
+  },
+  {
+    "id": "family-088",
+    "word": "inherit",
+    "partOfSpeech": "verb",
+    "translation": "унаследовать",
+    "transcription": "/ɪnˈherɪt/",
+    "example": "She will inherit the farm when her aunt retires.",
+    "exampleTranslation": "Она унаследует ферму, когда её тётя отойдёт от дел.",
+    "level": "B2"
+  },
+  {
+    "id": "family-089",
+    "word": "heritage",
+    "partOfSpeech": "noun",
+    "translation": "наследие",
+    "transcription": "/ˈherɪtɪdʒ/",
+    "example": "He is proud of his Irish heritage and plays the fiddle.",
+    "exampleTranslation": "Он гордится своими ирландскими корнями и играет на скрипке.",
+    "level": "B2"
+  },
+  {
+    "id": "family-090",
+    "word": "family tree",
+    "partOfSpeech": "noun",
+    "translation": "генеалогическое древо",
+    "transcription": "/ˌfæməli ˈtriː/",
+    "example": "My aunt traced our family tree back to 1750.",
+    "exampleTranslation": "Моя тётя проследила нашу родословную до 1750 года.",
+    "level": "B1"
+  },
+  {
+    "id": "family-091",
+    "word": "newborn",
+    "partOfSpeech": "noun",
+    "translation": "новорождённый",
+    "transcription": "/ˈnjuːbɔːn/",
+    "example": "A newborn sleeps for up to seventeen hours a day.",
+    "exampleTranslation": "Новорождённый спит до семнадцати часов в сутки.",
+    "level": "B2"
+  },
+  {
+    "id": "family-092",
+    "word": "twin",
+    "partOfSpeech": "noun",
+    "translation": "близнец",
+    "transcription": "/twɪn/",
+    "example": "He has a twin who lives in New Zealand.",
+    "exampleTranslation": "У него есть брат-близнец, который живёт в Новой Зеландии.",
+    "level": "B1"
+  },
+  {
+    "id": "family-093",
+    "word": "resemble",
+    "partOfSpeech": "verb",
+    "translation": "быть похожим на",
+    "transcription": "/rɪˈzembl/",
+    "example": "The baby seems to resemble his grandfather more every day.",
+    "exampleTranslation": "Кажется, с каждым днём малыш всё больше похож на дедушку.",
+    "level": "C1"
+  },
+  {
+    "id": "family-094",
+    "word": "temper tantrum",
+    "partOfSpeech": "noun",
+    "translation": "истерика (детская)",
+    "transcription": "/ˈtempə ˌtæntrəm/",
+    "example": "He had a temper tantrum in the middle of the shop.",
+    "exampleTranslation": "Он закатил истерику прямо посреди магазина.",
+    "level": "C1"
+  },
+  {
+    "id": "family-095",
+    "word": "separation",
+    "partOfSpeech": "noun",
+    "translation": "расставание, разлука",
+    "transcription": "/ˌsepəˈreɪʃn/",
+    "example": "After the separation, the children spent weekends with their father.",
+    "exampleTranslation": "После расставания родителей дети проводили выходные с отцом.",
+    "level": "C1"
+  },
+  {
+    "id": "family-096",
+    "word": "reconcile",
+    "partOfSpeech": "verb",
+    "translation": "примирить",
+    "transcription": "/ˈrekənsaɪl/",
+    "example": "A long letter finally helped to reconcile the two brothers.",
+    "exampleTranslation": "Наконец примирить двух братьев помогло длинное письмо.",
+    "level": "C1"
+  },
+  {
+    "id": "family-097",
+    "word": "household budget",
+    "partOfSpeech": "noun",
+    "translation": "семейный бюджет",
+    "transcription": "/ˌhaʊshəʊld ˈbʌdʒɪt/",
+    "example": "We plan our household budget on the first Sunday of the month.",
+    "exampleTranslation": "Мы планируем семейный бюджет в первое воскресенье месяца.",
+    "level": "B2"
+  },
+  {
+    "id": "family-098",
+    "word": "childless",
+    "partOfSpeech": "adjective",
+    "translation": "бездетный",
+    "transcription": "/ˈtʃaɪldləs/",
+    "example": "The childless couple left their house to a local school.",
+    "exampleTranslation": "Бездетная пара завещала свой дом местной школе.",
+    "level": "C1"
+  },
+  {
+    "id": "family-099",
+    "word": "homesick",
+    "partOfSpeech": "adjective",
+    "translation": "скучающий по дому",
+    "transcription": "/ˈhəʊmsɪk/",
+    "example": "I felt homesick during my first weeks at university.",
+    "exampleTranslation": "В первые недели в университете я скучал по дому.",
+    "level": "B1"
+  },
+  {
+    "id": "family-100",
+    "word": "next of kin",
+    "partOfSpeech": "noun",
+    "translation": "ближайший родственник",
+    "transcription": "/ˌnekst əv ˈkɪn/",
+    "example": "The hospital asked for the name of her next of kin.",
+    "exampleTranslation": "В больнице спросили имя её ближайшего родственника.",
+    "level": "C1"
+  }
+]

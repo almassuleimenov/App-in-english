@@ -1,0 +1,17 @@
+{
+ "fails": [
+  {
+   "id": "font-not-loaded",
+   "where": "Jost Variable",
+   "fix": "self-host or link the font; the page is showing a fallback",
+   "width": "1440x900"
+  },
+  {
+   "id": "font-not-loaded",
+   "where": "Source Sans 3 Variable",
+   "fix": "self-host or link the font; the page is showing a fallback",
+   "width": "1440x900"
+  }
+ ],
+ "warns": []
+}

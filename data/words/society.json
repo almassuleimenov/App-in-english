@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "society-001",
+    "word": "ageing population",
+    "partOfSpeech": "noun",
+    "translation": "стареющее население",
+    "transcription": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+    "example": "Japan's ageing population is creating a shortage of young workers.",
+    "exampleTranslation": "Из-за старения населения Японии не хватает молодых работников.",
+    "level": "B2"
+  },
+  {
+    "id": "society-002",
+    "word": "birth rate",
+    "partOfSpeech": "noun",
+    "translation": "рождаемость",
+    "transcription": "/ˈbɜːθ reɪt/",
+    "example": "The birth rate has fallen in almost every European country.",
+    "exampleTranslation": "Рождаемость снизилась почти во всех европейских странах.",
+    "level": "B2"
+  },
+  {
+    "id": "society-003",
+    "word": "death rate",
+    "partOfSpeech": "noun",
+    "translation": "смертность",
+    "transcription": "/ˈdeθ reɪt/",
+    "example": "Better hospitals have cut the death rate among newborn babies.",
+    "exampleTranslation": "Благодаря хорошим больницам смертность среди новорождённых снизилась.",
+    "level": "B2"
+  },
+  {
+    "id": "society-004",
+    "word": "population growth",
+    "partOfSpeech": "noun",
+    "translation": "рост населения",
+    "transcription": "/ˌpɒpjuˈleɪʃn ɡrəʊθ/",
+    "example": "Rapid population growth makes it hard to build enough schools.",
+    "exampleTranslation": "Из-за быстрого роста населения трудно построить достаточно школ.",
+    "level": "B2"
+  },
+  {
+    "id": "society-005",
+    "word": "demographic",
+    "partOfSpeech": "adjective",
+    "translation": "демографический",
+    "transcription": "/ˌdeməˈɡræfɪk/",
+    "example": "Demographic changes will affect both pensions and healthcare.",
+    "exampleTranslation": "Демографические изменения скажутся и на пенсиях, и на здравоохранении.",
+    "level": "C1"
+  },
+  {
+    "id": "society-006",
+    "word": "immigration",
+    "partOfSpeech": "noun",
+    "translation": "иммиграция",
+    "transcription": "/ˌɪmɪˈɡreɪʃn/",
+    "example": "Immigration has helped to fill jobs that locals do not want.",
+    "exampleTranslation": "Иммиграция помогла занять рабочие места, которые не нужны местным жителям.",
+    "level": "B2"
+  },
+  {
+    "id": "society-007",
+    "word": "immigrant",
+    "partOfSpeech": "noun",
+    "translation": "иммигрант",
+    "transcription": "/ˈɪmɪɡrənt/",
+    "example": "Her grandfather arrived as an immigrant with a single suitcase.",
+    "exampleTranslation": "Её дедушка приехал сюда иммигрантом с одним чемоданом.",
+    "level": "B2"
+  },
+  {
+    "id": "society-008",
+    "word": "emigrate",
+    "partOfSpeech": "verb",
+    "translation": "эмигрировать",
+    "transcription": "/ˈemɪɡreɪt/",
+    "example": "Thousands of young doctors emigrate every year for better pay.",
+    "exampleTranslation": "Каждый год тысячи молодых врачей эмигрируют ради лучшей зарплаты.",
+    "level": "B2"
+  },
+  {
+    "id": "society-009",
+    "word": "refugee",
+    "partOfSpeech": "noun",
+    "translation": "беженец",
+    "transcription": "/ˌrefjuˈdʒiː/",
+    "example": "The refugee learned the language in less than a year.",
+    "exampleTranslation": "Беженец выучил язык меньше чем за год.",
+    "level": "B2"
+  },
+  {
+    "id": "society-010",
+    "word": "asylum seeker",
+    "partOfSpeech": "noun",
+    "translation": "человек, просящий убежища",
+    "transcription": "/əˈsaɪləm ˌsiːkə/",
+    "example": "An asylum seeker may wait two years for an official decision.",
+    "exampleTranslation": "Тот, кто просит убежища, может ждать официального решения два года.",
+    "level": "C1"
+  },
+  {
+    "id": "society-011",
+    "word": "ethnic minority",
+    "partOfSpeech": "noun",
+    "translation": "этническое меньшинство",
+    "transcription": "/ˌeθnɪk maɪˈnɒrəti/",
+    "example": "The radio station broadcasts in the language of each ethnic minority.",
+    "exampleTranslation": "Радиостанция вещает на языке каждого этнического меньшинства.",
+    "level": "B2"
+  },
+  {
+    "id": "society-012",
+    "word": "multicultural",
+    "partOfSpeech": "adjective",
+    "translation": "многонациональный, поликультурный",
+    "transcription": "/ˌmʌltiˈkʌltʃərəl/",
+    "example": "Children in multicultural schools learn respect for other traditions.",
+    "exampleTranslation": "В многонациональных школах дети учатся уважать чужие традиции.",
+    "level": "B2"
+  },
+  {
+    "id": "society-013",
+    "word": "cultural diversity",
+    "partOfSpeech": "noun",
+    "translation": "культурное разнообразие",
+    "transcription": "/ˌkʌltʃərəl daɪˈvɜːsəti/",
+    "example": "The festival celebrates the cultural diversity of the region.",
+    "exampleTranslation": "Фестиваль посвящён культурному разнообразию этого региона и его жителей.",
+    "level": "B2"
+  },
+  {
+    "id": "society-014",
+    "word": "integrate",
+    "partOfSpeech": "verb",
+    "translation": "интегрироваться, вливаться",
+    "transcription": "/ˈɪntɪɡreɪt/",
+    "example": "Language classes help newcomers to integrate into society.",
+    "exampleTranslation": "Языковые курсы помогают приезжим влиться в общество.",
+    "level": "C1"
+  },
+  {
+    "id": "society-015",
+    "word": "inequality",
+    "partOfSpeech": "noun",
+    "translation": "неравенство",
+    "transcription": "/ˌɪnɪˈkwɒləti/",
+    "example": "Inequality between rich and poor has grown since the crisis.",
+    "exampleTranslation": "После кризиса неравенство между богатыми и бедными выросло.",
+    "level": "B2"
+  },
+  {
+    "id": "society-016",
+    "word": "gender equality",
+    "partOfSpeech": "noun",
+    "translation": "гендерное равенство",
+    "transcription": "/ˌdʒendə iˈkwɒləti/",
+    "example": "Iceland is often praised for its progress on gender equality.",
+    "exampleTranslation": "Исландию часто хвалят за успехи в достижении гендерного равенства.",
+    "level": "B2"
+  },
+  {
+    "id": "society-017",
+    "word": "equal opportunities",
+    "partOfSpeech": "noun",
+    "translation": "равные возможности",
+    "transcription": "/ˌiːkwəl ˌɒpəˈtjuːnətiz/",
+    "example": "The law guarantees equal opportunities for men and women at work.",
+    "exampleTranslation": "Закон гарантирует мужчинам и женщинам равные возможности на работе.",
+    "level": "B2"
+  },
+  {
+    "id": "society-018",
+    "word": "prejudice",
+    "partOfSpeech": "noun",
+    "translation": "предубеждение",
+    "transcription": "/ˈpredʒədɪs/",
+    "example": "Travelling is one of the best cures for prejudice.",
+    "exampleTranslation": "Путешествия — одно из лучших лекарств от предубеждений.",
+    "level": "C1"
+  },
+  {
+    "id": "society-019",
+    "word": "stereotype",
+    "partOfSpeech": "noun",
+    "translation": "стереотип",
+    "transcription": "/ˈsteriətaɪp/",
+    "example": "The film challenges the stereotype of the lonely old man.",
+    "exampleTranslation": "Фильм ломает стереотип об одиноком старике.",
+    "level": "B2"
+  },
+  {
+    "id": "society-020",
+    "word": "racism",
+    "partOfSpeech": "noun",
+    "translation": "расизм",
+    "transcription": "/ˈreɪsɪzəm/",
+    "example": "The club has launched a campaign against racism in football.",
+    "exampleTranslation": "Клуб начал кампанию против расизма в футболе.",
+    "level": "B2"
+  },
+  {
+    "id": "society-021",
+    "word": "social class",
+    "partOfSpeech": "noun",
+    "translation": "социальный класс",
+    "transcription": "/ˌsəʊʃl ˈklɑːs/",
+    "example": "In Britain, accent is often linked to social class.",
+    "exampleTranslation": "В Британии акцент часто связывают с социальным классом.",
+    "level": "B2"
+  },
+  {
+    "id": "society-022",
+    "word": "social mobility",
+    "partOfSpeech": "noun",
+    "translation": "социальная мобильность",
+    "transcription": "/ˌsəʊʃl məʊˈbɪləti/",
+    "example": "Free university places were meant to increase social mobility.",
+    "exampleTranslation": "Бесплатные места в университетах должны были повысить социальную мобильность.",
+    "level": "C1"
+  },
+  {
+    "id": "society-023",
+    "word": "poverty",
+    "partOfSpeech": "noun",
+    "translation": "бедность",
+    "transcription": "/ˈpɒvəti/",
+    "example": "A good school can help children to escape poverty.",
+    "exampleTranslation": "Хорошая школа может помочь детям вырваться из бедности.",
+    "level": "B2"
+  },
+  {
+    "id": "society-024",
+    "word": "wealth",
+    "partOfSpeech": "noun",
+    "translation": "богатство",
+    "transcription": "/welθ/",
+    "example": "Most of the country's wealth belongs to a few families.",
+    "exampleTranslation": "Большая часть богатства страны принадлежит нескольким семьям.",
+    "level": "B2"
+  },
+  {
+    "id": "society-025",
+    "word": "distribution of wealth",
+    "partOfSpeech": "noun",
+    "translation": "распределение богатства",
+    "transcription": "/ˌdɪstrɪˌbjuːʃn əv ˈwelθ/",
+    "example": "Higher taxes on the rich could lead to a fairer distribution of wealth.",
+    "exampleTranslation": "Повышение налогов для богатых могло бы привести к более справедливому распределению богатства.",
+    "level": "C1"
+  },
+  {
+    "id": "society-026",
+    "word": "welfare state",
+    "partOfSpeech": "noun",
+    "translation": "государство всеобщего благосостояния",
+    "transcription": "/ˌwelfeə ˈsteɪt/",
+    "example": "The welfare state supports people when they lose their jobs.",
+    "exampleTranslation": "Социальное государство поддерживает людей, когда они теряют работу.",
+    "level": "C1"
+  },
+  {
+    "id": "society-027",
+    "word": "unemployment benefit",
+    "partOfSpeech": "noun",
+    "translation": "пособие по безработице",
+    "transcription": "/ˌʌnɪmˈplɔɪmənt ˌbenɪfɪt/",
+    "example": "He received unemployment benefit for three months after the factory closed.",
+    "exampleTranslation": "После закрытия завода он три месяца получал пособие по безработице.",
+    "level": "B2"
+  },
+  {
+    "id": "society-028",
+    "word": "taxpayer",
+    "partOfSpeech": "noun",
+    "translation": "налогоплательщик",
+    "transcription": "/ˈtækspeɪə/",
+    "example": "The new stadium will cost the taxpayer millions of pounds.",
+    "exampleTranslation": "Новый стадион обойдётся налогоплательщикам в миллионы фунтов.",
+    "level": "B2"
+  },
+  {
+    "id": "society-029",
+    "word": "charity",
+    "partOfSpeech": "noun",
+    "translation": "благотворительная организация",
+    "transcription": "/ˈtʃærəti/",
+    "example": "The charity provides hot meals for people living on the streets.",
+    "exampleTranslation": "Благотворительная организация кормит горячей едой тех, кто живёт на улице.",
+    "level": "B1"
+  },
+  {
+    "id": "society-030",
+    "word": "volunteer",
+    "partOfSpeech": "verb",
+    "translation": "работать волонтёром",
+    "transcription": "/ˌvɒlənˈtɪə/",
+    "example": "Many retired people volunteer at the local animal shelter.",
+    "exampleTranslation": "Многие пенсионеры работают волонтёрами в местном приюте для животных.",
+    "level": "B1"
+  },
+  {
+    "id": "society-031",
+    "word": "donate",
+    "partOfSpeech": "verb",
+    "translation": "жертвовать",
+    "transcription": "/dəʊˈneɪt/",
+    "example": "Shoppers can donate tins of food at the supermarket entrance.",
+    "exampleTranslation": "У входа в супермаркет покупатели могут пожертвовать консервы.",
+    "level": "B2"
+  },
+  {
+    "id": "society-032",
+    "word": "raise money",
+    "partOfSpeech": "phrase",
+    "translation": "собирать деньги",
+    "transcription": "/reɪz ˈmʌni/",
+    "example": "Pupils ran five miles to raise money for the hospital.",
+    "exampleTranslation": "Ученики пробежали пять миль, чтобы собрать деньги для больницы.",
+    "level": "B1"
+  },
+  {
+    "id": "society-033",
+    "word": "human rights",
+    "partOfSpeech": "noun",
+    "translation": "права человека",
+    "transcription": "/ˌhjuːmən ˈraɪts/",
+    "example": "The lawyer has defended human rights for thirty years.",
+    "exampleTranslation": "Этот адвокат защищает права человека уже тридцать лет.",
+    "level": "B2"
+  },
+  {
+    "id": "society-034",
+    "word": "freedom of speech",
+    "partOfSpeech": "noun",
+    "translation": "свобода слова",
+    "transcription": "/ˌfriːdəm əv ˈspiːtʃ/",
+    "example": "Journalists marched through the capital to defend freedom of speech.",
+    "exampleTranslation": "Журналисты прошли маршем по столице в защиту свободы слова.",
+    "level": "B2"
+  },
+  {
+    "id": "society-035",
+    "word": "citizen",
+    "partOfSpeech": "noun",
+    "translation": "гражданин",
+    "transcription": "/ˈsɪtɪzn/",
+    "example": "Every citizen over eighteen has the right to vote.",
+    "exampleTranslation": "Каждый гражданин старше восемнадцати лет имеет право голосовать.",
+    "level": "B1"
+  },
+  {
+    "id": "society-036",
+    "word": "citizenship",
+    "partOfSpeech": "noun",
+    "translation": "гражданство",
+    "transcription": "/ˈsɪtɪzənʃɪp/",
+    "example": "She applied for citizenship after living here for ten years.",
+    "exampleTranslation": "Прожив здесь десять лет, она подала заявление на гражданство.",
+    "level": "C1"
+  },
+  {
+    "id": "society-037",
+    "word": "democracy",
+    "partOfSpeech": "noun",
+    "translation": "демократия",
+    "transcription": "/dɪˈmɒkrəsi/",
+    "example": "A free press is essential to any healthy democracy.",
+    "exampleTranslation": "Для любой здоровой демократии необходима свободная пресса.",
+    "level": "B2"
+  },
+  {
+    "id": "society-038",
+    "word": "election",
+    "partOfSpeech": "noun",
+    "translation": "выборы",
+    "transcription": "/ɪˈlekʃn/",
+    "example": "Fewer than half of young adults voted in the last election.",
+    "exampleTranslation": "На последних выборах проголосовало меньше половины молодёжи.",
+    "level": "B1"
+  },
+  {
+    "id": "society-039",
+    "word": "government policy",
+    "partOfSpeech": "noun",
+    "translation": "государственная политика",
+    "transcription": "/ˌɡʌvənmənt ˈpɒləsi/",
+    "example": "Government policy on housing has changed three times since May.",
+    "exampleTranslation": "Государственная жилищная политика с мая менялась трижды.",
+    "level": "B2"
+  },
+  {
+    "id": "society-040",
+    "word": "public spending",
+    "partOfSpeech": "noun",
+    "translation": "государственные расходы",
+    "transcription": "/ˌpʌblɪk ˈspendɪŋ/",
+    "example": "Economists warn that public spending is rising too quickly.",
+    "exampleTranslation": "Экономисты предупреждают, что государственные расходы растут слишком быстро.",
+    "level": "C1"
+  },
+  {
+    "id": "society-041",
+    "word": "law-abiding",
+    "partOfSpeech": "adjective",
+    "translation": "законопослушный",
+    "transcription": "/ˈlɔː əˌbaɪdɪŋ/",
+    "example": "Most fans are law-abiding people who simply love the game.",
+    "exampleTranslation": "Большинство болельщиков — законопослушные люди, которые просто любят игру.",
+    "level": "C1"
+  },
+  {
+    "id": "society-042",
+    "word": "commit a crime",
+    "partOfSpeech": "phrase",
+    "translation": "совершить преступление",
+    "transcription": "/kəˈmɪt ə kraɪm/",
+    "example": "People who commit a crime once do not always do it again.",
+    "exampleTranslation": "Те, кто однажды совершил преступление, не всегда делают это снова.",
+    "level": "B1"
+  },
+  {
+    "id": "society-043",
+    "word": "juvenile crime",
+    "partOfSpeech": "noun",
+    "translation": "преступность несовершеннолетних",
+    "transcription": "/ˌdʒuːvənaɪl ˈkraɪm/",
+    "example": "Evening sports clubs have reduced juvenile crime in the town.",
+    "exampleTranslation": "Вечерние спортивные секции снизили подростковую преступность в городе.",
+    "level": "C1"
+  },
+  {
+    "id": "society-044",
+    "word": "offender",
+    "partOfSpeech": "noun",
+    "translation": "правонарушитель",
+    "transcription": "/əˈfendə/",
+    "example": "The young offender was ordered to clean the park.",
+    "exampleTranslation": "Юного правонарушителя обязали убирать городской парк.",
+    "level": "C1"
+  },
+  {
+    "id": "society-045",
+    "word": "prison sentence",
+    "partOfSpeech": "noun",
+    "translation": "тюремный срок",
+    "transcription": "/ˈprɪzn ˌsentəns/",
+    "example": "He received a long prison sentence for stealing from the bank.",
+    "exampleTranslation": "За кражу из банка он получил большой тюремный срок.",
+    "level": "B2"
+  },
+  {
+    "id": "society-046",
+    "word": "community service",
+    "partOfSpeech": "noun",
+    "translation": "общественные работы",
+    "transcription": "/kəˌmjuːnəti ˈsɜːvɪs/",
+    "example": "The judge gave her community service instead of a fine.",
+    "exampleTranslation": "Вместо штрафа судья назначил ей общественные работы.",
+    "level": "C1"
+  },
+  {
+    "id": "society-047",
+    "word": "capital punishment",
+    "partOfSpeech": "noun",
+    "translation": "смертная казнь",
+    "transcription": "/ˌkæpɪtl ˈpʌnɪʃmənt/",
+    "example": "Capital punishment was abolished in Britain in the sixties.",
+    "exampleTranslation": "Смертную казнь в Британии отменили в шестидесятых годах.",
+    "level": "C1"
+  },
+  {
+    "id": "society-048",
+    "word": "deterrent",
+    "partOfSpeech": "noun",
+    "translation": "сдерживающий фактор",
+    "transcription": "/dɪˈterənt/",
+    "example": "Some people doubt that prison is an effective deterrent.",
+    "exampleTranslation": "Некоторые сомневаются, что тюрьма эффективно удерживает от преступлений.",
+    "level": "C1"
+  },
+  {
+    "id": "society-049",
+    "word": "drug abuse",
+    "partOfSpeech": "noun",
+    "translation": "злоупотребление наркотиками",
+    "transcription": "/ˈdrʌɡ əˌbjuːs/",
+    "example": "The centre supports families affected by drug abuse.",
+    "exampleTranslation": "Центр поддерживает семьи, пострадавшие от злоупотребления наркотиками одного из близких.",
+    "level": "B2"
+  },
+  {
+    "id": "society-050",
+    "word": "domestic violence",
+    "partOfSpeech": "noun",
+    "translation": "домашнее насилие",
+    "transcription": "/dəˌmestɪk ˈvaɪələns/",
+    "example": "A free helpline is open all night for victims of domestic violence.",
+    "exampleTranslation": "Для жертв домашнего насилия всю ночь работает бесплатная горячая линия.",
+    "level": "C1"
+  },
+  {
+    "id": "society-051",
+    "word": "social issue",
+    "partOfSpeech": "noun",
+    "translation": "социальная проблема",
+    "transcription": "/ˌsəʊʃl ˈɪʃuː/",
+    "example": "Loneliness has become a serious social issue among older people.",
+    "exampleTranslation": "Одиночество стало серьёзной социальной проблемой пожилых людей.",
+    "level": "B2"
+  },
+  {
+    "id": "society-052",
+    "word": "social norms",
+    "partOfSpeech": "noun",
+    "translation": "общественные нормы",
+    "transcription": "/ˌsəʊʃl ˈnɔːmz/",
+    "example": "Social norms about marriage differ widely from country to country.",
+    "exampleTranslation": "Общественные нормы, касающиеся брака, сильно различаются от страны к стране.",
+    "level": "C1"
+  },
+  {
+    "id": "society-053",
+    "word": "vulnerable",
+    "partOfSpeech": "adjective",
+    "translation": "уязвимый",
+    "transcription": "/ˈvʌlnərəbl/",
+    "example": "Winter is dangerous for the most vulnerable members of society.",
+    "exampleTranslation": "Зима опасна для самых уязвимых членов общества.",
+    "level": "B2"
+  },
+  {
+    "id": "society-054",
+    "word": "disadvantaged",
+    "partOfSpeech": "adjective",
+    "translation": "обездоленный, из неблагополучной среды",
+    "transcription": "/ˌdɪsədˈvɑːntɪdʒd/",
+    "example": "The programme offers music lessons to disadvantaged children.",
+    "exampleTranslation": "Программа предлагает уроки музыки детям из неблагополучных семей.",
+    "level": "C1"
+  },
+  {
+    "id": "society-055",
+    "word": "marginalised",
+    "partOfSpeech": "adjective",
+    "translation": "маргинализированный, вытесненный на обочину",
+    "transcription": "/ˈmɑːdʒɪnəlaɪzd/",
+    "example": "The project gives marginalised groups a voice in local politics.",
+    "exampleTranslation": "Проект даёт голос в местной политике группам, оказавшимся на обочине общества.",
+    "level": "C1"
+  },
+  {
+    "id": "society-056",
+    "word": "elderly",
+    "partOfSpeech": "adjective",
+    "translation": "пожилой",
+    "transcription": "/ˈeldəli/",
+    "example": "Elderly passengers can travel free on all local buses.",
+    "exampleTranslation": "Пожилые пассажиры могут бесплатно ездить на всех местных автобусах.",
+    "level": "B1"
+  },
+  {
+    "id": "society-057",
+    "word": "senior citizen",
+    "partOfSpeech": "noun",
+    "translation": "человек пенсионного возраста",
+    "transcription": "/ˌsiːniə ˈsɪtɪzn/",
+    "example": "Any senior citizen can swim here free before noon.",
+    "exampleTranslation": "До полудня любой пенсионер может плавать здесь бесплатно.",
+    "level": "B2"
+  },
+  {
+    "id": "society-058",
+    "word": "nursing home",
+    "partOfSpeech": "noun",
+    "translation": "дом престарелых",
+    "transcription": "/ˈnɜːsɪŋ həʊm/",
+    "example": "Her grandmother moved to a nursing home near the sea.",
+    "exampleTranslation": "Её бабушка переехала в дом престарелых у моря.",
+    "level": "B2"
+  },
+  {
+    "id": "society-059",
+    "word": "retirement age",
+    "partOfSpeech": "noun",
+    "translation": "пенсионный возраст",
+    "transcription": "/rɪˈtaɪəmənt eɪdʒ/",
+    "example": "Raising the retirement age led to protests across the country.",
+    "exampleTranslation": "Повышение пенсионного возраста вызвало протесты по всей стране.",
+    "level": "B2"
+  },
+  {
+    "id": "society-060",
+    "word": "working-age population",
+    "partOfSpeech": "noun",
+    "translation": "население трудоспособного возраста",
+    "transcription": "/ˌwɜːkɪŋ eɪdʒ ˌpɒpjuˈleɪʃn/",
+    "example": "The working-age population will shrink by a tenth before 2040.",
+    "exampleTranslation": "К 2040 году население трудоспособного возраста сократится на десятую часть.",
+    "level": "C1"
+  },
+  {
+    "id": "society-061",
+    "word": "generation gap",
+    "partOfSpeech": "noun",
+    "translation": "разрыв между поколениями",
+    "transcription": "/ˌdʒenəˈreɪʃn ɡæp/",
+    "example": "Music is one area where the generation gap is obvious.",
+    "exampleTranslation": "Музыка — одна из областей, где разрыв между поколениями очевиден.",
+    "level": "B2"
+  },
+  {
+    "id": "society-062",
+    "word": "younger generation",
+    "partOfSpeech": "noun",
+    "translation": "молодое поколение",
+    "transcription": "/ˌjʌŋɡə ˌdʒenəˈreɪʃn/",
+    "example": "The younger generation worries more about the environment.",
+    "exampleTranslation": "Молодое поколение сильнее беспокоится об окружающей среде и климате.",
+    "level": "B2"
+  },
+  {
+    "id": "society-063",
+    "word": "baby boom",
+    "partOfSpeech": "noun",
+    "translation": "резкий рост рождаемости",
+    "transcription": "/ˈbeɪbi buːm/",
+    "example": "The baby boom after the war filled every primary classroom.",
+    "exampleTranslation": "Послевоенный всплеск рождаемости заполнил все начальные классы.",
+    "level": "C1"
+  },
+  {
+    "id": "society-064",
+    "word": "census",
+    "partOfSpeech": "noun",
+    "translation": "перепись населения",
+    "transcription": "/ˈsensəs/",
+    "example": "A national census is carried out once every ten years.",
+    "exampleTranslation": "Национальную перепись населения проводят раз в десять лет.",
+    "level": "C1"
+  },
+  {
+    "id": "society-065",
+    "word": "overcome",
+    "partOfSpeech": "verb",
+    "translation": "преодолевать",
+    "transcription": "/ˌəʊvəˈkʌm/",
+    "example": "The community worked together to overcome the effects of the flood.",
+    "exampleTranslation": "Жители вместе преодолевали последствия наводнения.",
+    "level": "B2"
+  },
+  {
+    "id": "society-066",
+    "word": "tackle",
+    "partOfSpeech": "verb",
+    "translation": "решать, бороться с (проблемой)",
+    "transcription": "/ˈtækl/",
+    "example": "The mayor has promised to tackle poverty in the poorest districts.",
+    "exampleTranslation": "Мэр пообещал бороться с бедностью в беднейших районах.",
+    "level": "B2"
+  },
+  {
+    "id": "society-067",
+    "word": "address a problem",
+    "partOfSpeech": "phrase",
+    "translation": "заняться проблемой",
+    "transcription": "/əˈdres ə ˈprɒbləm/",
+    "example": "You cannot address a problem that nobody wants to discuss.",
+    "exampleTranslation": "Нельзя решить проблему, которую никто не хочет обсуждать.",
+    "level": "B2"
+  },
+  {
+    "id": "society-068",
+    "word": "bring about",
+    "partOfSpeech": "phrasal verb",
+    "translation": "вызвать, привести к",
+    "transcription": "/brɪŋ əˈbaʊt/",
+    "example": "Peaceful protest can bring about real political change.",
+    "exampleTranslation": "Мирный протест может привести к настоящим политическим переменам.",
+    "level": "C1"
+  },
+  {
+    "id": "society-069",
+    "word": "do away with",
+    "partOfSpeech": "phrasal verb",
+    "translation": "покончить с, отменить",
+    "transcription": "/duː əˈweɪ wɪð/",
+    "example": "Several countries want to do away with coins and banknotes.",
+    "exampleTranslation": "Несколько стран хотят отказаться от монет и банкнот.",
+    "level": "C1"
+  },
+  {
+    "id": "society-070",
+    "word": "stand up for",
+    "partOfSpeech": "phrasal verb",
+    "translation": "отстаивать, заступаться за",
+    "transcription": "/stænd ʌp fɔː/",
+    "example": "She taught her students to stand up for their beliefs.",
+    "exampleTranslation": "Она учила студентов отстаивать свои убеждения.",
+    "level": "B2"
+  },
+  {
+    "id": "society-071",
+    "word": "social unrest",
+    "partOfSpeech": "noun",
+    "translation": "общественные беспорядки",
+    "transcription": "/ˌsəʊʃl ʌnˈrest/",
+    "example": "Sudden rises in food prices often lead to social unrest.",
+    "exampleTranslation": "Резкий рост цен на продукты часто приводит к общественным беспорядкам.",
+    "level": "C1"
+  },
+  {
+    "id": "society-072",
+    "word": "protest",
+    "partOfSpeech": "noun",
+    "translation": "протест, акция протеста",
+    "transcription": "/ˈprəʊtest/",
+    "example": "The protest against the new airport remained peaceful all day.",
+    "exampleTranslation": "Акция протеста против нового аэропорта весь день оставалась мирной.",
+    "level": "B2"
+  },
+  {
+    "id": "society-073",
+    "word": "public opinion",
+    "partOfSpeech": "noun",
+    "translation": "общественное мнение",
+    "transcription": "/ˌpʌblɪk əˈpɪnjən/",
+    "example": "Public opinion turned against the war after the photographs appeared.",
+    "exampleTranslation": "После публикации фотографий общественное мнение обернулось против войны.",
+    "level": "B2"
+  },
+  {
+    "id": "society-074",
+    "word": "pressure group",
+    "partOfSpeech": "noun",
+    "translation": "общественная группа давления",
+    "transcription": "/ˈpreʃə ɡruːp/",
+    "example": "A pressure group persuaded the government to change the law.",
+    "exampleTranslation": "Общественная организация убедила правительство изменить закон.",
+    "level": "C1"
+  },
+  {
+    "id": "society-075",
+    "word": "non-profit organisation",
+    "partOfSpeech": "noun",
+    "translation": "некоммерческая организация",
+    "transcription": "/ˌnɒn ˌprɒfɪt ˌɔːɡənaɪˈzeɪʃn/",
+    "example": "The non-profit organisation builds wells in remote villages.",
+    "exampleTranslation": "Некоммерческая организация строит колодцы в отдалённых деревнях разных стран.",
+    "level": "B2"
+  },
+  {
+    "id": "society-076",
+    "word": "underprivileged",
+    "partOfSpeech": "adjective",
+    "translation": "малоимущий, обделённый",
+    "transcription": "/ˌʌndəˈprɪvəlɪdʒd/",
+    "example": "The bus brings books to underprivileged areas of the county.",
+    "exampleTranslation": "Автобус привозит книги в малоимущие районы графства.",
+    "level": "C1"
+  },
+  {
+    "id": "society-077",
+    "word": "social exclusion",
+    "partOfSpeech": "noun",
+    "translation": "социальная изоляция, отторжение",
+    "transcription": "/ˌsəʊʃl ɪkˈskluːʒn/",
+    "example": "Losing a job can be the first step towards social exclusion.",
+    "exampleTranslation": "Потеря работы может стать первым шагом к выпадению из общества.",
+    "level": "C1"
+  },
+  {
+    "id": "society-078",
+    "word": "social cohesion",
+    "partOfSpeech": "noun",
+    "translation": "сплочённость общества",
+    "transcription": "/ˌsəʊʃl kəʊˈhiːʒn/",
+    "example": "Shared celebrations strengthen social cohesion in mixed districts.",
+    "exampleTranslation": "Общие праздники укрепляют сплочённость жителей в смешанных районах.",
+    "level": "C1"
+  },
+  {
+    "id": "society-079",
+    "word": "living conditions",
+    "partOfSpeech": "noun",
+    "translation": "условия жизни",
+    "transcription": "/ˈlɪvɪŋ kənˌdɪʃnz/",
+    "example": "Living conditions in the camp are slowly getting better.",
+    "exampleTranslation": "Условия жизни в лагере постепенно становятся лучше.",
+    "level": "B2"
+  },
+  {
+    "id": "society-080",
+    "word": "basic needs",
+    "partOfSpeech": "noun",
+    "translation": "базовые потребности",
+    "transcription": "/ˌbeɪsɪk ˈniːdz/",
+    "example": "Millions of people still cannot meet their basic needs.",
+    "exampleTranslation": "Миллионы людей до сих пор не могут удовлетворить базовые потребности.",
+    "level": "B2"
+  },
+  {
+    "id": "society-081",
+    "word": "developing country",
+    "partOfSpeech": "noun",
+    "translation": "развивающаяся страна",
+    "transcription": "/dɪˌveləpɪŋ ˈkʌntri/",
+    "example": "Tourism is a vital source of income for a developing country.",
+    "exampleTranslation": "Туризм — жизненно важный источник дохода для развивающейся страны.",
+    "level": "B1"
+  },
+  {
+    "id": "society-082",
+    "word": "developed country",
+    "partOfSpeech": "noun",
+    "translation": "развитая страна",
+    "transcription": "/dɪˌveləpt ˈkʌntri/",
+    "example": "Even in a developed country, some children go to school hungry.",
+    "exampleTranslation": "Даже в развитой стране некоторые дети приходят в школу голодными.",
+    "level": "B1"
+  },
+  {
+    "id": "society-083",
+    "word": "foreign aid",
+    "partOfSpeech": "noun",
+    "translation": "помощь иностранным государствам",
+    "transcription": "/ˌfɒrən ˈeɪd/",
+    "example": "Foreign aid paid for the new hospital and two schools.",
+    "exampleTranslation": "На иностранную помощь построили новую больницу и две школы.",
+    "level": "C1"
+  },
+  {
+    "id": "society-084",
+    "word": "child labour",
+    "partOfSpeech": "noun",
+    "translation": "детский труд",
+    "transcription": "/ˌtʃaɪld ˈleɪbə/",
+    "example": "The company checks that no child labour is used in its factories.",
+    "exampleTranslation": "Компания проверяет, чтобы на её фабриках не использовали детский труд.",
+    "level": "B2"
+  },
+  {
+    "id": "society-085",
+    "word": "exploitation",
+    "partOfSpeech": "noun",
+    "translation": "эксплуатация",
+    "transcription": "/ˌeksplɔɪˈteɪʃn/",
+    "example": "The report describes the exploitation of workers on fruit farms.",
+    "exampleTranslation": "В отчёте описана эксплуатация рабочих на фруктовых фермах.",
+    "level": "C1"
+  },
+  {
+    "id": "society-086",
+    "word": "famine",
+    "partOfSpeech": "noun",
+    "translation": "голод (массовый)",
+    "transcription": "/ˈfæmɪn/",
+    "example": "The famine forced whole villages to leave their homes.",
+    "exampleTranslation": "Голод заставил целые деревни покинуть свои дома.",
+    "level": "C1"
+  },
+  {
+    "id": "society-087",
+    "word": "overseas workers",
+    "partOfSpeech": "noun",
+    "translation": "иностранные работники",
+    "transcription": "/ˌəʊvəsiːz ˈwɜːkəz/",
+    "example": "Hospitals in the capital depend on nurses and other overseas workers.",
+    "exampleTranslation": "Столичные больницы не могут обойтись без иностранных медсестёр и других приезжих работников.",
+    "level": "B2"
+  },
+  {
+    "id": "society-088",
+    "word": "brain drain",
+    "partOfSpeech": "noun",
+    "translation": "утечка мозгов",
+    "transcription": "/ˈbreɪn dreɪn/",
+    "example": "Better research funding could help to stop the brain drain.",
+    "exampleTranslation": "Хорошее финансирование науки могло бы остановить утечку мозгов.",
+    "level": "C1"
+  },
+  {
+    "id": "society-089",
+    "word": "language barrier",
+    "partOfSpeech": "noun",
+    "translation": "языковой барьер",
+    "transcription": "/ˈlæŋɡwɪdʒ ˌbæriə/",
+    "example": "A smile can sometimes break the language barrier.",
+    "exampleTranslation": "Иногда преодолеть языковой барьер помогает простая улыбка.",
+    "level": "B2"
+  },
+  {
+    "id": "society-090",
+    "word": "culture shock",
+    "partOfSpeech": "noun",
+    "translation": "культурный шок",
+    "transcription": "/ˈkʌltʃə ʃɒk/",
+    "example": "He suffered from culture shock during his first month in Tokyo.",
+    "exampleTranslation": "В первый месяц в Токио он испытывал культурный шок.",
+    "level": "B2"
+  },
+  {
+    "id": "society-091",
+    "word": "sense of belonging",
+    "partOfSpeech": "noun",
+    "translation": "чувство принадлежности",
+    "transcription": "/ˌsens əv bɪˈlɒŋɪŋ/",
+    "example": "Joining a choir gave her a sense of belonging.",
+    "exampleTranslation": "Участие в хоре подарило ей чувство принадлежности.",
+    "level": "C1"
+  },
+  {
+    "id": "society-092",
+    "word": "national identity",
+    "partOfSpeech": "noun",
+    "translation": "национальная идентичность",
+    "transcription": "/ˌnæʃnəl aɪˈdentəti/",
+    "example": "Food and language are both important parts of national identity.",
+    "exampleTranslation": "И еда, и язык — важные составляющие национальной идентичности.",
+    "level": "C1"
+  },
+  {
+    "id": "society-093",
+    "word": "tolerance",
+    "partOfSpeech": "noun",
+    "translation": "терпимость",
+    "transcription": "/ˈtɒlərəns/",
+    "example": "The school promotes tolerance between children of different faiths.",
+    "exampleTranslation": "Школа воспитывает терпимость среди детей разных вероисповеданий.",
+    "level": "C1"
+  },
+  {
+    "id": "society-094",
+    "word": "injustice",
+    "partOfSpeech": "noun",
+    "translation": "несправедливость",
+    "transcription": "/ɪnˈdʒʌstɪs/",
+    "example": "Her novels describe the injustice she saw as a child.",
+    "exampleTranslation": "В её романах описана несправедливость, которую она видела в детстве.",
+    "level": "C1"
+  },
+  {
+    "id": "society-095",
+    "word": "equality before the law",
+    "partOfSpeech": "phrase",
+    "translation": "равенство перед законом",
+    "transcription": "/iˌkwɒləti bɪˌfɔː ðə ˈlɔː/",
+    "example": "Equality before the law is a basic principle of any fair society.",
+    "exampleTranslation": "Равенство перед законом — основной принцип любого справедливого общества.",
+    "level": "C1"
+  },
+  {
+    "id": "society-096",
+    "word": "household income",
+    "partOfSpeech": "noun",
+    "translation": "доход семьи",
+    "transcription": "/ˈhaʊshəʊld ˌɪnkʌm/",
+    "example": "Average household income has barely changed in ten years.",
+    "exampleTranslation": "Средний доход семьи почти не изменился за десять лет.",
+    "level": "B2"
+  },
+  {
+    "id": "society-097",
+    "word": "income tax",
+    "partOfSpeech": "noun",
+    "translation": "подоходный налог",
+    "transcription": "/ˈɪnkʌm tæks/",
+    "example": "Income tax pays for schools, roads and hospitals.",
+    "exampleTranslation": "На подоходный налог содержат школы, дороги и больницы.",
+    "level": "B2"
+  },
+  {
+    "id": "society-098",
+    "word": "widespread",
+    "partOfSpeech": "adjective",
+    "translation": "широко распространённый",
+    "transcription": "/ˈwaɪdspred/",
+    "example": "There is widespread support for a ban on gambling adverts.",
+    "exampleTranslation": "Запрет на рекламу азартных игр пользуется широкой поддержкой.",
+    "level": "B2"
+  },
+  {
+    "id": "society-099",
+    "word": "social welfare",
+    "partOfSpeech": "noun",
+    "translation": "социальное обеспечение",
+    "transcription": "/ˌsəʊʃl ˈwelfeə/",
+    "example": "Nordic countries spend a large share of taxes on social welfare.",
+    "exampleTranslation": "Северные страны тратят большую долю налогов на социальное обеспечение.",
+    "level": "C1"
+  },
+  {
+    "id": "society-100",
+    "word": "peer group",
+    "partOfSpeech": "noun",
+    "translation": "круг сверстников",
+    "transcription": "/ˈpɪə ɡruːp/",
+    "example": "Teenagers often copy the behaviour of their peer group.",
+    "exampleTranslation": "Подростки часто копируют поведение своих сверстников.",
+    "level": "C1"
+  }
+]

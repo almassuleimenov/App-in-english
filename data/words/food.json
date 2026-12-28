@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "food-001",
+    "word": "ingredient",
+    "partOfSpeech": "noun",
+    "translation": "ингредиент",
+    "transcription": "/ɪnˈɡriːdiənt/",
+    "example": "The secret ingredient in her soup is a little lemon juice.",
+    "exampleTranslation": "Секретный ингредиент её супа — немного лимонного сока.",
+    "level": "B1"
+  },
+  {
+    "id": "food-002",
+    "word": "recipe",
+    "partOfSpeech": "noun",
+    "translation": "рецепт (блюда)",
+    "transcription": "/ˈresəpi/",
+    "example": "This bread recipe has been in our family for generations.",
+    "exampleTranslation": "Этот рецепт хлеба передаётся в нашей семье из поколения в поколение.",
+    "level": "B1"
+  },
+  {
+    "id": "food-003",
+    "word": "cuisine",
+    "partOfSpeech": "noun",
+    "translation": "кухня (национальная)",
+    "transcription": "/kwɪˈziːn/",
+    "example": "Georgian cuisine uses a lot of walnuts and fresh herbs.",
+    "exampleTranslation": "В грузинской кухне используют много грецких орехов и свежей зелени.",
+    "level": "B2"
+  },
+  {
+    "id": "food-004",
+    "word": "home-cooked meal",
+    "partOfSpeech": "noun",
+    "translation": "домашняя еда",
+    "transcription": "/ˌhəʊm kʊkt ˈmiːl/",
+    "example": "Nothing is more comforting than a home-cooked meal in winter.",
+    "exampleTranslation": "Зимой нет ничего уютнее домашней еды, приготовленной с любовью.",
+    "level": "B1"
+  },
+  {
+    "id": "food-005",
+    "word": "ready meal",
+    "partOfSpeech": "noun",
+    "translation": "готовое блюдо, полуфабрикат",
+    "transcription": "/ˌredi ˈmiːl/",
+    "example": "He heats up a ready meal in the microwave every night.",
+    "exampleTranslation": "Каждый вечер он разогревает готовое блюдо в микроволновке.",
+    "level": "B2"
+  },
+  {
+    "id": "food-006",
+    "word": "takeaway",
+    "partOfSpeech": "noun",
+    "translation": "еда навынос",
+    "transcription": "/ˈteɪkəweɪ/",
+    "example": "On Fridays we order a takeaway from the Indian restaurant.",
+    "exampleTranslation": "По пятницам мы заказываем еду навынос в индийском ресторане.",
+    "level": "B1"
+  },
+  {
+    "id": "food-007",
+    "word": "junk food",
+    "partOfSpeech": "noun",
+    "translation": "вредная еда",
+    "transcription": "/ˈdʒʌŋk fuːd/",
+    "example": "Many schools have stopped selling junk food at break time.",
+    "exampleTranslation": "Многие школы перестали продавать вредную еду на переменах.",
+    "level": "B1"
+  },
+  {
+    "id": "food-008",
+    "word": "convenience food",
+    "partOfSpeech": "noun",
+    "translation": "продукты быстрого приготовления",
+    "transcription": "/kənˈviːniəns fuːd/",
+    "example": "Convenience food suits people who have no time to cook.",
+    "exampleTranslation": "Продукты быстрого приготовления удобны тем, кому некогда готовить.",
+    "level": "C1"
+  },
+  {
+    "id": "food-009",
+    "word": "organic food",
+    "partOfSpeech": "noun",
+    "translation": "органические продукты",
+    "transcription": "/ɔːˌɡænɪk ˈfuːd/",
+    "example": "Organic food costs more because farms produce smaller harvests.",
+    "exampleTranslation": "Органические продукты дороже, потому что урожаи на таких фермах меньше.",
+    "level": "B2"
+  },
+  {
+    "id": "food-010",
+    "word": "fresh produce",
+    "partOfSpeech": "noun",
+    "translation": "свежие овощи и фрукты",
+    "transcription": "/ˌfreʃ ˈprɒdjuːs/",
+    "example": "The market is the best place in town for fresh produce.",
+    "exampleTranslation": "Рынок — лучшее место в городе, где можно купить свежие овощи и фрукты.",
+    "level": "B2"
+  },
+  {
+    "id": "food-011",
+    "word": "seasonal vegetables",
+    "partOfSpeech": "noun",
+    "translation": "сезонные овощи",
+    "transcription": "/ˌsiːzənl ˈvedʒtəblz/",
+    "example": "The chef changes the menu to match seasonal vegetables.",
+    "exampleTranslation": "Шеф-повар меняет меню в зависимости от сезонных овощей.",
+    "level": "B2"
+  },
+  {
+    "id": "food-012",
+    "word": "dairy products",
+    "partOfSpeech": "noun",
+    "translation": "молочные продукты",
+    "transcription": "/ˈdeəri ˌprɒdʌkts/",
+    "example": "People who avoid dairy products can use oat milk instead.",
+    "exampleTranslation": "Те, кто не ест молочные продукты, могут пить овсяное молоко.",
+    "level": "B1"
+  },
+  {
+    "id": "food-013",
+    "word": "staple food",
+    "partOfSpeech": "noun",
+    "translation": "основной продукт питания",
+    "transcription": "/ˌsteɪpl ˈfuːd/",
+    "example": "Rice is the staple food of more than half the world.",
+    "exampleTranslation": "Рис — основной продукт питания более чем половины населения мира.",
+    "level": "C1"
+  },
+  {
+    "id": "food-014",
+    "word": "whole grains",
+    "partOfSpeech": "noun",
+    "translation": "цельные злаки",
+    "transcription": "/ˌhəʊl ˈɡreɪnz/",
+    "example": "Bread made with whole grains keeps you full for longer.",
+    "exampleTranslation": "Хлеб из цельного зерна дольше сохраняет чувство сытости.",
+    "level": "B2"
+  },
+  {
+    "id": "food-015",
+    "word": "protein",
+    "partOfSpeech": "noun",
+    "translation": "белок",
+    "transcription": "/ˈprəʊtiːn/",
+    "example": "Beans are an excellent source of protein for vegetarians.",
+    "exampleTranslation": "Фасоль — отличный источник белка для вегетарианцев.",
+    "level": "B2"
+  },
+  {
+    "id": "food-016",
+    "word": "carbohydrate",
+    "partOfSpeech": "noun",
+    "translation": "углевод",
+    "transcription": "/ˌkɑːbəʊˈhaɪdreɪt/",
+    "example": "Pasta is high in carbohydrate and gives quick energy.",
+    "exampleTranslation": "В макаронах много углеводов, и они быстро дают энергию.",
+    "level": "C1"
+  },
+  {
+    "id": "food-017",
+    "word": "fibre",
+    "partOfSpeech": "noun",
+    "translation": "клетчатка",
+    "transcription": "/ˈfaɪbə/",
+    "example": "Most adults do not eat enough fibre every day.",
+    "exampleTranslation": "Большинство взрослых съедают в день слишком мало клетчатки.",
+    "level": "B2"
+  },
+  {
+    "id": "food-018",
+    "word": "saturated fat",
+    "partOfSpeech": "noun",
+    "translation": "насыщенные жиры",
+    "transcription": "/ˌsætʃəreɪtɪd ˈfæt/",
+    "example": "Butter contains more saturated fat than olive oil.",
+    "exampleTranslation": "В сливочном масле больше насыщенных жиров, чем в оливковом.",
+    "level": "C1"
+  },
+  {
+    "id": "food-019",
+    "word": "vegetarian",
+    "partOfSpeech": "noun",
+    "translation": "вегетарианец",
+    "transcription": "/ˌvedʒəˈteəriən/",
+    "example": "My sister has been a vegetarian since she was twelve.",
+    "exampleTranslation": "Моя сестра вегетарианка с двенадцати лет.",
+    "level": "B1"
+  },
+  {
+    "id": "food-020",
+    "word": "vegan",
+    "partOfSpeech": "adjective",
+    "translation": "веганский",
+    "transcription": "/ˈviːɡən/",
+    "example": "The café offers a vegan version of every cake.",
+    "exampleTranslation": "В кафе есть веганский вариант каждого торта в меню.",
+    "level": "B2"
+  },
+  {
+    "id": "food-021",
+    "word": "food allergy",
+    "partOfSpeech": "noun",
+    "translation": "пищевая аллергия",
+    "transcription": "/ˈfuːd ˌælədʒi/",
+    "example": "Please tell the waiter if you have a food allergy.",
+    "exampleTranslation": "Если у вас пищевая аллергия, сообщите об этом официанту.",
+    "level": "B2"
+  },
+  {
+    "id": "food-022",
+    "word": "gluten-free",
+    "partOfSpeech": "adjective",
+    "translation": "безглютеновый",
+    "transcription": "/ˌɡluːtn ˈfriː/",
+    "example": "The bakery sells gluten-free bread on Wednesdays and Saturdays.",
+    "exampleTranslation": "По средам и субботам пекарня продаёт безглютеновый хлеб.",
+    "level": "B2"
+  },
+  {
+    "id": "food-023",
+    "word": "appetite",
+    "partOfSpeech": "noun",
+    "translation": "аппетит",
+    "transcription": "/ˈæpɪtaɪt/",
+    "example": "A long walk by the sea gave us a huge appetite.",
+    "exampleTranslation": "После долгой прогулки у моря у нас разыгрался аппетит.",
+    "level": "B2"
+  },
+  {
+    "id": "food-024",
+    "word": "starving",
+    "partOfSpeech": "adjective",
+    "translation": "очень голодный",
+    "transcription": "/ˈstɑːvɪŋ/",
+    "example": "The children came home from football absolutely starving.",
+    "exampleTranslation": "После футбола дети пришли домой страшно голодные.",
+    "level": "B1"
+  },
+  {
+    "id": "food-025",
+    "word": "thirsty",
+    "partOfSpeech": "adjective",
+    "translation": "испытывающий жажду",
+    "transcription": "/ˈθɜːsti/",
+    "example": "Salted nuts always make me thirsty after a few minutes.",
+    "exampleTranslation": "От солёных орехов мне через пару минут всегда хочется пить.",
+    "level": "B1"
+  },
+  {
+    "id": "food-026",
+    "word": "delicious",
+    "partOfSpeech": "adjective",
+    "translation": "очень вкусный",
+    "transcription": "/dɪˈlɪʃəs/",
+    "example": "The simplest dishes on the menu were the most delicious.",
+    "exampleTranslation": "Самые простые блюда в меню оказались самыми вкусными.",
+    "level": "B1"
+  },
+  {
+    "id": "food-027",
+    "word": "flavour",
+    "partOfSpeech": "noun",
+    "translation": "вкус",
+    "transcription": "/ˈfleɪvə/",
+    "example": "A slow oven gives the meat a much richer flavour.",
+    "exampleTranslation": "При медленном запекании вкус мяса становится гораздо насыщеннее.",
+    "level": "B1"
+  },
+  {
+    "id": "food-028",
+    "word": "spicy",
+    "partOfSpeech": "adjective",
+    "translation": "острый",
+    "transcription": "/ˈspaɪsi/",
+    "example": "The curry was so spicy that my eyes began to water.",
+    "exampleTranslation": "Карри было таким острым, что у меня заслезились глаза.",
+    "level": "B1"
+  },
+  {
+    "id": "food-029",
+    "word": "bitter",
+    "partOfSpeech": "adjective",
+    "translation": "горький",
+    "transcription": "/ˈbɪtə/",
+    "example": "Dark chocolate has a slightly bitter taste that adults enjoy.",
+    "exampleTranslation": "У тёмного шоколада слегка горький вкус, который нравится взрослым.",
+    "level": "B1"
+  },
+  {
+    "id": "food-030",
+    "word": "sour",
+    "partOfSpeech": "adjective",
+    "translation": "кислый",
+    "transcription": "/ˈsaʊə/",
+    "example": "These green apples are too sour to eat raw.",
+    "exampleTranslation": "Эти зелёные яблоки слишком кислые, чтобы есть их сырыми.",
+    "level": "B1"
+  },
+  {
+    "id": "food-031",
+    "word": "bland",
+    "partOfSpeech": "adjective",
+    "translation": "пресный, безвкусный",
+    "transcription": "/blænd/",
+    "example": "Hospital food is often bland but at least it is healthy.",
+    "exampleTranslation": "Больничная еда часто пресная, но хотя бы полезная.",
+    "level": "C1"
+  },
+  {
+    "id": "food-032",
+    "word": "savoury",
+    "partOfSpeech": "adjective",
+    "translation": "несладкий, солёный",
+    "transcription": "/ˈseɪvəri/",
+    "example": "I prefer savoury snacks to cakes and biscuits.",
+    "exampleTranslation": "Солёные закуски я люблю больше, чем торты и печенье.",
+    "level": "C1"
+  },
+  {
+    "id": "food-033",
+    "word": "mouth-watering",
+    "partOfSpeech": "adjective",
+    "translation": "аппетитный",
+    "transcription": "/ˈmaʊθ ˌwɔːtərɪŋ/",
+    "example": "A mouth-watering smell of fresh bread came from the kitchen.",
+    "exampleTranslation": "Из кухни доносился аппетитный запах свежего хлеба.",
+    "level": "C1"
+  },
+  {
+    "id": "food-034",
+    "word": "tender",
+    "partOfSpeech": "adjective",
+    "translation": "нежный, мягкий (о мясе)",
+    "transcription": "/ˈtendə/",
+    "example": "Cook the beef slowly until it is tender.",
+    "exampleTranslation": "Готовьте говядину на медленном огне, пока она не станет мягкой.",
+    "level": "B2"
+  },
+  {
+    "id": "food-035",
+    "word": "raw",
+    "partOfSpeech": "adjective",
+    "translation": "сырой",
+    "transcription": "/rɔː/",
+    "example": "Never use the same knife for raw chicken and salad.",
+    "exampleTranslation": "Никогда не режьте одним ножом сырую курицу и салат.",
+    "level": "B1"
+  },
+  {
+    "id": "food-036",
+    "word": "rotten",
+    "partOfSpeech": "adjective",
+    "translation": "гнилой, испорченный",
+    "transcription": "/ˈrɒtn/",
+    "example": "One rotten potato can spoil the whole bag.",
+    "exampleTranslation": "Одна гнилая картофелина может испортить весь мешок.",
+    "level": "B2"
+  },
+  {
+    "id": "food-037",
+    "word": "leftovers",
+    "partOfSpeech": "noun",
+    "translation": "остатки еды",
+    "transcription": "/ˈleftəʊvəz/",
+    "example": "We made a tasty soup from Sunday's leftovers.",
+    "exampleTranslation": "Из остатков воскресного обеда мы сварили вкусный суп.",
+    "level": "B2"
+  },
+  {
+    "id": "food-038",
+    "word": "food waste",
+    "partOfSpeech": "noun",
+    "translation": "пищевые отходы",
+    "transcription": "/ˈfuːd weɪst/",
+    "example": "Planning meals for the week helps to reduce food waste.",
+    "exampleTranslation": "Если планировать меню на неделю, выбрасывать еды придётся меньше.",
+    "level": "B2"
+  },
+  {
+    "id": "food-039",
+    "word": "food shortage",
+    "partOfSpeech": "noun",
+    "translation": "нехватка продовольствия",
+    "transcription": "/ˈfuːd ˌʃɔːtɪdʒ/",
+    "example": "The poor harvest led to a serious food shortage.",
+    "exampleTranslation": "Плохой урожай привёл к серьёзной нехватке продовольствия.",
+    "level": "B2"
+  },
+  {
+    "id": "food-040",
+    "word": "food poisoning",
+    "partOfSpeech": "noun",
+    "translation": "пищевое отравление",
+    "transcription": "/ˈfuːd ˌpɔɪzənɪŋ/",
+    "example": "Two guests got food poisoning from the seafood salad.",
+    "exampleTranslation": "Два гостя отравились салатом с морепродуктами.",
+    "level": "B2"
+  },
+  {
+    "id": "food-041",
+    "word": "chop",
+    "partOfSpeech": "verb",
+    "translation": "нарезать, рубить",
+    "transcription": "/tʃɒp/",
+    "example": "Chop the onions finely and fry them in butter.",
+    "exampleTranslation": "Мелко нарежьте лук и обжарьте его в сливочном масле.",
+    "level": "B1"
+  },
+  {
+    "id": "food-042",
+    "word": "slice",
+    "partOfSpeech": "noun",
+    "translation": "ломтик, кусок",
+    "transcription": "/slaɪs/",
+    "example": "Would you like another slice of apple pie?",
+    "exampleTranslation": "Хотите ещё один кусок яблочного пирога с кремом?",
+    "level": "B1"
+  },
+  {
+    "id": "food-043",
+    "word": "peel",
+    "partOfSpeech": "verb",
+    "translation": "чистить (овощи, фрукты)",
+    "transcription": "/piːl/",
+    "example": "Peel the carrots and cut them into long sticks.",
+    "exampleTranslation": "Почистите морковь и нарежьте её длинными брусочками.",
+    "level": "B1"
+  },
+  {
+    "id": "food-044",
+    "word": "boil",
+    "partOfSpeech": "verb",
+    "translation": "варить, кипятить",
+    "transcription": "/bɔɪl/",
+    "example": "Boil the eggs for exactly six minutes, then cool them.",
+    "exampleTranslation": "Варите яйца ровно шесть минут, затем охладите.",
+    "level": "B1"
+  },
+  {
+    "id": "food-045",
+    "word": "fry",
+    "partOfSpeech": "verb",
+    "translation": "жарить",
+    "transcription": "/fraɪ/",
+    "example": "Fry the fish on both sides until golden.",
+    "exampleTranslation": "Обжарьте рыбу с обеих сторон до золотистой корочки.",
+    "level": "B1"
+  },
+  {
+    "id": "food-046",
+    "word": "bake",
+    "partOfSpeech": "verb",
+    "translation": "печь",
+    "transcription": "/beɪk/",
+    "example": "My grandfather used to bake bread every Saturday morning.",
+    "exampleTranslation": "Раньше мой дедушка каждую субботу по утрам пёк хлеб.",
+    "level": "B1"
+  },
+  {
+    "id": "food-047",
+    "word": "grill",
+    "partOfSpeech": "verb",
+    "translation": "готовить на гриле",
+    "transcription": "/ɡrɪl/",
+    "example": "We grill vegetables outside whenever the weather is good.",
+    "exampleTranslation": "В хорошую погоду мы готовим овощи на гриле во дворе.",
+    "level": "B2"
+  },
+  {
+    "id": "food-048",
+    "word": "simmer",
+    "partOfSpeech": "verb",
+    "translation": "томить на медленном огне",
+    "transcription": "/ˈsɪmə/",
+    "example": "Let the sauce simmer for an hour without a lid.",
+    "exampleTranslation": "Дайте соусу час покипеть на медленном огне без крышки.",
+    "level": "C1"
+  },
+  {
+    "id": "food-049",
+    "word": "stir",
+    "partOfSpeech": "verb",
+    "translation": "мешать, размешивать",
+    "transcription": "/stɜː/",
+    "example": "Stir the porridge constantly so that it does not burn.",
+    "exampleTranslation": "Постоянно помешивайте кашу, чтобы она не подгорела.",
+    "level": "B2"
+  },
+  {
+    "id": "food-050",
+    "word": "season",
+    "partOfSpeech": "verb",
+    "translation": "приправлять",
+    "transcription": "/ˈsiːzn/",
+    "example": "Season the soup with salt and plenty of black pepper.",
+    "exampleTranslation": "Приправьте суп солью и щедро добавьте чёрный перец.",
+    "level": "C1"
+  },
+  {
+    "id": "food-051",
+    "word": "defrost",
+    "partOfSpeech": "verb",
+    "translation": "размораживать",
+    "transcription": "/ˌdiːˈfrɒst/",
+    "example": "It is safer to defrost meat in the fridge overnight.",
+    "exampleTranslation": "Безопаснее размораживать мясо ночью в холодильнике.",
+    "level": "B2"
+  },
+  {
+    "id": "food-052",
+    "word": "frozen food",
+    "partOfSpeech": "noun",
+    "translation": "замороженные продукты",
+    "transcription": "/ˌfrəʊzn ˈfuːd/",
+    "example": "Frozen food can be just as healthy as fresh food.",
+    "exampleTranslation": "Замороженные продукты могут быть такими же полезными, как и свежие.",
+    "level": "B1"
+  },
+  {
+    "id": "food-053",
+    "word": "tinned food",
+    "partOfSpeech": "noun",
+    "translation": "консервы",
+    "transcription": "/ˌtɪnd ˈfuːd/",
+    "example": "They kept enough tinned food in the cellar for a month.",
+    "exampleTranslation": "В погребе у них хранилось консервов на целый месяц.",
+    "level": "B2"
+  },
+  {
+    "id": "food-054",
+    "word": "preservative",
+    "partOfSpeech": "noun",
+    "translation": "консервант",
+    "transcription": "/prɪˈzɜːvətɪv/",
+    "example": "Salt is the oldest preservative known to man.",
+    "exampleTranslation": "Соль — самый старый из известных человеку консервантов.",
+    "level": "C1"
+  },
+  {
+    "id": "food-055",
+    "word": "additive",
+    "partOfSpeech": "noun",
+    "translation": "пищевая добавка",
+    "transcription": "/ˈædətɪv/",
+    "example": "Each additive must be listed clearly on the packet.",
+    "exampleTranslation": "Каждая пищевая добавка должна быть чётко указана на упаковке.",
+    "level": "C1"
+  },
+  {
+    "id": "food-056",
+    "word": "artificial sweetener",
+    "partOfSpeech": "noun",
+    "translation": "искусственный подсластитель",
+    "transcription": "/ˌɑːtɪfɪʃl ˈswiːtnə/",
+    "example": "This yoghurt contains an artificial sweetener instead of sugar.",
+    "exampleTranslation": "В этом йогурте вместо сахара искусственный подсластитель.",
+    "level": "C1"
+  },
+  {
+    "id": "food-057",
+    "word": "sugary drinks",
+    "partOfSpeech": "noun",
+    "translation": "сладкие напитки",
+    "transcription": "/ˌʃʊɡəri ˈdrɪŋks/",
+    "example": "A tax on sugary drinks persuaded companies to change their recipes.",
+    "exampleTranslation": "Налог на сладкие напитки заставил компании изменить рецептуру.",
+    "level": "B2"
+  },
+  {
+    "id": "food-058",
+    "word": "food label",
+    "partOfSpeech": "noun",
+    "translation": "этикетка на продукте",
+    "transcription": "/ˈfuːd ˌleɪbl/",
+    "example": "Read the food label to see how much salt it contains.",
+    "exampleTranslation": "Прочитайте этикетку, чтобы узнать, сколько в продукте соли.",
+    "level": "B2"
+  },
+  {
+    "id": "food-059",
+    "word": "portion size",
+    "partOfSpeech": "noun",
+    "translation": "размер порции",
+    "transcription": "/ˈpɔːʃn saɪz/",
+    "example": "Reducing portion size is easier than following a strict diet.",
+    "exampleTranslation": "Уменьшить порцию проще, чем сидеть на строгой диете.",
+    "level": "B2"
+  },
+  {
+    "id": "food-060",
+    "word": "starter",
+    "partOfSpeech": "noun",
+    "translation": "закуска (первое блюдо)",
+    "transcription": "/ˈstɑːtə/",
+    "example": "We shared a starter because the main courses were huge.",
+    "exampleTranslation": "Мы взяли одну закуску на двоих, потому что основные блюда были огромные.",
+    "level": "B1"
+  },
+  {
+    "id": "food-061",
+    "word": "main course",
+    "partOfSpeech": "noun",
+    "translation": "основное блюдо",
+    "transcription": "/ˌmeɪn ˈkɔːs/",
+    "example": "For the main course I had lamb with roast potatoes.",
+    "exampleTranslation": "На основное блюдо я взял баранину с печёным картофелем.",
+    "level": "B1"
+  },
+  {
+    "id": "food-062",
+    "word": "dessert",
+    "partOfSpeech": "noun",
+    "translation": "десерт",
+    "transcription": "/dɪˈzɜːt/",
+    "example": "There is always room for dessert at my aunt's house.",
+    "exampleTranslation": "В гостях у моей тёти всегда найдётся место для десерта.",
+    "level": "B1"
+  },
+  {
+    "id": "food-063",
+    "word": "side dish",
+    "partOfSpeech": "noun",
+    "translation": "гарнир",
+    "transcription": "/ˈsaɪd dɪʃ/",
+    "example": "Order a side dish if you are really hungry.",
+    "exampleTranslation": "Если вы очень голодны, закажите ещё и гарнир.",
+    "level": "B2"
+  },
+  {
+    "id": "food-064",
+    "word": "snack",
+    "partOfSpeech": "noun",
+    "translation": "перекус",
+    "transcription": "/snæk/",
+    "example": "A handful of nuts makes a healthy afternoon snack.",
+    "exampleTranslation": "Горсть орехов — полезный перекус в середине дня.",
+    "level": "B1"
+  },
+  {
+    "id": "food-065",
+    "word": "beverage",
+    "partOfSpeech": "noun",
+    "translation": "напиток",
+    "transcription": "/ˈbevərɪdʒ/",
+    "example": "Tea is the most popular beverage in the world after water.",
+    "exampleTranslation": "Чай — самый популярный напиток в мире после воды.",
+    "level": "B2"
+  },
+  {
+    "id": "food-066",
+    "word": "lay the table",
+    "partOfSpeech": "phrase",
+    "translation": "накрывать на стол",
+    "transcription": "/leɪ ðə ˈteɪbl/",
+    "example": "Could you lay the table while I finish the salad?",
+    "exampleTranslation": "Накроешь на стол, пока я доделываю салат?",
+    "level": "B1"
+  },
+  {
+    "id": "food-067",
+    "word": "table manners",
+    "partOfSpeech": "noun",
+    "translation": "манеры за столом",
+    "transcription": "/ˈteɪbl ˌmænəz/",
+    "example": "Good table manners vary from one country to another.",
+    "exampleTranslation": "Правила поведения за столом в разных странах различаются.",
+    "level": "B2"
+  },
+  {
+    "id": "food-068",
+    "word": "eating habits",
+    "partOfSpeech": "noun",
+    "translation": "пищевые привычки",
+    "transcription": "/ˈiːtɪŋ ˌhæbɪts/",
+    "example": "Working from home has changed our eating habits completely.",
+    "exampleTranslation": "Работа из дома полностью изменила наши пищевые привычки.",
+    "level": "B2"
+  },
+  {
+    "id": "food-069",
+    "word": "eat a varied diet",
+    "partOfSpeech": "phrase",
+    "translation": "питаться разнообразно",
+    "transcription": "/iːt ə ˈveərid ˈdaɪət/",
+    "example": "People who eat a varied diet rarely need extra vitamins.",
+    "exampleTranslation": "Тем, кто питается разнообразно, дополнительные витамины нужны редко.",
+    "level": "B2"
+  },
+  {
+    "id": "food-070",
+    "word": "skip breakfast",
+    "partOfSpeech": "phrase",
+    "translation": "пропускать завтрак",
+    "transcription": "/skɪp ˈbrekfəst/",
+    "example": "Teenagers who skip breakfast often feel tired by mid-morning.",
+    "exampleTranslation": "Подростки, которые не завтракают, часто чувствуют усталость уже к середине утра.",
+    "level": "B1"
+  },
+  {
+    "id": "food-071",
+    "word": "three-course meal",
+    "partOfSpeech": "noun",
+    "translation": "обед из трёх блюд",
+    "transcription": "/ˌθriː kɔːs ˈmiːl/",
+    "example": "He cooked a three-course meal for his parents' anniversary.",
+    "exampleTranslation": "На годовщину родителей он приготовил ужин из трёх блюд.",
+    "level": "B2"
+  },
+  {
+    "id": "food-072",
+    "word": "head chef",
+    "partOfSpeech": "noun",
+    "translation": "шеф-повар",
+    "transcription": "/ˌhed ˈʃef/",
+    "example": "The head chef tastes every sauce before it leaves the kitchen.",
+    "exampleTranslation": "Шеф-повар пробует каждый соус, прежде чем его вынесут из кухни.",
+    "level": "B2"
+  },
+  {
+    "id": "food-073",
+    "word": "waiter",
+    "partOfSpeech": "noun",
+    "translation": "официант",
+    "transcription": "/ˈweɪtə/",
+    "example": "The waiter recommended the grilled fish with lemon.",
+    "exampleTranslation": "Официант посоветовал нам рыбу на гриле с лимоном.",
+    "level": "B1"
+  },
+  {
+    "id": "food-074",
+    "word": "set menu",
+    "partOfSpeech": "noun",
+    "translation": "комплексное меню",
+    "transcription": "/ˌset ˈmenjuː/",
+    "example": "The set menu is cheaper than ordering each dish separately.",
+    "exampleTranslation": "Комплексное меню дешевле, чем заказывать каждое блюдо отдельно.",
+    "level": "B2"
+  },
+  {
+    "id": "food-075",
+    "word": "street food",
+    "partOfSpeech": "noun",
+    "translation": "уличная еда",
+    "transcription": "/ˈstriːt fuːd/",
+    "example": "Bangkok is famous for its cheap and tasty street food.",
+    "exampleTranslation": "Бангкок славится своей дешёвой и вкусной уличной едой.",
+    "level": "B1"
+  },
+  {
+    "id": "food-076",
+    "word": "gourmet",
+    "partOfSpeech": "adjective",
+    "translation": "изысканный, для гурманов",
+    "transcription": "/ˈɡʊəmeɪ/",
+    "example": "The old pub now serves gourmet burgers at gourmet prices.",
+    "exampleTranslation": "Теперь старый паб подаёт изысканные бургеры по соответствующим ценам.",
+    "level": "C1"
+  },
+  {
+    "id": "food-077",
+    "word": "culinary skills",
+    "partOfSpeech": "noun",
+    "translation": "кулинарные навыки",
+    "transcription": "/ˈkʌlɪnəri skɪlz/",
+    "example": "His culinary skills are limited to toast and scrambled eggs.",
+    "exampleTranslation": "Его кулинарные навыки ограничиваются тостами и яичницей.",
+    "level": "C1"
+  },
+  {
+    "id": "food-078",
+    "word": "cooking utensils",
+    "partOfSpeech": "noun",
+    "translation": "кухонная утварь",
+    "transcription": "/ˈkʊkɪŋ juːˌtenslz/",
+    "example": "The cabin has basic cooking utensils and a small stove.",
+    "exampleTranslation": "В домике есть простая кухонная утварь и маленькая плита.",
+    "level": "C1"
+  },
+  {
+    "id": "food-079",
+    "word": "celebrity chef",
+    "partOfSpeech": "noun",
+    "translation": "знаменитый повар",
+    "transcription": "/səˌlebrəti ˈʃef/",
+    "example": "The celebrity chef campaigned for better school dinners.",
+    "exampleTranslation": "Знаменитый повар добивался, чтобы школьные обеды стали лучше.",
+    "level": "C1"
+  },
+  {
+    "id": "food-080",
+    "word": "cookery programme",
+    "partOfSpeech": "noun",
+    "translation": "кулинарная передача",
+    "transcription": "/ˈkʊkəri ˌprəʊɡræm/",
+    "example": "I got the idea for this soup from a cookery programme.",
+    "exampleTranslation": "Идею этого супа я взяла из кулинарной передачи.",
+    "level": "B2"
+  },
+  {
+    "id": "food-081",
+    "word": "nutritional value",
+    "partOfSpeech": "noun",
+    "translation": "пищевая ценность",
+    "transcription": "/njuˌtrɪʃənl ˈvæljuː/",
+    "example": "Boiling vegetables for too long destroys their nutritional value.",
+    "exampleTranslation": "Если варить овощи слишком долго, они теряют пищевую ценность.",
+    "level": "C1"
+  },
+  {
+    "id": "food-082",
+    "word": "harvest",
+    "partOfSpeech": "noun",
+    "translation": "урожай, сбор урожая",
+    "transcription": "/ˈhɑːvɪst/",
+    "example": "The whole village helps with the olive harvest in November.",
+    "exampleTranslation": "В ноябре вся деревня помогает собирать урожай оливок.",
+    "level": "B2"
+  },
+  {
+    "id": "food-083",
+    "word": "livestock",
+    "partOfSpeech": "noun",
+    "translation": "домашний скот",
+    "transcription": "/ˈlaɪvstɒk/",
+    "example": "Raising livestock uses far more land than growing vegetables.",
+    "exampleTranslation": "Разведение скота требует гораздо больше земли, чем выращивание овощей.",
+    "level": "C1"
+  },
+  {
+    "id": "food-084",
+    "word": "factory farming",
+    "partOfSpeech": "noun",
+    "translation": "промышленное животноводство",
+    "transcription": "/ˌfæktri ˈfɑːmɪŋ/",
+    "example": "Factory farming produces cheap meat at a cost to animals.",
+    "exampleTranslation": "Промышленное животноводство даёт дешёвое мясо, но за это расплачиваются животные.",
+    "level": "C1"
+  },
+  {
+    "id": "food-085",
+    "word": "free-range eggs",
+    "partOfSpeech": "noun",
+    "translation": "яйца от кур свободного выгула",
+    "transcription": "/ˌfriː reɪndʒ ˈeɡz/",
+    "example": "She only buys free-range eggs from a farm nearby.",
+    "exampleTranslation": "Она покупает только яйца от кур свободного выгула с соседней фермы.",
+    "level": "B2"
+  },
+  {
+    "id": "food-086",
+    "word": "poultry",
+    "partOfSpeech": "noun",
+    "translation": "домашняя птица",
+    "transcription": "/ˈpəʊltri/",
+    "example": "Poultry should always be cooked until no pink remains.",
+    "exampleTranslation": "Птицу всегда нужно готовить до тех пор, пока не исчезнет розовый цвет.",
+    "level": "C1"
+  },
+  {
+    "id": "food-087",
+    "word": "seafood",
+    "partOfSpeech": "noun",
+    "translation": "морепродукты",
+    "transcription": "/ˈsiːfuːd/",
+    "example": "The restaurant buys its seafood directly from local fishermen.",
+    "exampleTranslation": "Ресторан покупает морепродукты напрямую у местных рыбаков.",
+    "level": "B1"
+  },
+  {
+    "id": "food-088",
+    "word": "herbs",
+    "partOfSpeech": "noun",
+    "translation": "травы, зелень",
+    "transcription": "/hɜːbz/",
+    "example": "Add the fresh herbs just before you serve the dish.",
+    "exampleTranslation": "Добавьте свежую зелень прямо перед подачей блюда.",
+    "level": "B2"
+  },
+  {
+    "id": "food-089",
+    "word": "spices",
+    "partOfSpeech": "noun",
+    "translation": "специи",
+    "transcription": "/ˈspaɪsɪz/",
+    "example": "Ships once crossed oceans to bring spices to Europe.",
+    "exampleTranslation": "Когда-то корабли пересекали океаны, чтобы привезти в Европу специи.",
+    "level": "B2"
+  },
+  {
+    "id": "food-090",
+    "word": "nourishing",
+    "partOfSpeech": "adjective",
+    "translation": "питательный, сытный",
+    "transcription": "/ˈnʌrɪʃɪŋ/",
+    "example": "A bowl of nourishing lentil soup costs almost nothing to make.",
+    "exampleTranslation": "Тарелка сытного чечевичного супа почти ничего не стоит.",
+    "level": "C1"
+  },
+  {
+    "id": "food-091",
+    "word": "fussy eater",
+    "partOfSpeech": "noun",
+    "translation": "привередливый едок",
+    "transcription": "/ˌfʌsi ˈiːtə/",
+    "example": "My nephew is a fussy eater who refuses anything green.",
+    "exampleTranslation": "Мой племянник привередлив в еде и не ест ничего зелёного.",
+    "level": "B2"
+  },
+  {
+    "id": "food-092",
+    "word": "sweet tooth",
+    "partOfSpeech": "noun",
+    "translation": "любовь к сладкому",
+    "transcription": "/ˌswiːt ˈtuːθ/",
+    "example": "My father has a sweet tooth and hides chocolate everywhere.",
+    "exampleTranslation": "Мой отец — сладкоежка и повсюду прячет шоколад.",
+    "level": "B2"
+  },
+  {
+    "id": "food-093",
+    "word": "bite to eat",
+    "partOfSpeech": "noun",
+    "translation": "перекус, что-нибудь поесть",
+    "transcription": "/ˌbaɪt tu ˈiːt/",
+    "example": "Let's grab a bite to eat before the film starts.",
+    "exampleTranslation": "Давай перекусим до начала фильма в кафе за углом.",
+    "level": "B2"
+  },
+  {
+    "id": "food-094",
+    "word": "go off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "испортиться (о еде)",
+    "transcription": "/ɡəʊ ɒf/",
+    "example": "Milk will go off quickly if you leave it in the sun.",
+    "exampleTranslation": "Молоко быстро испортится, если оставить его на солнце.",
+    "level": "B2"
+  },
+  {
+    "id": "food-095",
+    "word": "live on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "питаться только (чем-либо)",
+    "transcription": "/lɪv ɒn/",
+    "example": "Some students seem to live on noodles and coffee.",
+    "exampleTranslation": "Кажется, некоторые студенты питаются одной лапшой и кофе.",
+    "level": "B2"
+  },
+  {
+    "id": "food-096",
+    "word": "cut out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "исключить (из рациона)",
+    "transcription": "/kʌt aʊt/",
+    "example": "The doctor told him to cut out salt completely.",
+    "exampleTranslation": "Врач велел ему полностью исключить из рациона соль.",
+    "level": "B2"
+  },
+  {
+    "id": "food-097",
+    "word": "food miles",
+    "partOfSpeech": "noun",
+    "translation": "расстояние, которое проходит еда до покупателя",
+    "transcription": "/ˈfuːd maɪlz/",
+    "example": "Buying from nearby farms is a simple way to reduce food miles.",
+    "exampleTranslation": "Покупать у соседних фермеров — простой способ сократить путь еды до стола.",
+    "level": "C1"
+  },
+  {
+    "id": "food-098",
+    "word": "food security",
+    "partOfSpeech": "noun",
+    "translation": "продовольственная безопасность",
+    "transcription": "/ˈfuːd sɪˌkjʊərəti/",
+    "example": "Climate and war are the main threats to food security.",
+    "exampleTranslation": "Климат и войны — главные угрозы продовольственной безопасности.",
+    "level": "C1"
+  },
+  {
+    "id": "food-099",
+    "word": "plant-based",
+    "partOfSpeech": "adjective",
+    "translation": "растительный, на растительной основе",
+    "transcription": "/ˈplɑːnt beɪst/",
+    "example": "Plant-based burgers now taste surprisingly close to beef.",
+    "exampleTranslation": "Растительные бургеры теперь на удивление похожи по вкусу на говяжьи.",
+    "level": "C1"
+  },
+  {
+    "id": "food-100",
+    "word": "hunger",
+    "partOfSpeech": "noun",
+    "translation": "голод",
+    "transcription": "/ˈhʌŋɡə/",
+    "example": "Free school meals protect the poorest children from hunger.",
+    "exampleTranslation": "Бесплатные школьные обеды спасают самых бедных детей от голода.",
+    "level": "B2"
+  }
+]

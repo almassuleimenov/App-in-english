@@ -1,0 +1,1028 @@
+{
+ "tokens": {
+  "url": "https://family.co/?ref=minimal.gallery",
+  "title": "Family | Family",
+  "viewport": "1280x900",
+  "pageHeight": 11315,
+  "generator": null,
+  "previewImage": "https://family.co/preview.png",
+  "libs": [
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff",
+     2493848
+    ],
+    [
+     "#fbfaf9",
+     257590
+    ],
+    [
+     "#000000",
+     116343
+    ],
+    [
+     "#f97316",
+     15552
+    ],
+    [
+     "#171717",
+     13557
+    ],
+    [
+     "#f6f4ef",
+     11806
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#474645",
+     135237
+    ],
+    [
+     "#121212",
+     21000
+    ],
+    [
+     "#474645b3",
+     4485
+    ],
+    [
+     "#22222266",
+     1170
+    ],
+    [
+     "#1a88f8",
+     952
+    ],
+    [
+     "#848281",
+     896
+    ],
+    [
+     "#282624",
+     450
+    ],
+    [
+     "#ffffff",
+     420
+    ]
+   ],
+   "borders": [
+    [
+     "#474645",
+     3
+    ],
+    [
+     "#ffffff40",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--scrollbar-width": "var(--ck-scrollbar-width)",
+   "--app-green": "color(display-p3 0.20392156862745098 0.7803921568627451 0.34901960784313724)",
+   "--app-gray": "color(display-p3 0.4549019607843137 0.4549019607843137 0.5176470588235295)",
+   "--app-blue": "color(display-p3 0.00392156862745098 0.5529411764705883 1)",
+   "--app-pink": "color(display-p3 0.9764705882352941 0.4 0.6745098039215687)",
+   "--graphic-green": "color(display-p3 0.26666666666666666 0.7764705882352941 0.4980392156862745)",
+   "--graphic-blue": "color(display-p3 0.49019607843137253 0.7686274509803922 1)",
+   "--graphic-blue-alt": "color(display-p3 0.30196078431372547 0.6862745098039216 1)",
+   "--graphic-blue-pale": "color(display-p3 0.5568627450980392 0.8 1)",
+   "--graphic-blue-pale-alt": "color(display-p3 0.42745098039215684 0.7411764705882353 1)",
+   "--graphic-purple": "color(display-p3 0.37254901960784315 0.36470588235294116 0.9058823529411765)",
+   "--graphic-yellow": "color(display-p3 1 0.8117647058823529 0.4823529411764706)",
+   "--graphic-gold": "color(display-p3 0.9607843137254902 0.7058823529411765 0.25882352941176473)",
+   "--graphic-gold-alt": "color(display-p3 1 0.6509803921568628 0.12549019607843137)",
+   "--graphic-yellow-pale": "color(display-p3 0.9647058823529412 0.9568627450980393 0.9372549019607843)",
+   "--graphic-black": "color(display-p3 0.20392156862745098 0.20392156862745098 0.2)",
+   "--graphic-gray": "color(display-p3 0.8862745098039215 0.8392156862745098 0.7725490196078432)",
+   "--graphic-stone": "color(display-p3 0.9490196078431372 0.9215686274509803 0.8784313725490196)",
+   "--graphic-orange": "color(display-p3 1 0.3254901960784314 0.06274509803921569)",
+   "--graphic-outline": "color(display-p3 0.6980392156862745 0.6549019607843137 0.6039215686274509)",
+   "--pocket": "color(display-p3 0.3215686274509804 0.796078431372549 0.34509803921568627)",
+   "--heading": "color(display-p3 0.20392156862745098 0.20392156862745098 0.2)",
+   "--body": "color(display-p3 0.28627450980392155 0.26666666666666666 0.25098039215686274)",
+   "--body-muted": "color(display-p3 0.5176470588235295 0.5098039215686274 0.5058823529411764)",
+   "--gray": "color(display-p3 0.4549019607843137 0.4549019607843137 0.5176470588235295)",
+   "--gray-light": "color(display-p3 0.9490196078431372 0.9411764705882353 0.9294117647058824)",
+   "--beige": "color(display-p3 0.984313725490196 0.9803921568627451 0.9764705882352941)",
+   "--beige-dark": "color(display-p3 0.9176470588235294 0.9176470588235294 0.9176470588235294)",
+   "--focus": "color(display-p3 0.5176470588235295 0.5098039215686274 0.5058823529411764)",
+   "--white": "color(display-p3 1 1 1)",
+   "--blue": "color(display-p3 0.21568627450980393 0.5176470588235295 0.9568627450980393)",
+   "--blue-light": "color(display-p3 0.9333333333333333 0.984313725490196 0.9921568627450981)",
+   "--green": "color(display-p3 0.26666666666666666 0.7764705882352941 0.4980392156862745)",
+   "--yellow": "color(display-p3 1 0.7450980392156863 0.2980392156862745)",
+   "--gold": "color(display-p3 0.792156862745098 0.5725490196078431 0.18823529411764706)",
+   "--orange": "color(display-p3 1 0.3254901960784314 0.06274509803921569)",
+   "--orange-dark": "color(display-p3 1 0.16862745098039217 0)",
+   "--red": "color(display-p3 0.9372549019607843 0.26666666666666666 0.26666666666666666)",
+   "--purple": "color(display-p3 0.5843137254901961 0.3254901960784314 0.9764705882352941)",
+   "--twitter-blue": "color(display-p3 0.20392156862745098 0.20392156862745098 0.2)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Your favorite crypto wallet.",
+     "family": "Family, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+     "weight": "500",
+     "size": "68px",
+     "lineHeight": "74.8px",
+     "letterSpacing": "-1.36px",
+     "transform": "none",
+     "color": null,
+     "maxWidth": "1024px"
+    },
+    "h2": null,
+    "h3": null,
+    "body": {
+     "sample": "Connecting a wallet, made simple.",
+     "family": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+     "weight": "400",
+     "size": "14px",
+     "lineHeight": "20px",
+     "letterSpacing": "-0.09px",
+     "transform": "none",
+     "color": "#848281",
+     "maxWidth": "215px"
+    },
+    "link": {
+     "sample": "Developers",
+     "family": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+     "weight": "500",
+     "size": "15px",
+     "lineHeight": "10px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#282624",
+     "maxWidth": "117px"
+    },
+    "button": {
+     "sample": "Log In",
+     "family": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#474645",
+     "maxWidth": "71px"
+    },
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Inter 400",
+     8662
+    ],
+    [
+     "Inter 500",
+     896
+    ],
+    [
+     "Inter 600",
+     561
+    ],
+    [
+     "Family 500",
+     375
+    ],
+    [
+     "LFE Sans 500",
+     264
+    ],
+    [
+     "LFE Sans 600",
+     69
+    ],
+    [
+     "LFE Sans 400",
+     36
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "17px",
+     6819
+    ],
+    [
+     "19px",
+     1619
+    ],
+    [
+     "15px",
+     1166
+    ],
+    [
+     "14px",
+     563
+    ],
+    [
+     "44px",
+     347
+    ],
+    [
+     "13px",
+     166
+    ],
+    [
+     "23px",
+     87
+    ],
+    [
+     "68px",
+     28
+    ],
+    [
+     "16px",
+     27
+    ],
+    [
+     "20px",
+     24
+    ],
+    [
+     "12px",
+     17
+    ]
+   ],
+   "loadedFaces": [
+    "Family 500 normal",
+    "LFE Sans 400 normal",
+    "LFE Sans 600 normal",
+    "Inter 400 normal",
+    "Inter 500 normal",
+    "Inter 600 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Family",
+     "weight": "400",
+     "src": "/fonts/Family-Regular.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Family",
+     "weight": "500",
+     "src": "/fonts/Family-Medium.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Family",
+     "weight": "600",
+     "src": "/fonts/Family-SemiBold.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "LFE Sans",
+     "weight": "400",
+     "src": "/fonts/LFESans-Regular.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "LFE Sans",
+     "weight": "400",
+     "src": "/fonts/LFESans-Medium.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "LFE Sans",
+     "weight": "600",
+     "src": "/fonts/LFESans-SemiBold.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "LFE Sans",
+     "weight": "700",
+     "src": "/fonts/LFESans-Bold.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "200",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "300",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "600",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZs.woff",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "200 700",
+     "src": "https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2",
+     "sheet": "inline"
+    }
+   ],
+   "fontHosts": [
+    "https://fonts.googleapis.com/",
+    "https://fonts.gstatic.com/",
+    "https://fonts.gstatic.com/"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "10px",
+     30
+    ],
+    [
+     "40px",
+     30
+    ],
+    [
+     "72px",
+     27
+    ],
+    [
+     "12px",
+     25
+    ],
+    [
+     "6px",
+     10
+    ],
+    [
+     "7.5%",
+     9
+    ]
+   ],
+   "shadows": [
+    [
+     "color(display-p3 0.94902 0.941176 0.929412) 0px 0px 0px 1px inset",
+     30
+    ],
+    [
+     "color(display-p3 0.94902 0.941176 0.929412) 0px 0px 0px 0px inset",
+     3
+    ],
+    [
+     "rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+     2
+    ],
+    [
+     "rgba(0, 0, 0, 0.15) 0px 0px 24px 0px",
+     1
+    ],
+    [
+     "rgba(0, 0, 0, 0.04) 0px 1px 6px 0px, rgba(0, 0, 0, 0.05) 0px 0px 24px 0px",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "8px",
+     117
+    ],
+    [
+     "10px",
+     81
+    ],
+    [
+     "12px",
+     73
+    ],
+    [
+     "32px",
+     70
+    ],
+    [
+     "11px",
+     65
+    ],
+    [
+     "24px",
+     50
+    ],
+    [
+     "6px",
+     31
+    ],
+    [
+     "16px",
+     27
+    ],
+    [
+     "15px",
+     22
+    ],
+    [
+     "4px",
+     18
+    ],
+    [
+     "20px",
+     17
+    ],
+    [
+     "3px",
+     16
+    ],
+    [
+     "7px",
+     14
+    ],
+    [
+     "48px",
+     13
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1024px",
+     37
+    ],
+    [
+     "1072px",
+     22
+    ],
+    [
+     "916px",
+     2
+    ],
+    [
+     "620px",
+     2
+    ],
+    [
+     "658px",
+     1
+    ]
+   ],
+   "grids": [
+    "3 cols, gap 34px",
+    "3 cols, gap 32px",
+    "2 cols, gap 80px",
+    "2 cols, gap 92px",
+    "2 cols, gap 20px",
+    "1 cols, gap 48px"
+   ],
+   "sections": [
+    {
+     "tag": "div",
+     "h": 1356,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 708,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.SectionFeatures__Section",
+     "h": 778,
+     "padY": "104px 104px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 694,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 708,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 708,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 730,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 744,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.InnerContainer__Containe",
+     "h": 796,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.2s",
+     192
+    ],
+    [
+     "0.1s",
+     92
+    ],
+    [
+     "1s",
+     56
+    ],
+    [
+     "0.22s",
+     42
+    ],
+    [
+     "0.4s",
+     6
+    ],
+    [
+     "0.14s",
+     3
+    ],
+    [
+     "0.18s",
+     2
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     131
+    ],
+    [
+     "ease-out",
+     120
+    ],
+    [
+     "cubic-bezier(0.19, 1, 0.22, 1)",
+     98
+    ],
+    [
+     "ease-in-out",
+     44
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "all",
+     120
+    ],
+    [
+     "opacity",
+     113
+    ],
+    [
+     "transform",
+     103
+    ],
+    [
+     "background",
+     36
+    ],
+    [
+     "box-shadow",
+     33
+    ],
+    [
+     "fill",
+     14
+    ],
+    [
+     "color",
+     6
+    ],
+    [
+     "background-color",
+     4
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "hdKGda 120s linear",
+     2
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "hr",
+     "steps": "0%{background-position: 0px 0px;} 100%{background-position: 100% 0px;}"
+    },
+    {
+     "name": "hr",
+     "steps": "0%{background-position: 0px 0px;} 100%{background-position: 100% 0px;}"
+    },
+    {
+     "name": "dLwxQl",
+     "steps": "0%{background-position: 100% 0px;} 100%{background-position: -100% 0px;}"
+    },
+    {
+     "name": "dLwxQl",
+     "steps": "0%{background-position: 100% 0px;} 100%{background-position: -100% 0px;}"
+    },
+    {
+     "name": "hBaPda",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(-360deg);}"
+    },
+    {
+     "name": "hBaPda",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(-360deg);}"
+    },
+    {
+     "name": "WxNdC",
+     "steps": "0%{transform: translateY(0%);} 50%{transform: translateY(100%);} 51%{transform: translateY(-100%);} 100%{transform: translateY(0%);}"
+    },
+    {
+     "name": "WxNdC",
+     "steps": "0%{transform: translateY(0%);} 50%{transform: translateY(100%);} 51%{transform: translateY(-100%);} 100%{transform: translateY(0%);}"
+    },
+    {
+     "name": "fEWCgj",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "fEWCgj",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "hdKGda",
+     "steps": "0%{transform: translateX(0%);} 100%{transform: translateX(-50%);}"
+    },
+    {
+     "name": "hdKGda",
+     "steps": "0%{transform: translateX(0%);} 100%{transform: translateX(-50%);}"
+    }
+   ],
+   "hoverRules": [
+    ":hover::-webkit-scrollbar-thumb { background: rgba(0, 0, 0, 0.15); }",
+    "::-webkit-scrollbar-thumb:hover { background: rgba(0, 0, 0, 0.25); }",
+    ".fRKalt li a:hover svg { color: rgba(34, 34, 34, 0.8); }",
+    ".WTJeF a:hover { color: rgba(34, 34, 34, 0.8) !important; }",
+    ".dMZvyF nav > ul > li > ul > li a:hover { color: rgba(34, 34, 34, 0.8); }",
+    ".hAxgce a:hover { transition-duration: 200ms; }",
+    ".hAxgce a:hover::after { opacity: 0.3; }",
+    ".idDTlz a:hover { transition-duration: 200ms; }",
+    ".idDTlz a:hover::after { opacity: 0.3; }",
+    ".gWkJEG a:hover { transition-duration: 200ms; }",
+    ".gWkJEG a:hover::after { opacity: 0.3; }",
+    ".fEPmuB a:hover { transition-duration: 200ms; }",
+    ".fEPmuB a:hover::after { opacity: 0.3; }",
+    ".gPoOIL a:hover { transition-duration: 200ms; }",
+    ".gPoOIL a:hover::after { opacity: 0.3; }",
+    ".hmrSHZ a:hover { transition-duration: 200ms; }",
+    ".hmrSHZ a:hover::after { opacity: 0.3; }",
+    ".dwgfHL a:hover { transition-duration: 200ms; }",
+    ".dwgfHL a:hover::after { opacity: 0.3; }",
+    ".jABlnH a:hover { transition-duration: 200ms; }",
+    ".jABlnH a:hover::after { opacity: 0.3; }",
+    ".deiBcl a:hover { transition-duration: 200ms; }",
+    ".deiBcl a:hover::after { opacity: 0.3; }",
+    ".eMYCUu a:hover { transition-duration: 200ms; }",
+    ".eMYCUu a:hover::after { opacity: 0.3; }",
+    ".cfflXR a:hover { transition-duration: 200ms; }",
+    ".cfflXR a:hover::after { opacity: 0.3; }",
+    ".eHgZom a:hover { transition-duration: 200ms; }",
+    ".eHgZom a:hover::after { opacity: 0.3; }",
+    ".jSGLSI a:hover { transition-duration: 200ms; }",
+    ".jSGLSI a:hover::after { opacity: 0.3; }",
+    ".cuLSUP a:hover { transition-duration: 200ms; }",
+    ".cuLSUP a:hover::after { opacity: 0.3; }",
+    ".hACioR:hover { background: rgb(234, 230, 221); }",
+    ".fnjIlG:hover { background-color: rgb(18, 18, 18); }",
+    ".clDwSL > li:hover > a, .clDwSL > li:hover > span { color: var(--heading); background: var(--beige); }",
+    ".clDwSL > li:hover > a svg, .clDwSL > li:hover > span svg { transform: rotate(-180deg); }",
+    ".clDwSL > li:hover .Nav__DropdownContainer-sc-141m4ur-3 { opacity: 1; transform: translateZ(1px); pointer-events: auto; }",
+    ".clDwSL > li:hover .Nav__DropdownContainer-sc-141m4ur-3 ul > li > a:hover { color: var(--heading); background: var(--beige); }",
+    ".ciJSrs:hover { transform: scale(1.02); }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://family.co/?ref=minimal.gallery",
+  "page": {
+   "screens": 12.6,
+   "sections": 13,
+   "avgSectionScreens": 0.93
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 1.51,
+   "headingPx": 68,
+   "heading": "Your favorite crypto wallet.",
+   "imageShare": 0.9,
+   "align": "center"
+  },
+  "nav": {
+   "position": "relative",
+   "links": 11,
+   "burgerOnDesktop": true,
+   "height": 94
+  },
+  "fixedOrSticky": [
+   "div 1280x95 @top",
+   "div.SectionDetails__Content-sc-1 498x99 @bottom"
+  ],
+  "outline": [
+   "0. full-bleed media · 1.51 screens · full-bleed · \"Your favorite crypto wallet.\"",
+   "1. heading + grid of 3 equal items · 0.79 screens · \"Send, receive, swap. All in one place.\"",
+   "2. heading + grid of 6 equal items · 0.86 screens · full-bleed",
+   "3. split text + media · 0.77 screens · \"The best way to experience NFTs.\"",
+   "4. split text + media · 0.79 screens · \"Watch the wallets you care about.\"",
+   "5. split text + media · 0.79 screens · \"Wallet activity you can understand.\"",
+   "6. split text + media · 0.81 screens · \"Relentless protection. Restful ease.\"",
+   "7. heading + grid of 5 equal items · 0.83 screens · \"Effortless onboarding. Masterful managem\"",
+   "8. text block · 0.88 screens · \"The latest from Family\"",
+   "9. split text + media · 2.19 screens · \"Details that matter.\"",
+   "10. marquee · 0.95 screens · full-bleed · \"Friends of Family\"",
+   "11. heading + grid of 3 equal items · 0.56 screens · \"Frequently Asked Questions\"",
+   "12. statement · 0.38 screens · full-bleed · \"Explore Family\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div",
+    "kind": "full-bleed media",
+    "repeat": 4,
+    "screens": 1.51,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 11,
+    "imageShare": 0.9,
+    "textChars": 785,
+    "align": "center",
+    "headingPx": 68,
+    "heading": "Your favorite crypto wallet."
+   },
+   {
+    "i": 1,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.79,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 6,
+    "imageShare": 0.79,
+    "textChars": 52,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Send, receive, swap. All in one place."
+   },
+   {
+    "i": 2,
+    "el": "section.SectionFeatures__Section-sc-",
+    "kind": "heading + grid of 6 equal items",
+    "repeat": 6,
+    "screens": 0.86,
+    "fullBleed": true,
+    "bg": "color(display-p3 0.984314 0.980392 0.976471)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1287,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 3,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "split text + media",
+    "repeat": 6,
+    "screens": 0.77,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.74,
+    "textChars": 264,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "The best way to experience NFTs."
+   },
+   {
+    "i": 4,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "split text + media",
+    "repeat": 3,
+    "screens": 0.79,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.72,
+    "textChars": 265,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Watch the wallets you care about."
+   },
+   {
+    "i": 5,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "split text + media",
+    "repeat": 3,
+    "screens": 0.79,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.72,
+    "textChars": 289,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Wallet activity you can understand."
+   },
+   {
+    "i": 6,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "split text + media",
+    "repeat": 5,
+    "screens": 0.81,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.22,
+    "textChars": 259,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Relentless protection. Restful ease."
+   },
+   {
+    "i": 7,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "heading + grid of 5 equal items",
+    "repeat": 5,
+    "screens": 0.83,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 6,
+    "imageShare": 0.76,
+    "textChars": 81,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Effortless onboarding. Masterful managem"
+   },
+   {
+    "i": 8,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.88,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.3,
+    "textChars": 807,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "The latest from Family"
+   },
+   {
+    "i": 9,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "split text + media",
+    "repeat": 4,
+    "screens": 2.19,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 7,
+    "imageShare": 0.1,
+    "textChars": 1088,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Details that matter."
+   },
+   {
+    "i": 10,
+    "el": "section.Testimonials__Section-sc-1rc",
+    "kind": "marquee",
+    "repeat": 0,
+    "screens": 0.95,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 4307,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Friends of Family"
+   },
+   {
+    "i": 11,
+    "el": "div.InnerContainer__Container-sc",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.56,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 951,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Frequently Asked Questions"
+   },
+   {
+    "i": 12,
+    "el": "div",
+    "kind": "statement",
+    "repeat": 0,
+    "screens": 0.38,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.2,
+    "textChars": 123,
+    "align": "start",
+    "headingPx": 44,
+    "heading": "Explore Family"
+   }
+  ]
+ },
+ "url": "https://family.co/?ref=minimal.gallery"
+}

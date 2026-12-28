@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "transport-001",
+    "word": "public transport",
+    "partOfSpeech": "noun",
+    "translation": "общественный транспорт",
+    "transcription": "/ˌpʌblɪk ˈtrænspɔːt/",
+    "example": "Reliable public transport is the best way to reduce traffic.",
+    "exampleTranslation": "Надёжный общественный транспорт — лучший способ разгрузить дороги.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-002",
+    "word": "traffic jam",
+    "partOfSpeech": "noun",
+    "translation": "пробка",
+    "transcription": "/ˈtræfɪk dʒæm/",
+    "example": "We were stuck in a traffic jam for over an hour.",
+    "exampleTranslation": "Мы простояли в пробке больше часа.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-003",
+    "word": "traffic congestion",
+    "partOfSpeech": "noun",
+    "translation": "загруженность дорог",
+    "transcription": "/ˈtræfɪk kənˌdʒestʃən/",
+    "example": "Traffic congestion costs the city millions of pounds a year.",
+    "exampleTranslation": "Загруженность дорог обходится городу в миллионы фунтов в год.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-004",
+    "word": "congestion charge",
+    "partOfSpeech": "noun",
+    "translation": "плата за въезд в центр города",
+    "transcription": "/kənˈdʒestʃən tʃɑːdʒ/",
+    "example": "The congestion charge has cut the number of cars by a fifth.",
+    "exampleTranslation": "Плата за въезд в центр сократила число машин на пятую часть.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-005",
+    "word": "rush hour",
+    "partOfSpeech": "noun",
+    "translation": "час пик",
+    "transcription": "/ˈrʌʃ ˌaʊə/",
+    "example": "Trains run every three minutes during the morning rush hour.",
+    "exampleTranslation": "В утренний час пик поезда ходят каждые три минуты.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-006",
+    "word": "commuter",
+    "partOfSpeech": "noun",
+    "translation": "тот, кто ежедневно ездит на работу",
+    "transcription": "/kəˈmjuːtə/",
+    "example": "The average commuter spends an hour a day on the train.",
+    "exampleTranslation": "Среднестатистический пассажир по дороге на работу и обратно проводит в поезде час в день.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-007",
+    "word": "commute",
+    "partOfSpeech": "verb",
+    "translation": "ездить на работу и обратно",
+    "transcription": "/kəˈmjuːt/",
+    "example": "She commutes from Brighton to London four days a week.",
+    "exampleTranslation": "Четыре дня в неделю она ездит на работу из Брайтона в Лондон.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-008",
+    "word": "vehicle",
+    "partOfSpeech": "noun",
+    "translation": "транспортное средство",
+    "transcription": "/ˈviːəkl/",
+    "example": "Every vehicle over three years old must pass a safety test.",
+    "exampleTranslation": "Каждый автомобиль старше трёх лет должен проходить техосмотр.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-009",
+    "word": "electric vehicle",
+    "partOfSpeech": "noun",
+    "translation": "электромобиль",
+    "transcription": "/ɪˌlektrɪk ˈviːəkl/",
+    "example": "Charging an electric vehicle at home is cheaper than buying petrol.",
+    "exampleTranslation": "Заряжать электромобиль дома дешевле, чем покупать бензин.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-010",
+    "word": "charging point",
+    "partOfSpeech": "noun",
+    "translation": "зарядная станция",
+    "transcription": "/ˈtʃɑːdʒɪŋ pɔɪnt/",
+    "example": "There is no charging point within thirty miles of here.",
+    "exampleTranslation": "В радиусе тридцати миль отсюда нет ни одной зарядной станции.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-011",
+    "word": "cycle lane",
+    "partOfSpeech": "noun",
+    "translation": "велодорожка",
+    "transcription": "/ˈsaɪkl leɪn/",
+    "example": "The new cycle lane runs along the whole seafront.",
+    "exampleTranslation": "Новая велодорожка тянется вдоль всей набережной города.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-012",
+    "word": "cyclist",
+    "partOfSpeech": "noun",
+    "translation": "велосипедист",
+    "transcription": "/ˈsaɪklɪst/",
+    "example": "The driver opened the door and nearly hit a cyclist.",
+    "exampleTranslation": "Водитель открыл дверь и чуть не задел велосипедиста.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-013",
+    "word": "pedestrian",
+    "partOfSpeech": "noun",
+    "translation": "пешеход",
+    "transcription": "/pəˈdestriən/",
+    "example": "A pedestrian was injured while crossing the road at night.",
+    "exampleTranslation": "Ночью при переходе дороги пострадал пешеход.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-014",
+    "word": "pedestrian crossing",
+    "partOfSpeech": "noun",
+    "translation": "пешеходный переход",
+    "transcription": "/pəˌdestriən ˈkrɒsɪŋ/",
+    "example": "Drivers must stop at a pedestrian crossing when someone is waiting.",
+    "exampleTranslation": "Водители обязаны остановиться у пешеходного перехода, если кто-то ждёт.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-015",
+    "word": "pavement",
+    "partOfSpeech": "noun",
+    "translation": "тротуар",
+    "transcription": "/ˈpeɪvmənt/",
+    "example": "Cars parked on the pavement block the way for wheelchairs.",
+    "exampleTranslation": "Машины, стоящие на тротуаре, мешают проехать людям на колясках.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-016",
+    "word": "roundabout",
+    "partOfSpeech": "noun",
+    "translation": "круговой перекрёсток",
+    "transcription": "/ˈraʊndəbaʊt/",
+    "example": "Take the second exit at the next roundabout.",
+    "exampleTranslation": "На следующем круговом перекрёстке поверните на второй съезд.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-017",
+    "word": "junction",
+    "partOfSpeech": "noun",
+    "translation": "перекрёсток, развязка",
+    "transcription": "/ˈdʒʌŋkʃn/",
+    "example": "The accident happened at a busy junction near the airport.",
+    "exampleTranslation": "Авария произошла на оживлённом перекрёстке возле аэропорта.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-018",
+    "word": "motorway",
+    "partOfSpeech": "noun",
+    "translation": "автомагистраль",
+    "transcription": "/ˈməʊtəweɪ/",
+    "example": "The motorway was closed for six hours after the crash.",
+    "exampleTranslation": "После аварии автомагистраль перекрыли на шесть часов.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-019",
+    "word": "dual carriageway",
+    "partOfSpeech": "noun",
+    "translation": "дорога с разделительной полосой",
+    "transcription": "/ˌdjuːəl ˈkærɪdʒweɪ/",
+    "example": "A dual carriageway now links the port with the motorway.",
+    "exampleTranslation": "Теперь порт связывает с автомагистралью дорога с разделительной полосой.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-020",
+    "word": "bypass",
+    "partOfSpeech": "noun",
+    "translation": "объездная дорога",
+    "transcription": "/ˈbaɪpɑːs/",
+    "example": "The bypass has made the village much quieter and safer.",
+    "exampleTranslation": "Благодаря объездной дороге в деревне стало гораздо тише и безопаснее.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-021",
+    "word": "flyover",
+    "partOfSpeech": "noun",
+    "translation": "эстакада",
+    "transcription": "/ˈflaɪəʊvə/",
+    "example": "From the flyover you can see the whole industrial district.",
+    "exampleTranslation": "С эстакады виден весь промышленный район города.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-022",
+    "word": "toll road",
+    "partOfSpeech": "noun",
+    "translation": "платная дорога",
+    "transcription": "/ˈtəʊl rəʊd/",
+    "example": "The toll road is expensive but saves almost an hour.",
+    "exampleTranslation": "Платная дорога обходится дорого, но экономит почти час.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-023",
+    "word": "speed limit",
+    "partOfSpeech": "noun",
+    "translation": "ограничение скорости",
+    "transcription": "/ˈspiːd ˌlɪmɪt/",
+    "example": "The speed limit outside schools is twenty miles an hour.",
+    "exampleTranslation": "Возле школ действует ограничение скорости двадцать миль в час.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-024",
+    "word": "road safety",
+    "partOfSpeech": "noun",
+    "translation": "безопасность дорожного движения",
+    "transcription": "/ˌrəʊd ˈseɪfti/",
+    "example": "Police officers visit schools to teach children about road safety.",
+    "exampleTranslation": "Полицейские приходят в школы и рассказывают детям о безопасности на дорогах.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-025",
+    "word": "drink-driving",
+    "partOfSpeech": "noun",
+    "translation": "вождение в нетрезвом виде",
+    "transcription": "/ˌdrɪŋk ˈdraɪvɪŋ/",
+    "example": "He lost his licence for two years for drink-driving.",
+    "exampleTranslation": "За вождение в нетрезвом виде его лишили прав на два года.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-026",
+    "word": "driving licence",
+    "partOfSpeech": "noun",
+    "translation": "водительские права",
+    "transcription": "/ˈdraɪvɪŋ ˌlaɪsns/",
+    "example": "You can apply for a provisional driving licence at fifteen.",
+    "exampleTranslation": "Подать заявление на временные водительские права можно в пятнадцать лет.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-027",
+    "word": "overtake",
+    "partOfSpeech": "verb",
+    "translation": "обгонять",
+    "transcription": "/ˌəʊvəˈteɪk/",
+    "example": "Never overtake another car on a narrow bend.",
+    "exampleTranslation": "Никогда не обгоняйте другую машину на узком повороте.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-028",
+    "word": "collision",
+    "partOfSpeech": "noun",
+    "translation": "столкновение",
+    "transcription": "/kəˈlɪʒn/",
+    "example": "The collision between two lorries blocked the tunnel all day.",
+    "exampleTranslation": "Столкновение двух грузовиков на весь день перекрыло тоннель.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-029",
+    "word": "lorry",
+    "partOfSpeech": "noun",
+    "translation": "грузовик",
+    "transcription": "/ˈlɒri/",
+    "example": "A lorry carrying oranges overturned on the coast road.",
+    "exampleTranslation": "На прибрежной дороге перевернулся грузовик с апельсинами.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-030",
+    "word": "freight",
+    "partOfSpeech": "noun",
+    "translation": "грузовые перевозки, груз",
+    "transcription": "/freɪt/",
+    "example": "Moving freight by rail produces far less pollution than by road.",
+    "exampleTranslation": "Перевозка грузов по железной дороге гораздо меньше загрязняет среду, чем по автодороге.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-031",
+    "word": "rail network",
+    "partOfSpeech": "noun",
+    "translation": "железнодорожная сеть",
+    "transcription": "/ˈreɪl ˌnetwɜːk/",
+    "example": "The government has promised to modernise the rail network.",
+    "exampleTranslation": "Правительство пообещало модернизировать железнодорожную сеть всей страны.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-032",
+    "word": "high-speed rail",
+    "partOfSpeech": "noun",
+    "translation": "скоростная железная дорога",
+    "transcription": "/ˌhaɪ spiːd ˈreɪl/",
+    "example": "High-speed rail has replaced most flights between Madrid and Barcelona.",
+    "exampleTranslation": "Скоростная железная дорога заменила большинство рейсов между Мадридом и Барселоной.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-033",
+    "word": "underground",
+    "partOfSpeech": "noun",
+    "translation": "метро",
+    "transcription": "/ˈʌndəɡraʊnd/",
+    "example": "It is usually faster to take the underground than a taxi.",
+    "exampleTranslation": "Обычно на метро быстрее, чем на такси.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-034",
+    "word": "tram",
+    "partOfSpeech": "noun",
+    "translation": "трамвай",
+    "transcription": "/træm/",
+    "example": "The tram stops directly outside the main library.",
+    "exampleTranslation": "Трамвай останавливается прямо возле главной библиотеки города.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-035",
+    "word": "double-decker bus",
+    "partOfSpeech": "noun",
+    "translation": "двухэтажный автобус",
+    "transcription": "/ˌdʌbl ˌdekə ˈbʌs/",
+    "example": "Children always want to sit upstairs on a double-decker bus.",
+    "exampleTranslation": "В двухэтажном автобусе дети всегда хотят сидеть наверху.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-036",
+    "word": "bus lane",
+    "partOfSpeech": "noun",
+    "translation": "полоса для автобусов",
+    "transcription": "/ˈbʌs leɪn/",
+    "example": "You can be fined for driving in the bus lane.",
+    "exampleTranslation": "За езду по автобусной полосе могут оштрафовать.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-037",
+    "word": "fare",
+    "partOfSpeech": "noun",
+    "translation": "стоимость проезда",
+    "transcription": "/feə/",
+    "example": "The train fare is cheaper if you travel after nine.",
+    "exampleTranslation": "После девяти утра проезд на поезде дешевле.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-038",
+    "word": "season ticket",
+    "partOfSpeech": "noun",
+    "translation": "проездной, абонемент",
+    "transcription": "/ˈsiːzn ˌtɪkɪt/",
+    "example": "A season ticket saves regular passengers hundreds of pounds.",
+    "exampleTranslation": "Проездной экономит постоянным пассажирам сотни фунтов в год.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-039",
+    "word": "single ticket",
+    "partOfSpeech": "noun",
+    "translation": "билет в один конец",
+    "transcription": "/ˌsɪŋɡl ˈtɪkɪt/",
+    "example": "I would like a single ticket to York, please.",
+    "exampleTranslation": "Мне, пожалуйста, билет до Йорка в один конец.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-040",
+    "word": "return ticket",
+    "partOfSpeech": "noun",
+    "translation": "билет туда и обратно",
+    "transcription": "/rɪˌtɜːn ˈtɪkɪt/",
+    "example": "A return ticket costs only a pound more than a single.",
+    "exampleTranslation": "Билет туда и обратно всего на фунт дороже, чем в один конец.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-041",
+    "word": "timetable",
+    "partOfSpeech": "noun",
+    "translation": "расписание",
+    "transcription": "/ˈtaɪmteɪbl/",
+    "example": "According to the timetable, the last bus leaves at eleven.",
+    "exampleTranslation": "По расписанию последний автобус уходит в одиннадцать вечера.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-042",
+    "word": "delay",
+    "partOfSpeech": "noun",
+    "translation": "задержка",
+    "transcription": "/dɪˈleɪ/",
+    "example": "Heavy snow caused a delay of nearly four hours.",
+    "exampleTranslation": "Из-за сильного снегопада задержка составила почти четыре часа.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-043",
+    "word": "cancel",
+    "partOfSpeech": "verb",
+    "translation": "отменять",
+    "transcription": "/ˈkænsl/",
+    "example": "The airline had to cancel twenty flights because of fog.",
+    "exampleTranslation": "Из-за тумана авиакомпании пришлось отменить двадцать рейсов.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-044",
+    "word": "breakdown",
+    "partOfSpeech": "noun",
+    "translation": "поломка (машины)",
+    "transcription": "/ˈbreɪkdaʊn/",
+    "example": "A breakdown in the tunnel stopped traffic in both directions.",
+    "exampleTranslation": "Поломка машины в тоннеле остановила движение в обе стороны.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-045",
+    "word": "vehicle maintenance",
+    "partOfSpeech": "noun",
+    "translation": "техническое обслуживание транспорта",
+    "transcription": "/ˌviːəkl ˈmeɪntənəns/",
+    "example": "Regular vehicle maintenance keeps repair costs low for bus companies.",
+    "exampleTranslation": "Регулярное техобслуживание транспорта помогает автобусным компаниям меньше тратить на ремонт.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-046",
+    "word": "roadworks",
+    "partOfSpeech": "noun",
+    "translation": "дорожные работы",
+    "transcription": "/ˈrəʊdwɜːks/",
+    "example": "Roadworks on the bridge will continue until the end of June.",
+    "exampleTranslation": "Дорожные работы на мосту продлятся до конца июня.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-047",
+    "word": "pothole",
+    "partOfSpeech": "noun",
+    "translation": "выбоина",
+    "transcription": "/ˈpɒthəʊl/",
+    "example": "The cyclist fell after hitting a deep pothole.",
+    "exampleTranslation": "Велосипедист упал, угодив колесом в глубокую выбоину.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-048",
+    "word": "car park",
+    "partOfSpeech": "noun",
+    "translation": "парковка",
+    "transcription": "/ˈkɑː pɑːk/",
+    "example": "The car park behind the station is full by eight.",
+    "exampleTranslation": "Парковка за станцией заполняется уже к восьми утра.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-049",
+    "word": "park-and-ride",
+    "partOfSpeech": "noun",
+    "translation": "перехватывающая парковка",
+    "transcription": "/ˌpɑːk ən ˈraɪd/",
+    "example": "The park-and-ride scheme keeps visitors' cars out of the old town.",
+    "exampleTranslation": "Благодаря перехватывающим парковкам машины туристов не заезжают в старый город.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-050",
+    "word": "car-sharing",
+    "partOfSpeech": "noun",
+    "translation": "совместное использование автомобилей",
+    "transcription": "/ˈkɑː ˌʃeərɪŋ/",
+    "example": "Car-sharing is popular with people who drive only occasionally.",
+    "exampleTranslation": "Каршеринг популярен среди тех, кто садится за руль лишь изредка.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-051",
+    "word": "means of transport",
+    "partOfSpeech": "noun",
+    "translation": "вид транспорта",
+    "transcription": "/ˌmiːnz əv ˈtrænspɔːt/",
+    "example": "The bicycle is the cheapest means of transport in the city.",
+    "exampleTranslation": "Велосипед — самый дешёвый вид транспорта в городе.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-052",
+    "word": "private car",
+    "partOfSpeech": "noun",
+    "translation": "личный автомобиль",
+    "transcription": "/ˌpraɪvət ˈkɑː/",
+    "example": "In remote villages a private car is a necessity.",
+    "exampleTranslation": "В отдалённых деревнях личный автомобиль просто необходим.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-053",
+    "word": "fuel consumption",
+    "partOfSpeech": "noun",
+    "translation": "расход топлива",
+    "transcription": "/ˈfjuːəl kənˌsʌmpʃn/",
+    "example": "Driving more slowly can greatly reduce fuel consumption.",
+    "exampleTranslation": "Если ездить медленнее, расход топлива можно значительно снизить.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-054",
+    "word": "petrol station",
+    "partOfSpeech": "noun",
+    "translation": "заправка",
+    "transcription": "/ˈpetrəl ˌsteɪʃn/",
+    "example": "The nearest petrol station is on the other side of town.",
+    "exampleTranslation": "Ближайшая заправка находится на другом конце города.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-055",
+    "word": "diesel",
+    "partOfSpeech": "noun",
+    "translation": "дизельное топливо",
+    "transcription": "/ˈdiːzl/",
+    "example": "Most of the buses in the region still run on diesel.",
+    "exampleTranslation": "Большинство автобусов в регионе по-прежнему ездят на дизельном топливе.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-056",
+    "word": "hybrid car",
+    "partOfSpeech": "noun",
+    "translation": "гибридный автомобиль",
+    "transcription": "/ˌhaɪbrɪd ˈkɑː/",
+    "example": "A hybrid car switches to its battery at low speeds.",
+    "exampleTranslation": "На малой скорости гибридный автомобиль переключается на аккумулятор.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-057",
+    "word": "aviation",
+    "partOfSpeech": "noun",
+    "translation": "авиация",
+    "transcription": "/ˌeɪviˈeɪʃn/",
+    "example": "Aviation is responsible for a growing share of global emissions.",
+    "exampleTranslation": "На авиацию приходится всё большая доля мировых выбросов.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-058",
+    "word": "runway",
+    "partOfSpeech": "noun",
+    "translation": "взлётно-посадочная полоса",
+    "transcription": "/ˈrʌnweɪ/",
+    "example": "The plan for a third runway divided the local population.",
+    "exampleTranslation": "План строительства третьей взлётной полосы расколол местных жителей.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-059",
+    "word": "take off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "взлетать",
+    "transcription": "/teɪk ɒf/",
+    "example": "The plane could not take off because of ice on the wings.",
+    "exampleTranslation": "Самолёт не смог взлететь из-за льда на крыльях.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-060",
+    "word": "cargo ship",
+    "partOfSpeech": "noun",
+    "translation": "грузовое судно",
+    "transcription": "/ˈkɑːɡəʊ ʃɪp/",
+    "example": "A single cargo ship can carry twenty thousand containers.",
+    "exampleTranslation": "Одно грузовое судно может перевозить двадцать тысяч контейнеров.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-061",
+    "word": "ferry",
+    "partOfSpeech": "noun",
+    "translation": "паром",
+    "transcription": "/ˈferi/",
+    "example": "The ferry to the island runs only twice a day.",
+    "exampleTranslation": "Паром на остров ходит только два раза в день.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-062",
+    "word": "harbour",
+    "partOfSpeech": "noun",
+    "translation": "гавань",
+    "transcription": "/ˈhɑːbə/",
+    "example": "Fishing boats return to the harbour just after sunrise.",
+    "exampleTranslation": "Рыбацкие лодки возвращаются в гавань сразу после рассвета.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-063",
+    "word": "canal",
+    "partOfSpeech": "noun",
+    "translation": "канал (водный)",
+    "transcription": "/kəˈnæl/",
+    "example": "Coal was once transported to the city by canal.",
+    "exampleTranslation": "Когда-то уголь доставляли в город по каналу.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-064",
+    "word": "suspension bridge",
+    "partOfSpeech": "noun",
+    "translation": "подвесной мост",
+    "transcription": "/səˈspenʃn brɪdʒ/",
+    "example": "The suspension bridge is closed whenever the wind is too strong.",
+    "exampleTranslation": "Подвесной мост закрывают, когда ветер слишком сильный.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-065",
+    "word": "tunnel",
+    "partOfSpeech": "noun",
+    "translation": "тоннель",
+    "transcription": "/ˈtʌnl/",
+    "example": "The tunnel under the mountains took nine years to build.",
+    "exampleTranslation": "Тоннель под горами строили девять лет.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-066",
+    "word": "railway line",
+    "partOfSpeech": "noun",
+    "translation": "железнодорожная линия",
+    "transcription": "/ˈreɪlweɪ laɪn/",
+    "example": "The old railway line has become a popular walking route.",
+    "exampleTranslation": "Старая железнодорожная линия стала популярным пешеходным маршрутом.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-067",
+    "word": "platform",
+    "partOfSpeech": "noun",
+    "translation": "платформа",
+    "transcription": "/ˈplætfɔːm/",
+    "example": "The train to Oxford leaves from platform four in ten minutes.",
+    "exampleTranslation": "Поезд до Оксфорда отправляется с четвёртой платформы через десять минут.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-068",
+    "word": "passenger",
+    "partOfSpeech": "noun",
+    "translation": "пассажир",
+    "transcription": "/ˈpæsɪndʒə/",
+    "example": "Each passenger may bring one small bag on board.",
+    "exampleTranslation": "Каждый пассажир может взять на борт одну небольшую сумку.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-069",
+    "word": "get around",
+    "partOfSpeech": "phrasal verb",
+    "translation": "передвигаться (по городу)",
+    "transcription": "/ɡet əˈraʊnd/",
+    "example": "The easiest way to get around Amsterdam is by bike.",
+    "exampleTranslation": "По Амстердаму проще всего передвигаться на велосипеде.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-070",
+    "word": "get stuck",
+    "partOfSpeech": "phrase",
+    "translation": "застрять",
+    "transcription": "/ɡet stʌk/",
+    "example": "Leave before seven or you will get stuck in traffic.",
+    "exampleTranslation": "Выезжайте до семи, иначе застрянете в пробке.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-071",
+    "word": "pick up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "забрать, подвезти",
+    "transcription": "/pɪk ʌp/",
+    "example": "The coach will pick up passengers outside the hotel.",
+    "exampleTranslation": "Автобус заберёт пассажиров у входа в гостиницу.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-072",
+    "word": "drop off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "высадить, подбросить",
+    "transcription": "/drɒp ɒf/",
+    "example": "I can drop off your parcel on my way to work.",
+    "exampleTranslation": "Я могу завезти вашу посылку по дороге на работу.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-073",
+    "word": "give somebody a lift",
+    "partOfSpeech": "phrase",
+    "translation": "подвезти кого-либо",
+    "transcription": "/ɡɪv ˈsʌmbədi ə lɪft/",
+    "example": "It is dangerous to give somebody a lift if you do not know them.",
+    "exampleTranslation": "Опасно подвозить кого-то, если вы не знаете этого человека.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-074",
+    "word": "door-to-door",
+    "partOfSpeech": "adjective",
+    "translation": "от двери до двери",
+    "transcription": "/ˌdɔː tə ˈdɔː/",
+    "example": "The charity provides a door-to-door minibus service for older people.",
+    "exampleTranslation": "Благотворительная организация возит пожилых на микроавтобусе от двери до двери.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-075",
+    "word": "long-distance",
+    "partOfSpeech": "adjective",
+    "translation": "дальний, междугородний",
+    "transcription": "/ˌlɒŋ ˈdɪstəns/",
+    "example": "Long-distance coaches are cheaper than trains but much slower.",
+    "exampleTranslation": "Междугородние автобусы дешевле поездов, но гораздо медленнее.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-076",
+    "word": "accessible",
+    "partOfSpeech": "adjective",
+    "translation": "доступный",
+    "transcription": "/əkˈsesəbl/",
+    "example": "Only half of the stations are accessible to wheelchair users.",
+    "exampleTranslation": "Лишь половина станций доступна для людей на инвалидных колясках.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-077",
+    "word": "well-connected",
+    "partOfSpeech": "adjective",
+    "translation": "с хорошим транспортным сообщением",
+    "transcription": "/ˌwel kəˈnektɪd/",
+    "example": "The suburb is well-connected to the centre by train and bus.",
+    "exampleTranslation": "У пригорода хорошее сообщение с центром: ходят поезда и автобусы.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-078",
+    "word": "transport links",
+    "partOfSpeech": "noun",
+    "translation": "транспортное сообщение",
+    "transcription": "/ˈtrænspɔːt lɪŋks/",
+    "example": "Good transport links attract new businesses to the area.",
+    "exampleTranslation": "Хорошее транспортное сообщение привлекает в район новые компании.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-079",
+    "word": "reduce reliance on",
+    "partOfSpeech": "phrase",
+    "translation": "снизить зависимость от",
+    "transcription": "/rɪˈdjuːs rɪˈlaɪəns ɒn/",
+    "example": "Safe cycle paths would reduce reliance on cars for short journeys.",
+    "exampleTranslation": "Безопасные велодорожки снизили бы зависимость от машин в коротких поездках.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-080",
+    "word": "speed camera",
+    "partOfSpeech": "noun",
+    "translation": "камера контроля скорости",
+    "transcription": "/ˈspiːd ˌkæmrə/",
+    "example": "A speed camera was installed after three serious accidents.",
+    "exampleTranslation": "Камеру контроля скорости установили после трёх серьёзных аварий.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-081",
+    "word": "traffic lights",
+    "partOfSpeech": "noun",
+    "translation": "светофор",
+    "transcription": "/ˈtræfɪk laɪts/",
+    "example": "Turn left at the traffic lights and drive straight on.",
+    "exampleTranslation": "На светофоре поверните налево и поезжайте прямо.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-082",
+    "word": "traffic-free",
+    "partOfSpeech": "adjective",
+    "translation": "свободный от машин",
+    "transcription": "/ˌtræfɪk ˈfriː/",
+    "example": "The centre becomes traffic-free every Sunday from May to September.",
+    "exampleTranslation": "С мая по сентябрь по воскресеньям в центр не пускают машины.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-083",
+    "word": "one-way street",
+    "partOfSpeech": "noun",
+    "translation": "улица с односторонним движением",
+    "transcription": "/ˌwʌn weɪ ˈstriːt/",
+    "example": "He was stopped for driving the wrong way down a one-way street.",
+    "exampleTranslation": "Его остановили за езду против движения на односторонней улице.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-084",
+    "word": "diversion",
+    "partOfSpeech": "noun",
+    "translation": "объезд",
+    "transcription": "/daɪˈvɜːʃn/",
+    "example": "Follow the yellow signs for the diversion around the town centre.",
+    "exampleTranslation": "Чтобы объехать центр города, следуйте жёлтым указателям.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-085",
+    "word": "number plate",
+    "partOfSpeech": "noun",
+    "translation": "номерной знак",
+    "transcription": "/ˈnʌmbə pleɪt/",
+    "example": "A camera reads the number plate of every car that enters.",
+    "exampleTranslation": "Камера считывает номер каждой въезжающей машины.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-086",
+    "word": "seat belt",
+    "partOfSpeech": "noun",
+    "translation": "ремень безопасности",
+    "transcription": "/ˈsiːt belt/",
+    "example": "Wearing a seat belt halves the risk of death in a crash.",
+    "exampleTranslation": "Ремень безопасности вдвое снижает риск гибели при аварии.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-087",
+    "word": "air travel",
+    "partOfSpeech": "noun",
+    "translation": "воздушное сообщение, авиаперелёты",
+    "transcription": "/ˈeə ˌtrævl/",
+    "example": "Cheap air travel has opened up the world to ordinary families.",
+    "exampleTranslation": "Дешёвые авиаперелёты открыли мир обычным семьям.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-088",
+    "word": "budget airline",
+    "partOfSpeech": "noun",
+    "translation": "бюджетная авиакомпания",
+    "transcription": "/ˈbʌdʒɪt ˌeəlaɪn/",
+    "example": "The budget airline charges extra for every bag and drink.",
+    "exampleTranslation": "Бюджетная авиакомпания берёт доплату за каждую сумку и напиток.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-089",
+    "word": "road tax",
+    "partOfSpeech": "noun",
+    "translation": "дорожный налог",
+    "transcription": "/ˈrəʊd tæks/",
+    "example": "Owners of large cars pay a higher road tax.",
+    "exampleTranslation": "Владельцы больших машин платят более высокий дорожный налог.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-090",
+    "word": "government subsidy",
+    "partOfSpeech": "noun",
+    "translation": "государственная субсидия",
+    "transcription": "/ˌɡʌvənmənt ˈsʌbsədi/",
+    "example": "Without a government subsidy, the rural bus service would disappear.",
+    "exampleTranslation": "Без государственной субсидии сельские автобусы перестали бы ходить.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-091",
+    "word": "toll bridge",
+    "partOfSpeech": "noun",
+    "translation": "платный мост",
+    "transcription": "/ˈtəʊl brɪdʒ/",
+    "example": "Local residents cross the toll bridge free of charge.",
+    "exampleTranslation": "Местные жители пользуются платным мостом бесплатно.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-092",
+    "word": "logistics",
+    "partOfSpeech": "noun",
+    "translation": "логистика",
+    "transcription": "/ləˈdʒɪstɪks/",
+    "example": "Moving fresh fish across Europe requires careful logistics.",
+    "exampleTranslation": "Перевозка свежей рыбы по Европе требует продуманной логистики.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-093",
+    "word": "courier",
+    "partOfSpeech": "noun",
+    "translation": "курьер",
+    "transcription": "/ˈkʊriə/",
+    "example": "The courier left the package with a neighbour.",
+    "exampleTranslation": "Курьер оставил посылку у соседки с первого этажа.",
+    "level": "B2"
+  },
+  {
+    "id": "transport-094",
+    "word": "express train",
+    "partOfSpeech": "noun",
+    "translation": "скорый поезд",
+    "transcription": "/ɪkˌspres ˈtreɪn/",
+    "example": "The express train does not stop at smaller stations.",
+    "exampleTranslation": "Скорый поезд не останавливается на небольших станциях.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-095",
+    "word": "departure",
+    "partOfSpeech": "noun",
+    "translation": "отправление, вылет",
+    "transcription": "/dɪˈpɑːtʃə/",
+    "example": "Please arrive at the gate forty minutes before departure.",
+    "exampleTranslation": "Пожалуйста, подойдите к выходу за сорок минут до вылета.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-096",
+    "word": "arrival",
+    "partOfSpeech": "noun",
+    "translation": "прибытие",
+    "transcription": "/əˈraɪvl/",
+    "example": "On arrival, passengers must show their passports twice.",
+    "exampleTranslation": "По прибытии пассажиры должны дважды показать паспорта.",
+    "level": "B1"
+  },
+  {
+    "id": "transport-097",
+    "word": "mobility",
+    "partOfSpeech": "noun",
+    "translation": "мобильность, подвижность",
+    "transcription": "/məʊˈbɪləti/",
+    "example": "Free bus passes improve the mobility of older residents.",
+    "exampleTranslation": "Бесплатные проездные помогают пожилым жителям больше передвигаться.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-098",
+    "word": "road rage",
+    "partOfSpeech": "noun",
+    "translation": "агрессия на дороге",
+    "transcription": "/ˈrəʊd reɪdʒ/",
+    "example": "Two drivers were arrested after an incident of road rage.",
+    "exampleTranslation": "После ссоры на дороге арестовали двух водителей.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-099",
+    "word": "carpool",
+    "partOfSpeech": "verb",
+    "translation": "ездить вместе на одной машине",
+    "transcription": "/ˈkɑːpuːl/",
+    "example": "Four of us carpool to the office to save petrol.",
+    "exampleTranslation": "Мы вчетвером ездим в офис на одной машине, чтобы экономить бензин.",
+    "level": "C1"
+  },
+  {
+    "id": "transport-100",
+    "word": "gridlock",
+    "partOfSpeech": "noun",
+    "translation": "транспортный коллапс",
+    "transcription": "/ˈɡrɪdlɒk/",
+    "example": "One broken traffic light caused gridlock across the city centre.",
+    "exampleTranslation": "Один сломанный светофор вызвал транспортный коллапс во всём центре.",
+    "level": "C1"
+  }
+]

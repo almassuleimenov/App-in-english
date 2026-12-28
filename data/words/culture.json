@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "culture-001",
+    "word": "entertainment",
+    "partOfSpeech": "noun",
+    "translation": "развлечения",
+    "transcription": "/ˌentəˈteɪnmənt/",
+    "example": "The ship offers free entertainment every evening after dinner.",
+    "exampleTranslation": "На корабле каждый вечер после ужина проходят бесплатные развлекательные программы.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-002",
+    "word": "leisure time",
+    "partOfSpeech": "noun",
+    "translation": "свободное время",
+    "transcription": "/ˈleʒə taɪm/",
+    "example": "People today have more leisure time than their grandparents did.",
+    "exampleTranslation": "Сегодня у людей больше свободного времени, чем было у их бабушек и дедушек.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-003",
+    "word": "mass media",
+    "partOfSpeech": "noun",
+    "translation": "средства массовой информации",
+    "transcription": "/ˌmæs ˈmiːdiə/",
+    "example": "The mass media can shape the way voters see a politician.",
+    "exampleTranslation": "Средства массовой информации могут влиять на то, каким избиратели видят политика.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-004",
+    "word": "broadcast",
+    "partOfSpeech": "verb",
+    "translation": "транслировать",
+    "transcription": "/ˈbrɔːdkɑːst/",
+    "example": "The final will be broadcast live in more than sixty countries.",
+    "exampleTranslation": "Финал будут транслировать в прямом эфире более чем в шестидесяти странах.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-005",
+    "word": "newspaper article",
+    "partOfSpeech": "noun",
+    "translation": "газетная статья",
+    "transcription": "/ˈnjuːzpeɪpə ˌɑːtɪkl/",
+    "example": "A short newspaper article about the case led to an investigation.",
+    "exampleTranslation": "Короткая газетная статья об этом деле привела к расследованию.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-006",
+    "word": "headline",
+    "partOfSpeech": "noun",
+    "translation": "заголовок",
+    "transcription": "/ˈhedlaɪn/",
+    "example": "The headline was far more dramatic than the story itself.",
+    "exampleTranslation": "Заголовок оказался гораздо драматичнее самой статьи.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-007",
+    "word": "journalist",
+    "partOfSpeech": "noun",
+    "translation": "журналист",
+    "transcription": "/ˈdʒɜːnəlɪst/",
+    "example": "The journalist spent three months living with the fishermen.",
+    "exampleTranslation": "Журналист три месяца прожил вместе с рыбаками.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-008",
+    "word": "journalism",
+    "partOfSpeech": "noun",
+    "translation": "журналистика",
+    "transcription": "/ˈdʒɜːnəlɪzəm/",
+    "example": "Good journalism depends on checking every fact twice.",
+    "exampleTranslation": "Хорошая журналистика держится на двойной проверке каждого факта.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-009",
+    "word": "the press",
+    "partOfSpeech": "noun",
+    "translation": "пресса",
+    "transcription": "/ðə ˈpres/",
+    "example": "The actor refused to talk to the press about his marriage.",
+    "exampleTranslation": "Актёр отказался говорить с прессой о своём браке.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-010",
+    "word": "censorship",
+    "partOfSpeech": "noun",
+    "translation": "цензура",
+    "transcription": "/ˈsensəʃɪp/",
+    "example": "The novel was published abroad in order to avoid censorship.",
+    "exampleTranslation": "Чтобы избежать цензуры, роман опубликовали за границей.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-011",
+    "word": "biased",
+    "partOfSpeech": "adjective",
+    "translation": "предвзятый",
+    "transcription": "/ˈbaɪəst/",
+    "example": "Readers complained that the report was biased against the strikers.",
+    "exampleTranslation": "Читатели пожаловались, что репортаж был предвзят по отношению к бастующим.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-012",
+    "word": "fake news",
+    "partOfSpeech": "noun",
+    "translation": "фейковые новости",
+    "transcription": "/ˌfeɪk ˈnjuːz/",
+    "example": "Fake news often spreads faster than the truth.",
+    "exampleTranslation": "Фейковые новости часто распространяются быстрее, чем правдивая информация.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-013",
+    "word": "current affairs",
+    "partOfSpeech": "noun",
+    "translation": "текущие события в мире",
+    "transcription": "/ˌkʌrənt əˈfeəz/",
+    "example": "She listens to a programme about current affairs every morning.",
+    "exampleTranslation": "Каждое утро она слушает передачу о текущих событиях.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-014",
+    "word": "celebrity",
+    "partOfSpeech": "noun",
+    "translation": "знаменитость",
+    "transcription": "/səˈlebrəti/",
+    "example": "Being a celebrity means losing most of your private life.",
+    "exampleTranslation": "Быть знаменитостью — значит почти лишиться личной жизни.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-015",
+    "word": "fame",
+    "partOfSpeech": "noun",
+    "translation": "слава, известность",
+    "transcription": "/feɪm/",
+    "example": "Fame came to the painter only after his death.",
+    "exampleTranslation": "Слава пришла к художнику только после смерти.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-016",
+    "word": "documentary",
+    "partOfSpeech": "noun",
+    "translation": "документальный фильм",
+    "transcription": "/ˌdɒkjuˈmentri/",
+    "example": "The documentary follows a group of nurses during one winter.",
+    "exampleTranslation": "Документальный фильм рассказывает о группе медсестёр в течение одной зимы.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-017",
+    "word": "soap opera",
+    "partOfSpeech": "noun",
+    "translation": "мыльная опера",
+    "transcription": "/ˈsəʊp ˌɒprə/",
+    "example": "My aunt has watched the same soap opera since 1985.",
+    "exampleTranslation": "Моя тётя смотрит одну и ту же мыльную оперу с 1985 года.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-018",
+    "word": "reality show",
+    "partOfSpeech": "noun",
+    "translation": "реалити-шоу",
+    "transcription": "/riˈæləti ʃəʊ/",
+    "example": "The reality show made an ordinary baker famous overnight.",
+    "exampleTranslation": "Реалити-шоу в одночасье прославило обычного пекаря.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-019",
+    "word": "box office",
+    "partOfSpeech": "noun",
+    "translation": "кассовые сборы; билетная касса",
+    "transcription": "/ˈbɒks ˌɒfɪs/",
+    "example": "The film was a huge success at the box office.",
+    "exampleTranslation": "Фильм имел огромный успех в прокате и окупился.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-020",
+    "word": "plot",
+    "partOfSpeech": "noun",
+    "translation": "сюжет",
+    "transcription": "/plɒt/",
+    "example": "The plot was so complicated that I had to read it twice.",
+    "exampleTranslation": "Сюжет был таким запутанным, что мне пришлось перечитать книгу.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-021",
+    "word": "main character",
+    "partOfSpeech": "noun",
+    "translation": "главный герой",
+    "transcription": "/ˌmeɪn ˈkærəktə/",
+    "example": "The main character is a detective who hates violence.",
+    "exampleTranslation": "Главный герой — детектив, который ненавидит насилие в любом виде.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-022",
+    "word": "special effects",
+    "partOfSpeech": "noun",
+    "translation": "спецэффекты",
+    "transcription": "/ˌspeʃl ɪˈfekts/",
+    "example": "The special effects were impressive, but the acting was weak.",
+    "exampleTranslation": "Спецэффекты впечатляли, но актёры играли слабо.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-023",
+    "word": "soundtrack",
+    "partOfSpeech": "noun",
+    "translation": "саундтрек",
+    "transcription": "/ˈsaʊndtræk/",
+    "example": "The soundtrack was recorded by a small orchestra in Prague.",
+    "exampleTranslation": "Саундтрек записал небольшой оркестр в Праге.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-024",
+    "word": "subtitles",
+    "partOfSpeech": "noun",
+    "translation": "субтитры",
+    "transcription": "/ˈsʌbtaɪtlz/",
+    "example": "Watching films with subtitles is a pleasant way to learn a language.",
+    "exampleTranslation": "Смотреть фильмы с субтитрами — приятный способ учить язык.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-025",
+    "word": "audience",
+    "partOfSpeech": "noun",
+    "translation": "зрители, аудитория",
+    "transcription": "/ˈɔːdiəns/",
+    "example": "The audience stood and clapped for almost ten minutes.",
+    "exampleTranslation": "Зрители стоя аплодировали почти десять минут.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-026",
+    "word": "performance",
+    "partOfSpeech": "noun",
+    "translation": "выступление, спектакль",
+    "transcription": "/pəˈfɔːməns/",
+    "example": "The evening performance starts at half past seven.",
+    "exampleTranslation": "Вечерний спектакль начинается ровно в половине восьмого.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-027",
+    "word": "live music",
+    "partOfSpeech": "noun",
+    "translation": "живая музыка",
+    "transcription": "/ˌlaɪv ˈmjuːzɪk/",
+    "example": "The pub has live music every Friday and Saturday.",
+    "exampleTranslation": "В этом пабе по пятницам и субботам играет живая музыка.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-028",
+    "word": "art gallery",
+    "partOfSpeech": "noun",
+    "translation": "художественная галерея",
+    "transcription": "/ˈɑːt ˌɡæləri/",
+    "example": "Entry to the art gallery is free on the first Sunday.",
+    "exampleTranslation": "В первое воскресенье месяца вход в художественную галерею бесплатный.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-029",
+    "word": "exhibition",
+    "partOfSpeech": "noun",
+    "translation": "выставка",
+    "transcription": "/ˌeksɪˈbɪʃn/",
+    "example": "The exhibition brings together sixty portraits from private collections.",
+    "exampleTranslation": "На выставке собраны шестьдесят портретов из частных коллекций.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-030",
+    "word": "exhibit",
+    "partOfSpeech": "noun",
+    "translation": "экспонат",
+    "transcription": "/ɪɡˈzɪbɪt/",
+    "example": "The most popular exhibit is a ship made entirely of glass.",
+    "exampleTranslation": "Самый популярный экспонат — корабль, целиком сделанный из стекла.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-031",
+    "word": "sculpture",
+    "partOfSpeech": "noun",
+    "translation": "скульптура",
+    "transcription": "/ˈskʌlptʃə/",
+    "example": "The bronze sculpture in the park weighs two tonnes.",
+    "exampleTranslation": "Бронзовая скульптура в парке весит две тонны.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-032",
+    "word": "masterpiece",
+    "partOfSpeech": "noun",
+    "translation": "шедевр",
+    "transcription": "/ˈmɑːstəpiːs/",
+    "example": "Critics called the unfinished novel a masterpiece of modern literature.",
+    "exampleTranslation": "Критики назвали этот незаконченный роман шедевром современной литературы.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-033",
+    "word": "contemporary art",
+    "partOfSpeech": "noun",
+    "translation": "современное искусство",
+    "transcription": "/kənˌtemprəri ˈɑːt/",
+    "example": "Many visitors find contemporary art hard to understand.",
+    "exampleTranslation": "Многим посетителям трудно понять современное искусство без пояснений.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-034",
+    "word": "fine arts",
+    "partOfSpeech": "noun",
+    "translation": "изобразительные искусства",
+    "transcription": "/ˌfaɪn ˈɑːts/",
+    "example": "She studied fine arts before she became an architect.",
+    "exampleTranslation": "До того как стать архитектором, она изучала изобразительное искусство.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-035",
+    "word": "performing arts",
+    "partOfSpeech": "noun",
+    "translation": "исполнительские искусства",
+    "transcription": "/pəˌfɔːmɪŋ ˈɑːts/",
+    "example": "The city spends generously on theatre and other performing arts.",
+    "exampleTranslation": "Город щедро тратит деньги на театр и другие исполнительские искусства.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-036",
+    "word": "cultural heritage",
+    "partOfSpeech": "noun",
+    "translation": "культурное наследие",
+    "transcription": "/ˌkʌltʃərəl ˈherɪtɪdʒ/",
+    "example": "Old songs are part of our cultural heritage and must be recorded.",
+    "exampleTranslation": "Старые песни — часть нашего культурного наследия, их нужно записывать.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-037",
+    "word": "tradition",
+    "partOfSpeech": "noun",
+    "translation": "традиция",
+    "transcription": "/trəˈdɪʃn/",
+    "example": "The tradition of lighting candles goes back hundreds of years.",
+    "exampleTranslation": "Традиции зажигать свечи уже много сотен лет.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-038",
+    "word": "custom",
+    "partOfSpeech": "noun",
+    "translation": "обычай",
+    "transcription": "/ˈkʌstəm/",
+    "example": "It is a local custom to take off your shoes indoors.",
+    "exampleTranslation": "По местному обычаю в доме снимают обувь.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-039",
+    "word": "folklore",
+    "partOfSpeech": "noun",
+    "translation": "фольклор",
+    "transcription": "/ˈfəʊklɔː/",
+    "example": "In Scottish folklore, some lakes are home to monsters.",
+    "exampleTranslation": "В шотландском фольклоре в некоторых озёрах живут чудовища.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-040",
+    "word": "ritual",
+    "partOfSpeech": "noun",
+    "translation": "ритуал",
+    "transcription": "/ˈrɪtʃuəl/",
+    "example": "Afternoon tea is still a daily ritual in her house.",
+    "exampleTranslation": "Послеобеденный чай в её доме до сих пор ежедневный ритуал.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-041",
+    "word": "carnival",
+    "partOfSpeech": "noun",
+    "translation": "карнавал",
+    "transcription": "/ˈkɑːnɪvl/",
+    "example": "The carnival fills the narrow streets with dancers and drums.",
+    "exampleTranslation": "Карнавал заполняет узкие улицы танцорами и барабанами.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-042",
+    "word": "literature",
+    "partOfSpeech": "noun",
+    "translation": "литература",
+    "transcription": "/ˈlɪtrətʃə/",
+    "example": "He teaches Russian literature at a university in Edinburgh.",
+    "exampleTranslation": "Он преподаёт русскую литературу в университете Эдинбурга.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-043",
+    "word": "fiction",
+    "partOfSpeech": "noun",
+    "translation": "художественная литература",
+    "transcription": "/ˈfɪkʃn/",
+    "example": "Reading fiction can make people more sensitive to others.",
+    "exampleTranslation": "Чтение художественной литературы делает людей более чуткими к окружающим.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-044",
+    "word": "biography",
+    "partOfSpeech": "noun",
+    "translation": "биография",
+    "transcription": "/baɪˈɒɡrəfi/",
+    "example": "I am reading a biography of the scientist who discovered radium.",
+    "exampleTranslation": "Я читаю биографию учёной, которая открыла радий.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-045",
+    "word": "bestseller",
+    "partOfSpeech": "noun",
+    "translation": "бестселлер",
+    "transcription": "/ˌbestˈselə/",
+    "example": "Her first book became a bestseller in twelve languages.",
+    "exampleTranslation": "Её первая книга стала бестселлером на двенадцати языках.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-046",
+    "word": "publish",
+    "partOfSpeech": "verb",
+    "translation": "публиковать",
+    "transcription": "/ˈpʌblɪʃ/",
+    "example": "A small company agreed to publish her poems.",
+    "exampleTranslation": "Небольшое издательство согласилось напечатать её стихи после долгих переговоров.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-047",
+    "word": "audiobook",
+    "partOfSpeech": "noun",
+    "translation": "аудиокнига",
+    "transcription": "/ˈɔːdiəʊbʊk/",
+    "example": "I listen to an audiobook while I cook dinner.",
+    "exampleTranslation": "Пока я готовлю ужин, я слушаю аудиокнигу.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-048",
+    "word": "podcast",
+    "partOfSpeech": "noun",
+    "translation": "подкаст",
+    "transcription": "/ˈpɒdkɑːst/",
+    "example": "The podcast explains one historical event in every episode.",
+    "exampleTranslation": "В каждом выпуске подкаста рассказывают об одном историческом событии.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-049",
+    "word": "streaming service",
+    "partOfSpeech": "noun",
+    "translation": "стриминговый сервис",
+    "transcription": "/ˈstriːmɪŋ ˌsɜːvɪs/",
+    "example": "The streaming service recommends films based on what you have watched.",
+    "exampleTranslation": "Стриминговый сервис советует фильмы на основе того, что вы уже смотрели.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-050",
+    "word": "video games",
+    "partOfSpeech": "noun",
+    "translation": "видеоигры",
+    "transcription": "/ˈvɪdiəʊ ɡeɪmz/",
+    "example": "Some video games improve memory and reaction speed.",
+    "exampleTranslation": "Некоторые видеоигры улучшают память и скорость реакции игроков.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-051",
+    "word": "board game",
+    "partOfSpeech": "noun",
+    "translation": "настольная игра",
+    "transcription": "/ˈbɔːd ɡeɪm/",
+    "example": "A good board game can entertain three generations at once.",
+    "exampleTranslation": "Хорошая настольная игра может увлечь сразу три поколения.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-052",
+    "word": "nightlife",
+    "partOfSpeech": "noun",
+    "translation": "ночная жизнь",
+    "transcription": "/ˈnaɪtlaɪf/",
+    "example": "Berlin is famous for its music and nightlife.",
+    "exampleTranslation": "Берлин славится своей музыкой и насыщенной ночной жизнью.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-053",
+    "word": "outdoor activities",
+    "partOfSpeech": "noun",
+    "translation": "занятия на свежем воздухе",
+    "transcription": "/ˌaʊtdɔːr ækˈtɪvətiz/",
+    "example": "The camp offers outdoor activities such as sailing and climbing.",
+    "exampleTranslation": "В лагере предлагают занятия на свежем воздухе, например парусный спорт и скалолазание.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-054",
+    "word": "spectator",
+    "partOfSpeech": "noun",
+    "translation": "зритель (на матче)",
+    "transcription": "/spekˈteɪtə/",
+    "example": "One spectator ran onto the pitch during the match.",
+    "exampleTranslation": "Во время матча один зритель выбежал на поле.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-055",
+    "word": "sporting event",
+    "partOfSpeech": "noun",
+    "translation": "спортивное мероприятие",
+    "transcription": "/ˈspɔːtɪŋ ɪˌvent/",
+    "example": "A major sporting event can fill every hotel in the city.",
+    "exampleTranslation": "Крупное спортивное мероприятие может заполнить все гостиницы города.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-056",
+    "word": "eat out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "есть вне дома",
+    "transcription": "/iːt aʊt/",
+    "example": "We usually eat out once a month to celebrate payday.",
+    "exampleTranslation": "Раз в месяц, в день зарплаты, мы обычно ужинаем в ресторане.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-057",
+    "word": "popular culture",
+    "partOfSpeech": "noun",
+    "translation": "массовая культура",
+    "transcription": "/ˌpɒpjələ ˈkʌltʃə/",
+    "example": "Superheroes have dominated popular culture for the past two decades.",
+    "exampleTranslation": "Последние два десятилетия в массовой культуре господствуют супергерои.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-058",
+    "word": "highbrow",
+    "partOfSpeech": "adjective",
+    "translation": "интеллектуальный, «высоколобый»",
+    "transcription": "/ˈhaɪbraʊ/",
+    "example": "The channel mixes highbrow drama with cheap game shows.",
+    "exampleTranslation": "Канал сочетает серьёзные драмы с дешёвыми телеиграми.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-059",
+    "word": "mainstream",
+    "partOfSpeech": "adjective",
+    "translation": "массовый, общепринятый",
+    "transcription": "/ˈmeɪnstriːm/",
+    "example": "Her music was too strange for mainstream radio.",
+    "exampleTranslation": "Её музыка была слишком странной для популярных радиостанций.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-060",
+    "word": "underrated",
+    "partOfSpeech": "adjective",
+    "translation": "недооценённый",
+    "transcription": "/ˌʌndəˈreɪtɪd/",
+    "example": "He is one of the most underrated actors of his generation.",
+    "exampleTranslation": "Он один из самых недооценённых актёров своего поколения.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-061",
+    "word": "thought-provoking",
+    "partOfSpeech": "adjective",
+    "translation": "заставляющий задуматься",
+    "transcription": "/ˈθɔːt prəˌvəʊkɪŋ/",
+    "example": "The play is short, funny and surprisingly thought-provoking.",
+    "exampleTranslation": "Пьеса короткая, смешная и на удивление глубокая.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-062",
+    "word": "gripping",
+    "partOfSpeech": "adjective",
+    "translation": "захватывающий",
+    "transcription": "/ˈɡrɪpɪŋ/",
+    "example": "It was such a gripping story that I missed my stop.",
+    "exampleTranslation": "История была такой захватывающей, что я проехала свою остановку.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-063",
+    "word": "moving",
+    "partOfSpeech": "adjective",
+    "translation": "трогательный",
+    "transcription": "/ˈmuːvɪŋ/",
+    "example": "The final scene is so moving that people often cry.",
+    "exampleTranslation": "Финальная сцена такая трогательная, что люди часто плачут.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-064",
+    "word": "dull",
+    "partOfSpeech": "adjective",
+    "translation": "скучный",
+    "transcription": "/dʌl/",
+    "example": "The first half of the film was dull and far too long.",
+    "exampleTranslation": "Первая половина фильма была скучной и слишком затянутой.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-065",
+    "word": "rave reviews",
+    "partOfSpeech": "noun",
+    "translation": "восторженные отзывы",
+    "transcription": "/ˌreɪv rɪˈvjuːz/",
+    "example": "The musical opened to rave reviews in every newspaper.",
+    "exampleTranslation": "После премьеры мюзикла все газеты напечатали восторженные отзывы.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-066",
+    "word": "film critic",
+    "partOfSpeech": "noun",
+    "translation": "кинокритик",
+    "transcription": "/ˈfɪlm ˌkrɪtɪk/",
+    "example": "The film critic gave the comedy only one star.",
+    "exampleTranslation": "Кинокритик поставил этой комедии всего одну звезду.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-067",
+    "word": "be set in",
+    "partOfSpeech": "phrasal verb",
+    "translation": "происходить в (о действии фильма, книги)",
+    "transcription": "/bi set ɪn/",
+    "example": "The story is set in a small fishing port in Cornwall.",
+    "exampleTranslation": "Действие происходит в маленьком рыбацком порту в Корнуолле.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-068",
+    "word": "be based on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть основанным на",
+    "transcription": "/bi beɪst ɒn/",
+    "example": "The series is based on a true story from the fifties.",
+    "exampleTranslation": "Сериал основан на реальной истории пятидесятых годов.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-069",
+    "word": "come out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "выйти (о фильме, книге)",
+    "transcription": "/kʌm aʊt/",
+    "example": "Her second album will come out at the end of October.",
+    "exampleTranslation": "Её второй альбом выйдет в конце октября.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-070",
+    "word": "switch off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "отвлечься, отключиться от дел",
+    "transcription": "/swɪtʃ ɒf/",
+    "example": "Gardening is the only thing that helps me to switch off.",
+    "exampleTranslation": "Только садоводство помогает мне отвлечься от работы.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-071",
+    "word": "escapism",
+    "partOfSpeech": "noun",
+    "translation": "уход от реальности",
+    "transcription": "/ɪˈskeɪpɪzəm/",
+    "example": "Fantasy novels offer readers a form of escapism during difficult times.",
+    "exampleTranslation": "В трудные времена романы в жанре фэнтези помогают читателям уйти от реальности.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-072",
+    "word": "artistic talent",
+    "partOfSpeech": "noun",
+    "translation": "художественный талант",
+    "transcription": "/ɑːˌtɪstɪk ˈtælənt/",
+    "example": "Her artistic talent was obvious from the age of five.",
+    "exampleTranslation": "Её художественный талант был очевиден уже с пяти лет.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-073",
+    "word": "creativity",
+    "partOfSpeech": "noun",
+    "translation": "творческие способности, креативность",
+    "transcription": "/ˌkriːeɪˈtɪvəti/",
+    "example": "Boredom can sometimes be good for a child's creativity.",
+    "exampleTranslation": "Иногда скука полезна для развития творческих способностей ребёнка.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-074",
+    "word": "rehearsal",
+    "partOfSpeech": "noun",
+    "translation": "репетиция",
+    "transcription": "/rɪˈhɜːsl/",
+    "example": "The singer lost her voice during the final rehearsal.",
+    "exampleTranslation": "Во время последней репетиции певица потеряла голос.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-075",
+    "word": "stage",
+    "partOfSpeech": "noun",
+    "translation": "сцена",
+    "transcription": "/steɪdʒ/",
+    "example": "He felt nervous every time he walked onto the stage.",
+    "exampleTranslation": "Он волновался каждый раз, когда выходил на сцену.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-076",
+    "word": "playwright",
+    "partOfSpeech": "noun",
+    "translation": "драматург",
+    "transcription": "/ˈpleɪraɪt/",
+    "example": "The playwright rewrote the ending three times before opening night.",
+    "exampleTranslation": "Перед премьерой драматург трижды переписывал концовку.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-077",
+    "word": "choreography",
+    "partOfSpeech": "noun",
+    "translation": "хореография",
+    "transcription": "/ˌkɒriˈɒɡrəfi/",
+    "example": "The choreography was inspired by the movements of birds.",
+    "exampleTranslation": "Хореографа вдохновили движения птиц, и это видно в танце.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-078",
+    "word": "opening night",
+    "partOfSpeech": "noun",
+    "translation": "премьера, первый показ",
+    "transcription": "/ˌəʊpənɪŋ ˈnaɪt/",
+    "example": "All the tickets for opening night were sold in an hour.",
+    "exampleTranslation": "Все билеты на премьеру раскупили за час.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-079",
+    "word": "film industry",
+    "partOfSpeech": "noun",
+    "translation": "киноиндустрия",
+    "transcription": "/ˈfɪlm ˌɪndəstri/",
+    "example": "India has the largest film industry in the world.",
+    "exampleTranslation": "В Индии самая большая киноиндустрия в мире.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-080",
+    "word": "state funding",
+    "partOfSpeech": "noun",
+    "translation": "государственное финансирование",
+    "transcription": "/ˌsteɪt ˈfʌndɪŋ/",
+    "example": "Without state funding, many regional museums would have to close.",
+    "exampleTranslation": "Без государственного финансирования многим региональным музеям пришлось бы закрыться.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-081",
+    "word": "sponsorship",
+    "partOfSpeech": "noun",
+    "translation": "спонсорство",
+    "transcription": "/ˈspɒnsəʃɪp/",
+    "example": "The festival survives thanks to sponsorship from a local bank.",
+    "exampleTranslation": "Фестиваль существует благодаря спонсорской помощи местного банка.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-082",
+    "word": "patron of the arts",
+    "partOfSpeech": "noun",
+    "translation": "покровитель искусств",
+    "transcription": "/ˌpeɪtrən əv ði ˈɑːts/",
+    "example": "The wealthy merchant was a generous patron of the arts.",
+    "exampleTranslation": "Богатый купец щедро покровительствовал искусству и художникам.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-083",
+    "word": "copyright",
+    "partOfSpeech": "noun",
+    "translation": "авторское право",
+    "transcription": "/ˈkɒpiraɪt/",
+    "example": "The family still owns the copyright to all his songs.",
+    "exampleTranslation": "Авторские права на все его песни до сих пор принадлежат семье.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-084",
+    "word": "viewer",
+    "partOfSpeech": "noun",
+    "translation": "телезритель",
+    "transcription": "/ˈvjuːə/",
+    "example": "One angry viewer phoned the studio during the programme.",
+    "exampleTranslation": "Во время передачи в студию позвонил рассерженный телезритель.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-085",
+    "word": "prime time",
+    "partOfSpeech": "noun",
+    "translation": "прайм-тайм",
+    "transcription": "/ˈpraɪm taɪm/",
+    "example": "Adverts shown in prime time cost ten times more.",
+    "exampleTranslation": "Реклама в прайм-тайм стоит в десять раз дороже.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-086",
+    "word": "episode",
+    "partOfSpeech": "noun",
+    "translation": "серия, эпизод",
+    "transcription": "/ˈepɪsəʊd/",
+    "example": "The last episode was watched by nine million people.",
+    "exampleTranslation": "Последнюю серию посмотрели девять миллионов человек по всей стране.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-087",
+    "word": "binge-watch",
+    "partOfSpeech": "verb",
+    "translation": "смотреть сериал запоем",
+    "transcription": "/ˈbɪndʒ wɒtʃ/",
+    "example": "It is easy to binge-watch a whole season in one weekend.",
+    "exampleTranslation": "За выходные легко посмотреть целый сезон запоем.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-088",
+    "word": "influential",
+    "partOfSpeech": "adjective",
+    "translation": "влиятельный",
+    "transcription": "/ˌɪnfluˈenʃl/",
+    "example": "She was one of the most influential designers of the century.",
+    "exampleTranslation": "Она была одним из самых влиятельных дизайнеров века.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-089",
+    "word": "public figure",
+    "partOfSpeech": "noun",
+    "translation": "публичная личность",
+    "transcription": "/ˌpʌblɪk ˈfɪɡə/",
+    "example": "A public figure must expect a certain amount of criticism.",
+    "exampleTranslation": "Публичная личность должна быть готова к некоторой доле критики.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-090",
+    "word": "paparazzi",
+    "partOfSpeech": "noun",
+    "translation": "папарацци",
+    "transcription": "/ˌpæpəˈrætsi/",
+    "example": "The couple left through the kitchen to avoid the paparazzi.",
+    "exampleTranslation": "Чтобы не встретиться с папарацци, пара вышла через кухню.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-091",
+    "word": "gossip",
+    "partOfSpeech": "noun",
+    "translation": "сплетни",
+    "transcription": "/ˈɡɒsɪp/",
+    "example": "The magazine is full of gossip about film stars.",
+    "exampleTranslation": "В этом журнале полно сплетен о кинозвёздах.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-092",
+    "word": "front page",
+    "partOfSpeech": "noun",
+    "translation": "первая полоса",
+    "transcription": "/ˌfrʌnt ˈpeɪdʒ/",
+    "example": "The flood was on the front page of every newspaper.",
+    "exampleTranslation": "О наводнении писали на первой полосе все газеты.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-093",
+    "word": "editorial",
+    "partOfSpeech": "noun",
+    "translation": "редакционная статья",
+    "transcription": "/ˌedɪˈtɔːriəl/",
+    "example": "The editorial called for the minister to resign.",
+    "exampleTranslation": "В редакционной статье потребовали, чтобы министр ушёл в отставку.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-094",
+    "word": "coverage",
+    "partOfSpeech": "noun",
+    "translation": "освещение (в прессе)",
+    "transcription": "/ˈkʌvərɪdʒ/",
+    "example": "The women's final received far less coverage than the men's.",
+    "exampleTranslation": "Женский финал освещали гораздо меньше, чем мужской.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-095",
+    "word": "ancient",
+    "partOfSpeech": "adjective",
+    "translation": "древний",
+    "transcription": "/ˈeɪnʃənt/",
+    "example": "Concerts are held in the ancient theatre every July.",
+    "exampleTranslation": "Каждый июль в древнем театре проходят концерты.",
+    "level": "B1"
+  },
+  {
+    "id": "culture-096",
+    "word": "indigenous culture",
+    "partOfSpeech": "noun",
+    "translation": "культура коренного народа",
+    "transcription": "/ɪnˌdɪdʒənəs ˈkʌltʃə/",
+    "example": "The museum was created to protect the island's indigenous culture.",
+    "exampleTranslation": "Музей создали, чтобы сохранить культуру коренных жителей острова.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-097",
+    "word": "amateur",
+    "partOfSpeech": "adjective",
+    "translation": "любительский",
+    "transcription": "/ˈæmətə/",
+    "example": "The amateur orchestra rehearses in a school hall.",
+    "exampleTranslation": "Любительский оркестр по вечерам репетирует в школьном зале.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-098",
+    "word": "open-air",
+    "partOfSpeech": "adjective",
+    "translation": "под открытым небом",
+    "transcription": "/ˌəʊpən ˈeə/",
+    "example": "An open-air cinema opens in the park every summer.",
+    "exampleTranslation": "Каждое лето в парке открывается кинотеатр под открытым небом.",
+    "level": "B2"
+  },
+  {
+    "id": "culture-099",
+    "word": "recreation",
+    "partOfSpeech": "noun",
+    "translation": "отдых, досуг",
+    "transcription": "/ˌrekriˈeɪʃn/",
+    "example": "The lake is used for fishing, sailing and other recreation.",
+    "exampleTranslation": "На озере рыбачат, ходят под парусом и отдыхают по-другому.",
+    "level": "C1"
+  },
+  {
+    "id": "culture-100",
+    "word": "appeal to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "нравиться, привлекать",
+    "transcription": "/əˈpiːl tə/",
+    "example": "Silent films do not appeal to everyone in the audience today.",
+    "exampleTranslation": "Сегодня немое кино нравится далеко не всем зрителям.",
+    "level": "B2"
+  }
+]

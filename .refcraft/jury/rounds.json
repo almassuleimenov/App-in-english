@@ -1,0 +1,24 @@
+[
+ {
+  "total": 6.4,
+  "scores": {
+   "design": 6,
+   "usability": 7,
+   "creativity": 6,
+   "content": 7
+  },
+  "place": 3,
+  "one_change": "Rebuild the card back so the English word, its sound and transcription, and the Russian meaning stand together at the top, with nothing sticking out from behind the card."
+ },
+ {
+  "total": 7.0,
+  "scores": {
+   "design": 7,
+   "usability": 7,
+   "creativity": 7,
+   "content": 7
+  },
+  "place": 3,
+  "one_change": "Recompose the card back: enlarge the example and its translation to fill the void, so the side where the user learns is as confident as the front."
+ }
+]

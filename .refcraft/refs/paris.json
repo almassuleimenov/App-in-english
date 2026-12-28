@@ -1,0 +1,404 @@
+{
+ "tokens": {
+  "url": "http://which-countries-signed-paris-agreement.com/?ref=minimal.gallery",
+  "title": "Paris Agreement",
+  "viewport": "1280x900",
+  "pageHeight": 18067,
+  "generator": null,
+  "previewImage": "https://www.which-countries-signed-paris-agreement.com/images/facebook-parisagreement.jpg",
+  "libs": [
+   "canvas x2"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffcaab",
+     2304000
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     129690
+    ],
+    [
+     "#564841",
+     18494
+    ],
+    [
+     "#ffffff",
+     4300
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": null,
+    "h2": {
+     "sample": "Which countries signed the Paris Agreement?",
+     "family": "Oswald, sans-serif",
+     "weight": "700",
+     "size": "100px",
+     "lineHeight": "100px",
+     "letterSpacing": "-2px",
+     "transform": "uppercase",
+     "color": "#ffffff",
+     "maxWidth": "768px"
+    },
+    "h3": {
+     "sample": "Every country on Earth made a commitment to reduce pollution",
+     "family": "Cardo, serif",
+     "weight": "300",
+     "size": "38px",
+     "lineHeight": "53.2px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#564841",
+     "maxWidth": "900px"
+    },
+    "body": {
+     "sample": "Andorra",
+     "family": "Oswald, sans-serif",
+     "weight": "700",
+     "size": "18.8958px",
+     "lineHeight": "20.4075px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#000000",
+     "maxWidth": "1024px"
+    },
+    "link": null,
+    "button": null,
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Oswald 700",
+     1740
+    ],
+    [
+     "Roboto 400",
+     807
+    ],
+    [
+     "Cardo 300",
+     100
+    ],
+    [
+     "Times New Roman 400",
+     53
+    ],
+    [
+     "nimbus-sans 300",
+     7
+    ],
+    [
+     "nimbus-sans 400",
+     5
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "18px",
+     807
+    ],
+    [
+     "38px",
+     107
+    ],
+    [
+     "100px",
+     57
+    ],
+    [
+     "16px",
+     53
+    ],
+    [
+     "79px",
+     36
+    ],
+    [
+     "34px",
+     32
+    ],
+    [
+     "35px",
+     32
+    ],
+    [
+     "39px",
+     32
+    ],
+    [
+     "26px",
+     31
+    ],
+    [
+     "119px",
+     31
+    ],
+    [
+     "68px",
+     30
+    ],
+    [
+     "20px",
+     25
+    ]
+   ],
+   "loadedFaces": [
+    "Oswald 400 normal",
+    "tk-nimbus-sans-n4 400 normal",
+    "tk-nimbus-sans-n3 300 normal",
+    "FontAwesome 400 normal",
+    "nimbus-sans 400 normal",
+    "nimbus-sans 300 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "tk-nimbus-sans-n4",
+     "weight": "400",
+     "src": "https://use.typekit.net/af/da0c19/00000000000000000001518d/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+     "sheet": "inline"
+    },
+    {
+     "family": "tk-nimbus-sans-n3",
+     "weight": "300",
+     "src": "https://use.typekit.net/af/50ea52/00000000000000000001011c/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3",
+     "sheet": "inline"
+    },
+    {
+     "family": "Glyphicons Halflings",
+     "weight": "",
+     "src": "../include/fonts/glyphicons-halflings-regular.woff2",
+     "sheet": "http://which-countries-signed-paris-agreement.com/style2.css"
+    },
+    {
+     "family": "FontAwesome",
+     "weight": "400",
+     "src": "fonts/fontawesome-webfont.woff2?v=4.5.0",
+     "sheet": "http://which-countries-signed-paris-agreement.com/style2.css"
+    },
+    {
+     "family": "nimbus-sans",
+     "weight": "400",
+     "src": "https://use.typekit.net/af/da0c19/00000000000000000001518d/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+     "sheet": "inline"
+    },
+    {
+     "family": "nimbus-sans",
+     "weight": "300",
+     "src": "https://use.typekit.net/af/50ea52/00000000000000000001011c/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3",
+     "sheet": "inline"
+    }
+   ],
+   "fontHosts": [
+    "https://fonts.googleapis.com/css?family=Oswald",
+    "https://use.typekit.net/trq3qpy.js"
+   ]
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "15px",
+     4
+    ],
+    [
+     "128px",
+     2
+    ],
+    [
+     "140px",
+     1
+    ],
+    [
+     "290px",
+     1
+    ],
+    [
+     "10px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1024px",
+     392
+    ],
+    [
+     "1054px",
+     5
+    ],
+    [
+     "730px",
+     3
+    ],
+    [
+     "800px",
+     1
+    ],
+    [
+     "768px",
+     1
+    ]
+   ],
+   "grids": [],
+   "sections": [
+    {
+     "tag": "section.countries",
+     "h": 17406,
+     "padY": "140px 200px",
+     "bg": null
+    },
+    {
+     "tag": "section.statment",
+     "h": 661,
+     "padY": "0px 100px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [],
+   "easings": [],
+   "transitionedProperties": [],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "progress-bar-stripes",
+     "steps": "0%{background-position: 40px 0px;} 100%{background-position: 0px 0px;}"
+    },
+    {
+     "name": "progress-bar-stripes",
+     "steps": "0%{background-position: 40px 0px;} 100%{background-position: 0px 0px;}"
+    },
+    {
+     "name": "fa-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "fa-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    }
+   ],
+   "hoverRules": [
+    "a:active, a:hover { outline: 0px; }",
+    "a:focus, a:hover { color: rgb(35, 82, 124); text-decoration: underline; }",
+    "a.text-primary:focus, a.text-primary:hover { color: rgb(40, 96, 144); }",
+    "a.text-success:focus, a.text-success:hover { color: rgb(43, 84, 44); }",
+    "a.text-info:focus, a.text-info:hover { color: rgb(36, 82, 105); }",
+    "a.text-warning:focus, a.text-warning:hover { color: rgb(102, 81, 44); }",
+    "a.text-danger:focus, a.text-danger:hover { color: rgb(132, 53, 52); }",
+    "a.bg-primary:focus, a.bg-primary:hover { background-color: rgb(40, 96, 144); }",
+    "a.bg-success:focus, a.bg-success:hover { background-color: rgb(193, 226, 179); }",
+    "a.bg-info:focus, a.bg-info:hover { background-color: rgb(175, 217, 238); }",
+    "a.bg-warning:focus, a.bg-warning:hover { background-color: rgb(247, 236, 181); }",
+    "a.bg-danger:focus, a.bg-danger:hover { background-color: rgb(228, 185, 185); }",
+    ".table-hover > tbody > tr:hover { background-color: rgb(245, 245, 245); }",
+    ".table-hover > tbody > tr.active:hover > td, .table-hover > tbody > tr.active:ho { background-color: rgb(232, 232, 232); }",
+    ".table-hover > tbody > tr.success:hover > td, .table-hover > tbody > tr.success: { background-color: rgb(208, 233, 198); }",
+    ".table-hover > tbody > tr.info:hover > td, .table-hover > tbody > tr.info:hover  { background-color: rgb(196, 227, 243); }",
+    ".table-hover > tbody > tr.warning:hover > td, .table-hover > tbody > tr.warning: { background-color: rgb(250, 242, 204); }",
+    ".table-hover > tbody > tr.danger:hover > td, .table-hover > tbody > tr.danger:ho { background-color: rgb(235, 204, 204); }",
+    ".btn.focus, .btn:focus, .btn:hover { color: rgb(51, 51, 51); text-decoration: none; }",
+    ".btn-default:hover { color: rgb(51, 51, 51); background-color: rgb(230, 230, 230); border-color: rgb(173, 173, 173); }",
+    ".btn-default.active.focus, .btn-default.active:focus, .btn-default.active:hover, { color: rgb(51, 51, 51); background-color: rgb(212, 212, 212); border-color: rgb(140, 140, 140); }",
+    ".btn-default.disabled.focus, .btn-default.disabled:focus, .btn-default.disabled: { background-color: rgb(255, 255, 255); border-color: rgb(204, 204, 204); }",
+    ".btn-primary:hover { color: rgb(255, 255, 255); background-color: rgb(40, 96, 144); border-color: rgb(32, 77, 116); }",
+    ".btn-primary.active.focus, .btn-primary.active:focus, .btn-primary.active:hover, { color: rgb(255, 255, 255); background-color: rgb(32, 77, 116); border-color: rgb(18, 43, 64); }",
+    ".btn-primary.disabled.focus, .btn-primary.disabled:focus, .btn-primary.disabled: { background-color: rgb(51, 122, 183); border-color: rgb(46, 109, 164); }",
+    ".btn-success:hover { color: rgb(255, 255, 255); background-color: rgb(68, 157, 68); border-color: rgb(57, 132, 57); }",
+    ".btn-success.active.focus, .btn-success.active:focus, .btn-success.active:hover, { color: rgb(255, 255, 255); background-color: rgb(57, 132, 57); border-color: rgb(37, 86, 37); }",
+    ".btn-success.disabled.focus, .btn-success.disabled:focus, .btn-success.disabled: { background-color: rgb(92, 184, 92); border-color: rgb(76, 174, 76); }",
+    ".btn-info:hover { color: rgb(255, 255, 255); background-color: rgb(49, 176, 213); border-color: rgb(38, 154, 188); }",
+    ".btn-info.active.focus, .btn-info.active:focus, .btn-info.active:hover, .btn-inf { color: rgb(255, 255, 255); background-color: rgb(38, 154, 188); border-color: rgb(27, 109, 133); }",
+    ".btn-info.disabled.focus, .btn-info.disabled:focus, .btn-info.disabled:hover, .b { background-color: rgb(91, 192, 222); border-color: rgb(70, 184, 218); }",
+    ".btn-warning:hover { color: rgb(255, 255, 255); background-color: rgb(236, 151, 31); border-color: rgb(213, 133, 18); }",
+    ".btn-warning.active.focus, .btn-warning.active:focus, .btn-warning.active:hover, { color: rgb(255, 255, 255); background-color: rgb(213, 133, 18); border-color: rgb(152, 95, 13); }",
+    ".btn-warning.disabled.focus, .btn-warning.disabled:focus, .btn-warning.disabled: { background-color: rgb(240, 173, 78); border-color: rgb(238, 162, 54); }",
+    ".btn-danger:hover { color: rgb(255, 255, 255); background-color: rgb(201, 48, 44); border-color: rgb(172, 41, 37); }",
+    ".btn-danger.active.focus, .btn-danger.active:focus, .btn-danger.active:hover, .b { color: rgb(255, 255, 255); background-color: rgb(172, 41, 37); border-color: rgb(118, 28, 25); }",
+    ".btn-danger.disabled.focus, .btn-danger.disabled:focus, .btn-danger.disabled:hov { background-color: rgb(217, 83, 79); border-color: rgb(212, 63, 58); }",
+    ".btn-link, .btn-link:active, .btn-link:focus, .btn-link:hover { border-color: transparent; }",
+    ".btn-link:focus, .btn-link:hover { color: rgb(35, 82, 124); text-decoration: underline; background-color: transparent; }",
+    ".btn-link[disabled]:focus, .btn-link[disabled]:hover, fieldset[disabled] .btn-li { color: rgb(119, 119, 119); text-decoration: none; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": [
+   "https://fonts.googleapis.com/css?family=Oswald"
+  ]
+ },
+ "composition": {
+  "url": "http://which-countries-signed-paris-agreement.com/?ref=minimal.gallery",
+  "page": {
+   "screens": 20.1,
+   "sections": 2,
+   "avgSectionScreens": 10.04
+  },
+  "hero": {
+   "kind": "heading + grid of 195 equal items",
+   "screens": 19.34,
+   "headingPx": 100,
+   "heading": "WHICH COUNTRIES SIGNED THE PARIS AGREEME",
+   "imageShare": 0,
+   "align": "start"
+  },
+  "nav": null,
+  "fixedOrSticky": [
+   "div.Background 1280x900 @top",
+   "h2 768x300 @top",
+   "div.perc 1280x900 @top",
+   "h4.percentage 1008x384 @top",
+   "div.copyright 146x38 @bottom-right"
+  ],
+  "outline": [
+   "0. heading + grid of 195 equal items · 19.34 screens · full-bleed · \"WHICH COUNTRIES SIGNED THE PARIS AGREEME\"",
+   "1. text block · 0.73 screens · full-bleed · \"Every country on Earth made a commitment\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section.countries",
+    "kind": "heading + grid of 195 equal items",
+    "repeat": 195,
+    "screens": 19.34,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1746,
+    "align": "start",
+    "headingPx": 100,
+    "heading": "WHICH COUNTRIES SIGNED THE PARIS AGREEME"
+   },
+   {
+    "i": 1,
+    "el": "section.statment",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.73,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 914,
+    "align": "left",
+    "headingPx": 38,
+    "heading": "Every country on Earth made a commitment"
+   }
+  ]
+ },
+ "url": "http://which-countries-signed-paris-agreement.com/?ref=minimal.gallery"
+}

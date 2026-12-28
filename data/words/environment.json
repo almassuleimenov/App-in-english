@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "environment-001",
+    "word": "climate change",
+    "partOfSpeech": "noun",
+    "translation": "изменение климата",
+    "transcription": "/ˈklaɪmət tʃeɪndʒ/",
+    "example": "Climate change is already affecting farmers in southern Europe.",
+    "exampleTranslation": "Изменение климата уже сказывается на фермерах Южной Европы.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-002",
+    "word": "global warming",
+    "partOfSpeech": "noun",
+    "translation": "глобальное потепление",
+    "transcription": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+    "example": "Scientists agree that human activity is the main cause of global warming.",
+    "exampleTranslation": "Учёные согласны, что главная причина глобального потепления — деятельность человека.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-003",
+    "word": "greenhouse gas",
+    "partOfSpeech": "noun",
+    "translation": "парниковый газ",
+    "transcription": "/ˈɡriːnhaʊs ɡæs/",
+    "example": "Methane is a greenhouse gas produced by cattle and landfill sites.",
+    "exampleTranslation": "Метан — парниковый газ, который выделяют скот и свалки.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-004",
+    "word": "carbon footprint",
+    "partOfSpeech": "noun",
+    "translation": "углеродный след",
+    "transcription": "/ˌkɑːbən ˈfʊtprɪnt/",
+    "example": "Eating less meat is an easy way to reduce your carbon footprint.",
+    "exampleTranslation": "Есть меньше мяса — простой способ уменьшить свой углеродный след.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-005",
+    "word": "carbon emissions",
+    "partOfSpeech": "noun",
+    "translation": "выбросы углекислого газа",
+    "transcription": "/ˌkɑːbən ɪˈmɪʃnz/",
+    "example": "The new law aims to cut carbon emissions by a third.",
+    "exampleTranslation": "Новый закон должен сократить выбросы углекислого газа на треть.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-006",
+    "word": "renewable energy",
+    "partOfSpeech": "noun",
+    "translation": "возобновляемая энергия",
+    "transcription": "/rɪˌnjuːəbl ˈenədʒi/",
+    "example": "Scotland now produces most of its electricity from renewable energy.",
+    "exampleTranslation": "Сейчас Шотландия получает большую часть электричества из возобновляемых источников.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-007",
+    "word": "fossil fuels",
+    "partOfSpeech": "noun",
+    "translation": "ископаемое топливо",
+    "transcription": "/ˈfɒsl ˌfjuːəlz/",
+    "example": "Burning fossil fuels releases harmful gases into the atmosphere.",
+    "exampleTranslation": "При сжигании ископаемого топлива в атмосферу попадают вредные газы.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-008",
+    "word": "deforestation",
+    "partOfSpeech": "noun",
+    "translation": "вырубка лесов",
+    "transcription": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+    "example": "Deforestation in the Amazon threatens thousands of plant species.",
+    "exampleTranslation": "Вырубка лесов Амазонии угрожает тысячам видов растений.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-009",
+    "word": "biodiversity",
+    "partOfSpeech": "noun",
+    "translation": "биоразнообразие",
+    "transcription": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "example": "Small islands often have remarkable biodiversity but limited protection.",
+    "exampleTranslation": "На маленьких островах часто поразительное биоразнообразие, но слабая охрана.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-010",
+    "word": "endangered species",
+    "partOfSpeech": "noun",
+    "translation": "вид под угрозой исчезновения",
+    "transcription": "/ɪnˌdeɪndʒəd ˈspiːʃiːz/",
+    "example": "The snow leopard is an endangered species found in Central Asia.",
+    "exampleTranslation": "Снежный барс — вид под угрозой исчезновения, обитающий в Центральной Азии.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-011",
+    "word": "extinction",
+    "partOfSpeech": "noun",
+    "translation": "вымирание",
+    "transcription": "/ɪkˈstɪŋkʃn/",
+    "example": "Conservation work has saved several birds from extinction.",
+    "exampleTranslation": "Природоохранная работа спасла несколько видов птиц от вымирания.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-012",
+    "word": "habitat",
+    "partOfSpeech": "noun",
+    "translation": "среда обитания",
+    "transcription": "/ˈhæbɪtæt/",
+    "example": "New roads often destroy the natural habitat of wild animals.",
+    "exampleTranslation": "Новые дороги часто разрушают естественную среду обитания диких животных.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-013",
+    "word": "ecosystem",
+    "partOfSpeech": "noun",
+    "translation": "экосистема",
+    "transcription": "/ˈiːkəʊsɪstəm/",
+    "example": "A single new species can upset the balance of an ecosystem.",
+    "exampleTranslation": "Один новый вид может нарушить равновесие экосистемы.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-014",
+    "word": "conservation",
+    "partOfSpeech": "noun",
+    "translation": "охрана природы",
+    "transcription": "/ˌkɒnsəˈveɪʃn/",
+    "example": "Entrance fees at the park help to pay for conservation.",
+    "exampleTranslation": "Плата за вход в парк идёт на охрану природы.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-015",
+    "word": "sustainable",
+    "partOfSpeech": "adjective",
+    "translation": "устойчивый, экологичный",
+    "transcription": "/səˈsteɪnəbl/",
+    "example": "The company has switched to more sustainable packaging this year.",
+    "exampleTranslation": "В этом году компания перешла на более экологичную упаковку.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-016",
+    "word": "sustainability",
+    "partOfSpeech": "noun",
+    "translation": "устойчивое развитие, экологичность",
+    "transcription": "/səˌsteɪnəˈbɪləti/",
+    "example": "Sustainability is now a key part of the council's housing policy.",
+    "exampleTranslation": "Экологичность теперь важная часть жилищной политики городского совета.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-017",
+    "word": "pollution",
+    "partOfSpeech": "noun",
+    "translation": "загрязнение",
+    "transcription": "/pəˈluːʃn/",
+    "example": "Air pollution is worst on still winter days in the city.",
+    "exampleTranslation": "Воздух в городе сильнее всего загрязнён в безветренные зимние дни.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-018",
+    "word": "pollutant",
+    "partOfSpeech": "noun",
+    "translation": "загрязняющее вещество",
+    "transcription": "/pəˈluːtənt/",
+    "example": "Every pollutant found in the river comes from the same factory.",
+    "exampleTranslation": "Все загрязняющие вещества, найденные в реке, поступают с одного завода.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-019",
+    "word": "contaminate",
+    "partOfSpeech": "verb",
+    "translation": "загрязнять, заражать",
+    "transcription": "/kənˈtæmɪneɪt/",
+    "example": "Chemicals from the farm contaminated the village water supply.",
+    "exampleTranslation": "Химикаты с фермы загрязнили источник воды в деревне.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-020",
+    "word": "toxic waste",
+    "partOfSpeech": "noun",
+    "translation": "токсичные отходы",
+    "transcription": "/ˌtɒksɪk ˈweɪst/",
+    "example": "The firm was fined for dumping toxic waste near the coast.",
+    "exampleTranslation": "Компанию оштрафовали за сброс токсичных отходов возле побережья.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-021",
+    "word": "landfill site",
+    "partOfSpeech": "noun",
+    "translation": "мусорный полигон, свалка",
+    "transcription": "/ˈlændfɪl saɪt/",
+    "example": "The old landfill site has been turned into a nature reserve.",
+    "exampleTranslation": "Старый мусорный полигон превратили в заповедник.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-022",
+    "word": "recycle",
+    "partOfSpeech": "verb",
+    "translation": "перерабатывать (вторично)",
+    "transcription": "/ˌriːˈsaɪkl/",
+    "example": "Most households in the town recycle glass, paper and metal.",
+    "exampleTranslation": "Большинство семей в городе сдают на переработку стекло, бумагу и металл.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-023",
+    "word": "household waste",
+    "partOfSpeech": "noun",
+    "translation": "бытовые отходы",
+    "transcription": "/ˈhaʊshəʊld weɪst/",
+    "example": "Nearly half of all household waste could be reused or composted.",
+    "exampleTranslation": "Почти половину бытовых отходов можно использовать повторно или компостировать.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-024",
+    "word": "single-use plastic",
+    "partOfSpeech": "noun",
+    "translation": "одноразовый пластик",
+    "transcription": "/ˌsɪŋɡl juːs ˈplæstɪk/",
+    "example": "Many cafés have stopped offering single-use plastic to customers.",
+    "exampleTranslation": "Многие кафе перестали давать посетителям одноразовый пластик.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-025",
+    "word": "biodegradable",
+    "partOfSpeech": "adjective",
+    "translation": "биоразлагаемый",
+    "transcription": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+    "example": "These bags are fully biodegradable and break down within a year.",
+    "exampleTranslation": "Эти пакеты полностью биоразлагаемые и распадаются в течение года.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-026",
+    "word": "natural resources",
+    "partOfSpeech": "noun",
+    "translation": "природные ресурсы",
+    "transcription": "/ˌnætʃrəl rɪˈzɔːsɪz/",
+    "example": "The country is rich in natural resources such as timber and gas.",
+    "exampleTranslation": "Страна богата природными ресурсами, например лесом и газом.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-027",
+    "word": "depletion",
+    "partOfSpeech": "noun",
+    "translation": "истощение",
+    "transcription": "/dɪˈpliːʃn/",
+    "example": "Overfishing has led to the depletion of cod in the North Sea.",
+    "exampleTranslation": "Чрезмерный вылов привёл к истощению запасов трески в Северном море.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-028",
+    "word": "ozone layer",
+    "partOfSpeech": "noun",
+    "translation": "озоновый слой",
+    "transcription": "/ˈəʊzəʊn ˌleɪə/",
+    "example": "The ozone layer protects us from the harmful rays of the sun.",
+    "exampleTranslation": "Озоновый слой защищает нас от вредных лучей солнца.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-029",
+    "word": "drought",
+    "partOfSpeech": "noun",
+    "translation": "засуха",
+    "transcription": "/draʊt/",
+    "example": "A long drought has ruined the wheat harvest for two years.",
+    "exampleTranslation": "Долгая засуха уже два года губит урожай пшеницы.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-030",
+    "word": "flooding",
+    "partOfSpeech": "noun",
+    "translation": "наводнения, затопление",
+    "transcription": "/ˈflʌdɪŋ/",
+    "example": "Heavy rain caused serious flooding in several northern towns.",
+    "exampleTranslation": "Сильный дождь вызвал серьёзные наводнения в нескольких северных городах.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-031",
+    "word": "extreme weather",
+    "partOfSpeech": "noun",
+    "translation": "экстремальные погодные явления",
+    "transcription": "/ɪkˌstriːm ˈweðə/",
+    "example": "Insurance costs are rising because of extreme weather.",
+    "exampleTranslation": "Страховка дорожает из-за экстремальных погодных явлений.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-032",
+    "word": "sea level",
+    "partOfSpeech": "noun",
+    "translation": "уровень моря",
+    "transcription": "/ˈsiː ˌlevl/",
+    "example": "A small rise in sea level would threaten many coastal villages.",
+    "exampleTranslation": "Даже небольшой подъём уровня моря угрожал бы многим прибрежным деревням.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-033",
+    "word": "melting ice caps",
+    "partOfSpeech": "noun",
+    "translation": "тающие полярные льды",
+    "transcription": "/ˌmeltɪŋ ˈaɪs kæps/",
+    "example": "Satellite images show how quickly the melting ice caps are shrinking.",
+    "exampleTranslation": "Спутниковые снимки показывают, как быстро сокращаются тающие полярные льды.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-034",
+    "word": "soil erosion",
+    "partOfSpeech": "noun",
+    "translation": "эрозия почвы",
+    "transcription": "/ˈsɔɪl ɪˌrəʊʒn/",
+    "example": "Trees planted along the slope help to prevent soil erosion.",
+    "exampleTranslation": "Деревья, высаженные вдоль склона, помогают предотвратить эрозию почвы.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-035",
+    "word": "desertification",
+    "partOfSpeech": "noun",
+    "translation": "опустынивание",
+    "transcription": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+    "example": "Desertification forces thousands of families to leave their land each year.",
+    "exampleTranslation": "Опустынивание каждый год заставляет тысячи семей покидать свои земли.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-036",
+    "word": "acid rain",
+    "partOfSpeech": "noun",
+    "translation": "кислотные дожди",
+    "transcription": "/ˌæsɪd ˈreɪn/",
+    "example": "Acid rain has damaged both forests and historic buildings.",
+    "exampleTranslation": "Кислотные дожди повредили и леса, и исторические здания.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-037",
+    "word": "solar panel",
+    "partOfSpeech": "noun",
+    "translation": "солнечная панель",
+    "transcription": "/ˌsəʊlə ˈpænl/",
+    "example": "A solar panel on the roof heats all the water we use.",
+    "exampleTranslation": "Солнечная панель на крыше нагревает всю воду, которую мы используем.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-038",
+    "word": "wind farm",
+    "partOfSpeech": "noun",
+    "translation": "ветряная электростанция",
+    "transcription": "/ˈwɪnd fɑːm/",
+    "example": "Local residents opposed the plan to build a wind farm offshore.",
+    "exampleTranslation": "Местные жители выступили против строительства ветряной электростанции в море.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-039",
+    "word": "hydroelectric power",
+    "partOfSpeech": "noun",
+    "translation": "гидроэнергия",
+    "transcription": "/ˌhaɪdrəʊɪˌlektrɪk ˈpaʊə/",
+    "example": "Norway depends largely on hydroelectric power for its electricity.",
+    "exampleTranslation": "Норвегия получает электричество в основном за счёт гидроэнергии.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-040",
+    "word": "nuclear power",
+    "partOfSpeech": "noun",
+    "translation": "атомная энергия",
+    "transcription": "/ˌnjuːkliə ˈpaʊə/",
+    "example": "Supporters argue that nuclear power is both clean and reliable.",
+    "exampleTranslation": "Сторонники утверждают, что атомная энергия и чистая, и надёжная.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-041",
+    "word": "energy-efficient",
+    "partOfSpeech": "adjective",
+    "translation": "энергосберегающий",
+    "transcription": "/ˈenədʒi ɪˌfɪʃnt/",
+    "example": "We replaced the old boiler with a more energy-efficient model.",
+    "exampleTranslation": "Мы заменили старый котёл более экономичной моделью.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-042",
+    "word": "low-carbon",
+    "partOfSpeech": "adjective",
+    "translation": "низкоуглеродный",
+    "transcription": "/ˌləʊ ˈkɑːbən/",
+    "example": "The minister promised a rapid shift to a low-carbon economy.",
+    "exampleTranslation": "Министр пообещал быстрый переход к низкоуглеродной экономике.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-043",
+    "word": "carbon-neutral",
+    "partOfSpeech": "adjective",
+    "translation": "углеродно-нейтральный",
+    "transcription": "/ˌkɑːbən ˈnjuːtrəl/",
+    "example": "The airline hopes to become carbon-neutral within twenty years.",
+    "exampleTranslation": "Авиакомпания надеется стать углеродно-нейтральной за двадцать лет.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-044",
+    "word": "environmentally friendly",
+    "partOfSpeech": "adjective",
+    "translation": "экологически безопасный",
+    "transcription": "/ɪnˌvaɪrənˌmentəli ˈfrendli/",
+    "example": "Shoppers are willing to pay more for environmentally friendly products.",
+    "exampleTranslation": "Покупатели готовы платить больше за экологически безопасные товары.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-045",
+    "word": "environmentalist",
+    "partOfSpeech": "noun",
+    "translation": "защитник окружающей среды",
+    "transcription": "/ɪnˌvaɪrənˈmentəlɪst/",
+    "example": "The environmentalist chained herself to a tree to stop the work.",
+    "exampleTranslation": "Защитница природы приковала себя к дереву, чтобы остановить работы.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-046",
+    "word": "raise awareness",
+    "partOfSpeech": "phrase",
+    "translation": "повышать осведомлённость",
+    "transcription": "/reɪz əˈweənəs/",
+    "example": "The campaign aims to raise awareness of plastic in the oceans.",
+    "exampleTranslation": "Цель кампании — рассказать людям о пластике в океанах.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-047",
+    "word": "take action",
+    "partOfSpeech": "phrase",
+    "translation": "принимать меры",
+    "transcription": "/teɪk ˈækʃn/",
+    "example": "Governments must take action before the damage becomes permanent.",
+    "exampleTranslation": "Правительства должны принять меры, пока ущерб не стал необратимым.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-048",
+    "word": "irreversible",
+    "partOfSpeech": "adjective",
+    "translation": "необратимый",
+    "transcription": "/ˌɪrɪˈvɜːsəbl/",
+    "example": "The loss of the coral reef may already be irreversible.",
+    "exampleTranslation": "Потеря кораллового рифа, возможно, уже необратима.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-049",
+    "word": "devastating",
+    "partOfSpeech": "adjective",
+    "translation": "разрушительный",
+    "transcription": "/ˈdevəsteɪtɪŋ/",
+    "example": "The oil spill had a devastating effect on sea birds.",
+    "exampleTranslation": "Разлив нефти имел разрушительные последствия для морских птиц.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-050",
+    "word": "oil spill",
+    "partOfSpeech": "noun",
+    "translation": "разлив нефти",
+    "transcription": "/ˈɔɪl spɪl/",
+    "example": "Volunteers cleaned the beach for weeks after the oil spill.",
+    "exampleTranslation": "После разлива нефти добровольцы неделями очищали пляж.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-051",
+    "word": "wildlife",
+    "partOfSpeech": "noun",
+    "translation": "дикая природа, дикие животные",
+    "transcription": "/ˈwaɪldlaɪf/",
+    "example": "The canal is home to a surprising amount of wildlife.",
+    "exampleTranslation": "У канала обитает на удивление много диких животных.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-052",
+    "word": "nature reserve",
+    "partOfSpeech": "noun",
+    "translation": "заповедник",
+    "transcription": "/ˈneɪtʃə rɪˌzɜːv/",
+    "example": "Dogs are not allowed anywhere inside the nature reserve.",
+    "exampleTranslation": "На территорию заповедника нельзя приводить собак.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-053",
+    "word": "national park",
+    "partOfSpeech": "noun",
+    "translation": "национальный парк",
+    "transcription": "/ˌnæʃnəl ˈpɑːk/",
+    "example": "The national park attracts climbers from all over the world.",
+    "exampleTranslation": "Национальный парк привлекает альпинистов со всего мира.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-054",
+    "word": "rainforest",
+    "partOfSpeech": "noun",
+    "translation": "тропический лес",
+    "transcription": "/ˈreɪnfɒrɪst/",
+    "example": "Many modern medicines come from plants found in the rainforest.",
+    "exampleTranslation": "Многие современные лекарства получают из растений тропического леса.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-055",
+    "word": "coral reef",
+    "partOfSpeech": "noun",
+    "translation": "коралловый риф",
+    "transcription": "/ˌkɒrəl ˈriːf/",
+    "example": "Warmer water is slowly killing the coral reef.",
+    "exampleTranslation": "Более тёплая вода медленно убивает коралловый риф.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-056",
+    "word": "marine life",
+    "partOfSpeech": "noun",
+    "translation": "морские обитатели",
+    "transcription": "/məˌriːn ˈlaɪf/",
+    "example": "Plastic bags are often mistaken for food by marine life.",
+    "exampleTranslation": "Морские обитатели часто принимают пластиковые пакеты за еду.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-057",
+    "word": "poaching",
+    "partOfSpeech": "noun",
+    "translation": "браконьерство",
+    "transcription": "/ˈpəʊtʃɪŋ/",
+    "example": "Drones are now used to fight poaching in African parks.",
+    "exampleTranslation": "Сейчас для борьбы с браконьерством в африканских парках применяют дроны.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-058",
+    "word": "overfishing",
+    "partOfSpeech": "noun",
+    "translation": "чрезмерный вылов рыбы",
+    "transcription": "/ˌəʊvəˈfɪʃɪŋ/",
+    "example": "Strict limits were introduced to prevent overfishing in the bay.",
+    "exampleTranslation": "Чтобы предотвратить чрезмерный вылов рыбы в заливе, ввели строгие ограничения.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-059",
+    "word": "organic farming",
+    "partOfSpeech": "noun",
+    "translation": "органическое земледелие",
+    "transcription": "/ɔːˌɡænɪk ˈfɑːmɪŋ/",
+    "example": "Organic farming uses natural methods to control insects and weeds.",
+    "exampleTranslation": "В органическом земледелии с насекомыми и сорняками борются природными методами.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-060",
+    "word": "pesticide",
+    "partOfSpeech": "noun",
+    "translation": "пестицид",
+    "transcription": "/ˈpestɪsaɪd/",
+    "example": "This pesticide has been banned because it harms bees.",
+    "exampleTranslation": "Этот пестицид запретили, потому что он вредит пчёлам.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-061",
+    "word": "fertiliser",
+    "partOfSpeech": "noun",
+    "translation": "удобрение",
+    "transcription": "/ˈfɜːtəlaɪzə/",
+    "example": "Too much fertiliser on fields can poison nearby rivers.",
+    "exampleTranslation": "Избыток удобрений на полях может отравить соседние реки.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-062",
+    "word": "crop",
+    "partOfSpeech": "noun",
+    "translation": "сельскохозяйственная культура, урожай",
+    "transcription": "/krɒp/",
+    "example": "Rice is the most important crop in this region.",
+    "exampleTranslation": "Рис — самая важная культура в этом регионе.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-063",
+    "word": "genetically modified",
+    "partOfSpeech": "adjective",
+    "translation": "генетически модифицированный",
+    "transcription": "/dʒəˌnetɪkli ˈmɒdɪfaɪd/",
+    "example": "Some consumers refuse to buy genetically modified food.",
+    "exampleTranslation": "Некоторые покупатели отказываются от генетически модифицированных продуктов.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-064",
+    "word": "water scarcity",
+    "partOfSpeech": "noun",
+    "translation": "нехватка воды",
+    "transcription": "/ˈwɔːtə ˌskeəsəti/",
+    "example": "Water scarcity affects more than two billion people worldwide.",
+    "exampleTranslation": "От нехватки воды страдают более двух миллиардов человек в мире.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-065",
+    "word": "fresh water",
+    "partOfSpeech": "noun",
+    "translation": "пресная вода",
+    "transcription": "/ˌfreʃ ˈwɔːtə/",
+    "example": "Only a tiny share of the planet's fresh water is easy to reach.",
+    "exampleTranslation": "Лишь крошечная часть пресной воды на планете легкодоступна.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-066",
+    "word": "sewage",
+    "partOfSpeech": "noun",
+    "translation": "сточные воды",
+    "transcription": "/ˈsuːɪdʒ/",
+    "example": "Untreated sewage was flowing directly into the sea.",
+    "exampleTranslation": "Неочищенные сточные воды стекали прямо в море.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-067",
+    "word": "exhaust fumes",
+    "partOfSpeech": "noun",
+    "translation": "выхлопные газы",
+    "transcription": "/ɪɡˈzɔːst fjuːmz/",
+    "example": "Cyclists breathe in exhaust fumes every time they stop at lights.",
+    "exampleTranslation": "Велосипедисты вдыхают выхлопные газы каждый раз, когда стоят на светофоре.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-068",
+    "word": "smog",
+    "partOfSpeech": "noun",
+    "translation": "смог",
+    "transcription": "/smɒɡ/",
+    "example": "Schools were closed for three days because of thick smog.",
+    "exampleTranslation": "Из-за густого смога школы закрыли на три дня.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-069",
+    "word": "air quality",
+    "partOfSpeech": "noun",
+    "translation": "качество воздуха",
+    "transcription": "/ˈeə ˌkwɒləti/",
+    "example": "Air quality improves quickly when traffic is removed from the centre.",
+    "exampleTranslation": "Качество воздуха быстро улучшается, когда из центра убирают машины.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-070",
+    "word": "noise pollution",
+    "partOfSpeech": "noun",
+    "translation": "шумовое загрязнение",
+    "transcription": "/ˈnɔɪz pəˌluːʃn/",
+    "example": "People living near the airport complain about noise pollution.",
+    "exampleTranslation": "Люди, живущие рядом с аэропортом, жалуются на шум.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-071",
+    "word": "dispose of",
+    "partOfSpeech": "phrasal verb",
+    "translation": "избавляться от, утилизировать",
+    "transcription": "/dɪˈspəʊz əv/",
+    "example": "It is illegal to dispose of old batteries with ordinary rubbish.",
+    "exampleTranslation": "Запрещено выбрасывать старые батарейки вместе с обычным мусором.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-072",
+    "word": "run out of",
+    "partOfSpeech": "phrasal verb",
+    "translation": "исчерпать, остаться без",
+    "transcription": "/rʌn aʊt əv/",
+    "example": "Some cities could run out of water within ten years.",
+    "exampleTranslation": "Некоторые города могут остаться без воды в течение десяти лет.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-073",
+    "word": "cut down on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "сократить потребление",
+    "transcription": "/kʌt daʊn ɒn/",
+    "example": "We are trying to cut down on plastic in our kitchen.",
+    "exampleTranslation": "Мы стараемся использовать на кухне меньше пластика.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-074",
+    "word": "wipe out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "уничтожить полностью",
+    "transcription": "/waɪp aʊt/",
+    "example": "A single disease could wipe out the entire frog population.",
+    "exampleTranslation": "Одна болезнь может полностью уничтожить популяцию лягушек.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-075",
+    "word": "die out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "вымереть",
+    "transcription": "/daɪ aʊt/",
+    "example": "Many insects will die out if meadows continue to disappear.",
+    "exampleTranslation": "Многие насекомые вымрут, если луга продолжат исчезать.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-076",
+    "word": "reforestation",
+    "partOfSpeech": "noun",
+    "translation": "восстановление лесов",
+    "transcription": "/ˌriːfɒrɪˈsteɪʃn/",
+    "example": "Reforestation has brought birds back to the hills around the town.",
+    "exampleTranslation": "Благодаря восстановлению лесов на холмы вокруг города вернулись птицы.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-077",
+    "word": "carbon tax",
+    "partOfSpeech": "noun",
+    "translation": "углеродный налог",
+    "transcription": "/ˌkɑːbən ˈtæks/",
+    "example": "A carbon tax makes polluting industries pay for the damage they cause.",
+    "exampleTranslation": "Углеродный налог заставляет грязные производства платить за причинённый ущерб.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-078",
+    "word": "carbon offsetting",
+    "partOfSpeech": "noun",
+    "translation": "компенсация углеродных выбросов",
+    "transcription": "/ˌkɑːbən ˈɒfsetɪŋ/",
+    "example": "Critics say that carbon offsetting simply allows firms to keep polluting.",
+    "exampleTranslation": "Критики говорят, что компенсация выбросов просто позволяет компаниям и дальше загрязнять среду.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-079",
+    "word": "international agreement",
+    "partOfSpeech": "noun",
+    "translation": "международное соглашение",
+    "transcription": "/ˌɪntəˌnæʃnəl əˈɡriːmənt/",
+    "example": "Nearly two hundred countries signed the international agreement on climate.",
+    "exampleTranslation": "Международное соглашение по климату подписали почти двести стран.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-080",
+    "word": "environmental impact",
+    "partOfSpeech": "noun",
+    "translation": "воздействие на окружающую среду",
+    "transcription": "/ɪnˌvaɪrənˌmentl ˈɪmpækt/",
+    "example": "Engineers studied the environmental impact of the dam for two years.",
+    "exampleTranslation": "Инженеры два года изучали воздействие плотины на окружающую среду.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-081",
+    "word": "legislation",
+    "partOfSpeech": "noun",
+    "translation": "законодательство",
+    "transcription": "/ˌledʒɪsˈleɪʃn/",
+    "example": "Tougher legislation has reduced the number of plastic bags in shops.",
+    "exampleTranslation": "Благодаря более строгому законодательству пластиковых пакетов в магазинах стало меньше.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-082",
+    "word": "ban",
+    "partOfSpeech": "verb",
+    "translation": "запрещать",
+    "transcription": "/bæn/",
+    "example": "Several cities plan to ban diesel cars from the centre.",
+    "exampleTranslation": "Несколько городов собираются запретить дизельные машины в центре.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-083",
+    "word": "harmful",
+    "partOfSpeech": "adjective",
+    "translation": "вредный",
+    "transcription": "/ˈhɑːmfl/",
+    "example": "Some cleaning products are harmful to fish and other animals.",
+    "exampleTranslation": "Некоторые чистящие средства вредны для рыб и других животных.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-084",
+    "word": "threaten",
+    "partOfSpeech": "verb",
+    "translation": "угрожать",
+    "transcription": "/ˈθretn/",
+    "example": "Rising temperatures threaten the survival of polar bears.",
+    "exampleTranslation": "Рост температуры угрожает выживанию белых медведей.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-085",
+    "word": "preserve",
+    "partOfSpeech": "verb",
+    "translation": "сохранять",
+    "transcription": "/prɪˈzɜːv/",
+    "example": "Villagers fought hard to preserve the ancient forest.",
+    "exampleTranslation": "Жители деревни упорно боролись за сохранение древнего леса.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-086",
+    "word": "diminish",
+    "partOfSpeech": "verb",
+    "translation": "уменьшаться",
+    "transcription": "/dɪˈmɪnɪʃ/",
+    "example": "The area of wetland continues to diminish every year.",
+    "exampleTranslation": "Площадь болот продолжает уменьшаться с каждым годом.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-087",
+    "word": "restore",
+    "partOfSpeech": "verb",
+    "translation": "восстанавливать",
+    "transcription": "/rɪˈstɔː/",
+    "example": "Volunteers helped to restore the river to its natural state.",
+    "exampleTranslation": "Добровольцы помогли вернуть реку в естественное состояние.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-088",
+    "word": "mitigate",
+    "partOfSpeech": "verb",
+    "translation": "смягчать, ослаблять",
+    "transcription": "/ˈmɪtɪɡeɪt/",
+    "example": "Planting trees can mitigate the effects of summer heat in cities.",
+    "exampleTranslation": "Посадка деревьев может смягчить последствия летней жары в городах.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-089",
+    "word": "adapt to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "приспосабливаться к",
+    "transcription": "/əˈdæpt tə/",
+    "example": "Some species cannot adapt to rapid changes in temperature.",
+    "exampleTranslation": "Некоторые виды не могут приспособиться к быстрым переменам температуры.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-090",
+    "word": "emit",
+    "partOfSpeech": "verb",
+    "translation": "выделять, испускать",
+    "transcription": "/iˈmɪt/",
+    "example": "Modern engines emit far less smoke than older ones.",
+    "exampleTranslation": "Современные двигатели выделяют гораздо меньше дыма, чем старые.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-091",
+    "word": "absorb",
+    "partOfSpeech": "verb",
+    "translation": "поглощать",
+    "transcription": "/əbˈzɔːb/",
+    "example": "Forests absorb large amounts of carbon dioxide from the air.",
+    "exampleTranslation": "Леса поглощают из воздуха большое количество углекислого газа.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-092",
+    "word": "carbon dioxide",
+    "partOfSpeech": "noun",
+    "translation": "углекислый газ",
+    "transcription": "/ˌkɑːbən daɪˈɒksaɪd/",
+    "example": "The level of carbon dioxide in the atmosphere keeps rising.",
+    "exampleTranslation": "Уровень углекислого газа в атмосфере продолжает расти.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-093",
+    "word": "natural disaster",
+    "partOfSpeech": "noun",
+    "translation": "стихийное бедствие",
+    "transcription": "/ˌnætʃrəl dɪˈzɑːstə/",
+    "example": "The army was sent to help after the natural disaster.",
+    "exampleTranslation": "После стихийного бедствия на помощь отправили армию.",
+    "level": "B1"
+  },
+  {
+    "id": "environment-094",
+    "word": "hurricane",
+    "partOfSpeech": "noun",
+    "translation": "ураган",
+    "transcription": "/ˈhʌrɪkən/",
+    "example": "The hurricane destroyed hundreds of homes along the coast.",
+    "exampleTranslation": "Ураган разрушил сотни домов на побережье.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-095",
+    "word": "wildfire",
+    "partOfSpeech": "noun",
+    "translation": "лесной пожар",
+    "transcription": "/ˈwaɪldfaɪə/",
+    "example": "Strong winds helped the wildfire to spread towards the village.",
+    "exampleTranslation": "Из-за сильного ветра лесной пожар двинулся в сторону деревни.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-096",
+    "word": "heatwave",
+    "partOfSpeech": "noun",
+    "translation": "период сильной жары",
+    "transcription": "/ˈhiːtweɪv/",
+    "example": "Hospitals were busier than usual during the August heatwave.",
+    "exampleTranslation": "Во время августовской жары больницы были загружены сильнее обычного.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-097",
+    "word": "circular economy",
+    "partOfSpeech": "noun",
+    "translation": "экономика замкнутого цикла",
+    "transcription": "/ˌsɜːkjələr ɪˈkɒnəmi/",
+    "example": "In a circular economy, old products become materials for new ones.",
+    "exampleTranslation": "В экономике замкнутого цикла старые вещи становятся сырьём для новых.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-098",
+    "word": "compost",
+    "partOfSpeech": "noun",
+    "translation": "компост",
+    "transcription": "/ˈkɒmpɒst/",
+    "example": "We turn vegetable peelings and dead leaves into compost.",
+    "exampleTranslation": "Мы превращаем овощные очистки и опавшие листья в компост.",
+    "level": "B2"
+  },
+  {
+    "id": "environment-099",
+    "word": "tidal power",
+    "partOfSpeech": "noun",
+    "translation": "энергия приливов",
+    "transcription": "/ˌtaɪdl ˈpaʊə/",
+    "example": "Tidal power is more predictable than energy from the wind.",
+    "exampleTranslation": "Энергия приливов более предсказуема, чем энергия ветра.",
+    "level": "C1"
+  },
+  {
+    "id": "environment-100",
+    "word": "stewardship",
+    "partOfSpeech": "noun",
+    "translation": "ответственное управление, забота",
+    "transcription": "/ˈstjuːədʃɪp/",
+    "example": "The award recognises good stewardship of farmland and woodland.",
+    "exampleTranslation": "Награду вручают за бережное управление сельскими и лесными угодьями.",
+    "level": "C1"
+  }
+]

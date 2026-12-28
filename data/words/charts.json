@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "charts-001",
+    "word": "rise sharply",
+    "partOfSpeech": "phrase",
+    "translation": "резко вырасти",
+    "transcription": "/raɪz ˈʃɑːpli/",
+    "example": "Sales of electric bikes rose sharply between 2018 and 2020.",
+    "exampleTranslation": "С 2018 по 2020 год продажи электровелосипедов резко выросли.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-002",
+    "word": "increase steadily",
+    "partOfSpeech": "phrase",
+    "translation": "стабильно расти",
+    "transcription": "/ɪnˈkriːs ˈstedɪli/",
+    "example": "The number of visitors increased steadily throughout the decade.",
+    "exampleTranslation": "Число посетителей стабильно росло на протяжении всего десятилетия.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-003",
+    "word": "grow rapidly",
+    "partOfSpeech": "phrase",
+    "translation": "быстро расти",
+    "transcription": "/ɡrəʊ ˈræpɪdli/",
+    "example": "Internet use grew rapidly in all four countries after 2000.",
+    "exampleTranslation": "После 2000 года использование интернета быстро росло во всех четырёх странах.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-004",
+    "word": "climb",
+    "partOfSpeech": "verb",
+    "translation": "подниматься (о показателе)",
+    "transcription": "/klaɪm/",
+    "example": "Average rents climbed from four hundred to seven hundred pounds.",
+    "exampleTranslation": "Средняя арендная плата поднялась с четырёхсот до семисот фунтов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-005",
+    "word": "soar",
+    "partOfSpeech": "verb",
+    "translation": "стремительно взлететь",
+    "transcription": "/sɔː/",
+    "example": "Oil prices soared to a record level in the final year.",
+    "exampleTranslation": "В последний год цены на нефть взлетели до рекордного уровня.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-006",
+    "word": "surge",
+    "partOfSpeech": "noun",
+    "translation": "резкий всплеск",
+    "transcription": "/sɜːdʒ/",
+    "example": "There was a surge in online orders during December.",
+    "exampleTranslation": "В декабре произошёл резкий всплеск онлайн-заказов во всех странах.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-007",
+    "word": "upward trend",
+    "partOfSpeech": "noun",
+    "translation": "восходящая тенденция",
+    "transcription": "/ˌʌpwəd ˈtrend/",
+    "example": "Coffee consumption showed a clear upward trend over the period.",
+    "exampleTranslation": "Потребление кофе за этот период демонстрировало явную тенденцию к росту.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-008",
+    "word": "fall dramatically",
+    "partOfSpeech": "phrase",
+    "translation": "резко упасть",
+    "transcription": "/fɔːl drəˈmætɪkli/",
+    "example": "The use of coal fell dramatically in the second half of the century.",
+    "exampleTranslation": "Во второй половине века использование угля резко сократилось.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-009",
+    "word": "decline gradually",
+    "partOfSpeech": "phrase",
+    "translation": "постепенно снижаться",
+    "transcription": "/dɪˈklaɪn ˈɡrædʒuəli/",
+    "example": "Newspaper sales declined gradually in every region from 2005 onwards.",
+    "exampleTranslation": "Начиная с 2005 года продажи газет постепенно снижались во всех регионах.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-010",
+    "word": "drop significantly",
+    "partOfSpeech": "phrase",
+    "translation": "значительно снизиться",
+    "transcription": "/drɒp sɪɡˈnɪfɪkəntli/",
+    "example": "The proportion of smokers dropped significantly among young adults.",
+    "exampleTranslation": "Доля курильщиков среди молодёжи значительно снизилась.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-011",
+    "word": "decrease slightly",
+    "partOfSpeech": "phrase",
+    "translation": "немного уменьшиться",
+    "transcription": "/dɪˈkriːs ˈslaɪtli/",
+    "example": "The figure for Italy decreased slightly in the following year.",
+    "exampleTranslation": "В следующем году показатель Италии немного уменьшился.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-012",
+    "word": "plummet",
+    "partOfSpeech": "verb",
+    "translation": "обвалиться, рухнуть",
+    "transcription": "/ˈplʌmɪt/",
+    "example": "Cinema attendance plummeted when television became common in homes.",
+    "exampleTranslation": "Когда в домах появились телевизоры, посещаемость кинотеатров рухнула.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-013",
+    "word": "dip",
+    "partOfSpeech": "verb",
+    "translation": "ненадолго снизиться",
+    "transcription": "/dɪp/",
+    "example": "Exports dipped briefly in March before rising once more.",
+    "exampleTranslation": "В марте экспорт ненадолго снизился, а затем снова вырос.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-014",
+    "word": "downward trend",
+    "partOfSpeech": "noun",
+    "translation": "нисходящая тенденция",
+    "transcription": "/ˌdaʊnwəd ˈtrend/",
+    "example": "A downward trend can be seen in the number of births.",
+    "exampleTranslation": "В количестве рождений заметна тенденция к снижению.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-015",
+    "word": "sharp decline",
+    "partOfSpeech": "noun",
+    "translation": "резкое снижение",
+    "transcription": "/ˌʃɑːp dɪˈklaɪn/",
+    "example": "The chart shows a sharp decline in letter writing after 1995.",
+    "exampleTranslation": "График показывает, что после 1995 года писем стали писать гораздо меньше.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-016",
+    "word": "slight increase",
+    "partOfSpeech": "noun",
+    "translation": "небольшой рост",
+    "transcription": "/ˌslaɪt ˈɪŋkriːs/",
+    "example": "A slight increase was recorded in the cost of bread.",
+    "exampleTranslation": "Был зафиксирован небольшой рост цены на хлеб.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-017",
+    "word": "steady growth",
+    "partOfSpeech": "noun",
+    "translation": "стабильный рост",
+    "transcription": "/ˌstedi ˈɡrəʊθ/",
+    "example": "After a slow start, the airline enjoyed ten years of steady growth.",
+    "exampleTranslation": "После медленного старта авиакомпания десять лет стабильно росла.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-018",
+    "word": "remain stable",
+    "partOfSpeech": "phrase",
+    "translation": "оставаться стабильным",
+    "transcription": "/rɪˈmeɪn ˈsteɪbl/",
+    "example": "Spending on food remained stable at around twenty per cent.",
+    "exampleTranslation": "Расходы на питание оставались стабильными — около двадцати процентов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-019",
+    "word": "level off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "стабилизироваться",
+    "transcription": "/ˈlevl ɒf/",
+    "example": "The number of users levelled off at about six million.",
+    "exampleTranslation": "Число пользователей стабилизировалось на уровне примерно шести миллионов.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-020",
+    "word": "stay the same",
+    "partOfSpeech": "phrase",
+    "translation": "оставаться прежним",
+    "transcription": "/steɪ ðə seɪm/",
+    "example": "The percentage of people who walk to work stayed the same.",
+    "exampleTranslation": "Процент людей, которые ходят на работу пешком, остался прежним.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-021",
+    "word": "fluctuate",
+    "partOfSpeech": "verb",
+    "translation": "колебаться",
+    "transcription": "/ˈflʌktʃueɪt/",
+    "example": "Rainfall fluctuated between forty and ninety millimetres a month.",
+    "exampleTranslation": "Количество осадков колебалось от сорока до девяноста миллиметров в месяц.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-022",
+    "word": "fluctuation",
+    "partOfSpeech": "noun",
+    "translation": "колебание",
+    "transcription": "/ˌflʌktʃuˈeɪʃn/",
+    "example": "Despite some fluctuation, the overall figure hardly changed.",
+    "exampleTranslation": "Несмотря на некоторые колебания, общий показатель почти не изменился.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-023",
+    "word": "reach a peak",
+    "partOfSpeech": "phrase",
+    "translation": "достичь максимума",
+    "transcription": "/riːtʃ ə piːk/",
+    "example": "Visitor numbers reached a peak of two million in August.",
+    "exampleTranslation": "В августе число посетителей достигло максимума — двух миллионов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-024",
+    "word": "peak at",
+    "partOfSpeech": "phrasal verb",
+    "translation": "достичь максимума на уровне",
+    "transcription": "/piːk ət/",
+    "example": "Unemployment peaked at twelve per cent in the winter of 1993.",
+    "exampleTranslation": "Зимой 1993 года безработица достигла максимума — двенадцати процентов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-025",
+    "word": "hit a low",
+    "partOfSpeech": "phrase",
+    "translation": "достичь минимума",
+    "transcription": "/hɪt ə ləʊ/",
+    "example": "Wheat production hit a low of five million tonnes in 1998.",
+    "exampleTranslation": "В 1998 году производство пшеницы упало до минимума — пяти миллионов тонн.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-026",
+    "word": "reach the lowest point",
+    "partOfSpeech": "phrase",
+    "translation": "достичь самой низкой точки",
+    "transcription": "/riːtʃ ðə ˈləʊɪst pɔɪnt/",
+    "example": "Ticket sales reached the lowest point in the middle of winter.",
+    "exampleTranslation": "Продажи билетов достигли самой низкой точки в середине зимы.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-027",
+    "word": "recover",
+    "partOfSpeech": "verb",
+    "translation": "восстановиться (о показателе)",
+    "transcription": "/rɪˈkʌvə/",
+    "example": "After falling for two years, car production began to recover.",
+    "exampleTranslation": "После двух лет падения производство автомобилей начало восстанавливаться.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-028",
+    "word": "double",
+    "partOfSpeech": "verb",
+    "translation": "удвоиться",
+    "transcription": "/ˈdʌbl/",
+    "example": "The number of students from abroad doubled in just five years.",
+    "exampleTranslation": "Всего за пять лет число иностранных студентов удвоилось.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-029",
+    "word": "triple",
+    "partOfSpeech": "verb",
+    "translation": "утроиться",
+    "transcription": "/ˈtrɪpl/",
+    "example": "Energy use in the region almost tripled between 1970 and 2010.",
+    "exampleTranslation": "С 1970 по 2010 год потребление энергии в регионе почти утроилось.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-030",
+    "word": "halve",
+    "partOfSpeech": "verb",
+    "translation": "сократиться вдвое",
+    "transcription": "/hɑːv/",
+    "example": "Better design has halved the amount of water each machine uses.",
+    "exampleTranslation": "Благодаря улучшенной конструкции каждая машина расходует вдвое меньше воды.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-031",
+    "word": "account for",
+    "partOfSpeech": "phrasal verb",
+    "translation": "составлять (долю)",
+    "transcription": "/əˈkaʊnt fɔː/",
+    "example": "Housing accounts for almost a third of the average family's spending.",
+    "exampleTranslation": "На жильё приходится почти треть расходов средней семьи.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-032",
+    "word": "make up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "составлять",
+    "transcription": "/meɪk ʌp/",
+    "example": "Women make up sixty per cent of the students in this subject.",
+    "exampleTranslation": "Женщины составляют шестьдесят процентов студентов этой специальности.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-033",
+    "word": "constitute",
+    "partOfSpeech": "verb",
+    "translation": "составлять, представлять собой",
+    "transcription": "/ˈkɒnstɪtjuːt/",
+    "example": "Tourists from Germany constitute the largest group of guests.",
+    "exampleTranslation": "Самую большую группу гостей составляют туристы из Германии.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-034",
+    "word": "comprise",
+    "partOfSpeech": "verb",
+    "translation": "состоять из, включать",
+    "transcription": "/kəmˈpraɪz/",
+    "example": "The survey comprises answers from four different age groups.",
+    "exampleTranslation": "Опрос включает ответы четырёх разных возрастных групп.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-035",
+    "word": "represent",
+    "partOfSpeech": "verb",
+    "translation": "представлять, показывать",
+    "transcription": "/ˌreprɪˈzent/",
+    "example": "The blue line represents the number of trains that arrived late.",
+    "exampleTranslation": "Синяя линия показывает количество опоздавших поездов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-036",
+    "word": "illustrate",
+    "partOfSpeech": "verb",
+    "translation": "иллюстрировать, показывать",
+    "transcription": "/ˈɪləstreɪt/",
+    "example": "The two pie charts illustrate how water was used in 2000 and 2020.",
+    "exampleTranslation": "Две круговые диаграммы показывают, как расходовали воду в 2000 и 2020 годах.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-037",
+    "word": "compare",
+    "partOfSpeech": "verb",
+    "translation": "сравнивать",
+    "transcription": "/kəmˈpeə/",
+    "example": "The table compares the price of petrol in six European countries.",
+    "exampleTranslation": "В таблице сравниваются цены на бензин в шести европейских странах.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-038",
+    "word": "line graph",
+    "partOfSpeech": "noun",
+    "translation": "линейный график",
+    "transcription": "/ˈlaɪn ɡrɑːf/",
+    "example": "The line graph shows changes in population over fifty years.",
+    "exampleTranslation": "Линейный график показывает изменения численности населения за пятьдесят лет.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-039",
+    "word": "bar chart",
+    "partOfSpeech": "noun",
+    "translation": "столбчатая диаграмма",
+    "transcription": "/ˈbɑː tʃɑːt/",
+    "example": "The bar chart gives information about favourite sports in Australia.",
+    "exampleTranslation": "Столбчатая диаграмма даёт сведения о любимых видах спорта в Австралии.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-040",
+    "word": "pie chart",
+    "partOfSpeech": "noun",
+    "translation": "круговая диаграмма",
+    "transcription": "/ˈpaɪ tʃɑːt/",
+    "example": "According to the pie chart, half the budget goes on salaries.",
+    "exampleTranslation": "Судя по круговой диаграмме, половина бюджета уходит на зарплаты.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-041",
+    "word": "flow chart",
+    "partOfSpeech": "noun",
+    "translation": "блок-схема",
+    "transcription": "/ˈfləʊ tʃɑːt/",
+    "example": "The flow chart describes how recycled paper is made.",
+    "exampleTranslation": "Блок-схема описывает, как делают бумагу из вторсырья.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-042",
+    "word": "figure",
+    "partOfSpeech": "noun",
+    "translation": "цифра, показатель",
+    "transcription": "/ˈfɪɡə/",
+    "example": "The figure for France was slightly higher than for Spain.",
+    "exampleTranslation": "Показатель Франции был немного выше, чем у Испании.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-043",
+    "word": "percentage",
+    "partOfSpeech": "noun",
+    "translation": "процент, процентная доля",
+    "transcription": "/pəˈsentɪdʒ/",
+    "example": "The percentage of homes with a computer reached ninety in 2015.",
+    "exampleTranslation": "В 2015 году доля домов с компьютером достигла девяноста процентов.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-044",
+    "word": "proportion",
+    "partOfSpeech": "noun",
+    "translation": "доля",
+    "transcription": "/prəˈpɔːʃn/",
+    "example": "A larger proportion of men than women chose to study physics.",
+    "exampleTranslation": "Изучать физику решила большая доля мужчин, чем женщин.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-045",
+    "word": "the majority of",
+    "partOfSpeech": "phrase",
+    "translation": "большинство",
+    "transcription": "/ðə məˈdʒɒrəti əv/",
+    "example": "The majority of workers travelled to the office by car.",
+    "exampleTranslation": "Большинство работников добиралось до офиса на машине.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-046",
+    "word": "the vast majority",
+    "partOfSpeech": "phrase",
+    "translation": "подавляющее большинство",
+    "transcription": "/ðə ˌvɑːst məˈdʒɒrəti/",
+    "example": "In 1950 the vast majority still lived in the countryside.",
+    "exampleTranslation": "В 1950 году подавляющее большинство ещё жило в сельской местности.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-047",
+    "word": "a small minority",
+    "partOfSpeech": "phrase",
+    "translation": "незначительное меньшинство",
+    "transcription": "/ə ˌsmɔːl maɪˈnɒrəti/",
+    "example": "Only a small minority of pensioners used the internet daily.",
+    "exampleTranslation": "Лишь незначительное меньшинство пенсионеров ежедневно пользовалось интернетом.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-048",
+    "word": "a quarter of",
+    "partOfSpeech": "phrase",
+    "translation": "четверть",
+    "transcription": "/ə ˈkwɔːtər əv/",
+    "example": "About a quarter of the land is covered by forest.",
+    "exampleTranslation": "Около четверти территории страны покрыто густым лесом.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-049",
+    "word": "three times as many",
+    "partOfSpeech": "phrase",
+    "translation": "в три раза больше",
+    "transcription": "/ˌθriː ˈtaɪmz əz ˌmeni/",
+    "example": "Germany produced three times as many cars as Italy.",
+    "exampleTranslation": "Германия произвела в три раза больше автомобилей, чем Италия.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-050",
+    "word": "twice as high as",
+    "partOfSpeech": "phrase",
+    "translation": "вдвое выше, чем",
+    "transcription": "/ˌtwaɪs əz ˈhaɪ əz/",
+    "example": "The rate in cities was twice as high as in villages.",
+    "exampleTranslation": "В городах показатель был вдвое выше, чем в деревнях.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-051",
+    "word": "approximately",
+    "partOfSpeech": "adverb",
+    "translation": "приблизительно",
+    "transcription": "/əˈprɒksɪmətli/",
+    "example": "The whole process takes approximately three weeks to complete.",
+    "exampleTranslation": "Весь процесс занимает приблизительно три недели от начала до конца.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-052",
+    "word": "roughly",
+    "partOfSpeech": "adverb",
+    "translation": "примерно",
+    "transcription": "/ˈrʌfli/",
+    "example": "Roughly one in five people chose the cheapest option.",
+    "exampleTranslation": "Примерно каждый пятый выбрал самый дешёвый вариант.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-053",
+    "word": "just under",
+    "partOfSpeech": "phrase",
+    "translation": "чуть меньше",
+    "transcription": "/ˌdʒʌst ˈʌndə/",
+    "example": "Just under half of all tourists arrived by plane.",
+    "exampleTranslation": "Чуть меньше половины всех туристов прибыло на самолёте.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-054",
+    "word": "just over",
+    "partOfSpeech": "phrase",
+    "translation": "чуть больше",
+    "transcription": "/ˌdʒʌst ˈəʊvə/",
+    "example": "The final total was just over eight thousand tonnes.",
+    "exampleTranslation": "Итоговый показатель составил чуть больше восьми тысяч тонн.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-055",
+    "word": "considerably",
+    "partOfSpeech": "adverb",
+    "translation": "значительно",
+    "transcription": "/kənˈsɪdərəbli/",
+    "example": "Beef was considerably more expensive than chicken in every year shown.",
+    "exampleTranslation": "В каждом из показанных годов говядина была значительно дороже курицы.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-056",
+    "word": "marginally",
+    "partOfSpeech": "adverb",
+    "translation": "незначительно, чуть",
+    "transcription": "/ˈmɑːdʒɪnəli/",
+    "example": "Girls performed marginally better than boys in mathematics.",
+    "exampleTranslation": "По математике девочки показали результаты чуть лучше, чем мальчики.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-057",
+    "word": "substantial",
+    "partOfSpeech": "adjective",
+    "translation": "существенный",
+    "transcription": "/səbˈstænʃl/",
+    "example": "There was a substantial difference between the two age groups.",
+    "exampleTranslation": "Между двумя возрастными группами была существенная разница.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-058",
+    "word": "noticeable",
+    "partOfSpeech": "adjective",
+    "translation": "заметный",
+    "transcription": "/ˈnəʊtɪsəbl/",
+    "example": "The most noticeable change took place in the final decade.",
+    "exampleTranslation": "Самое заметное изменение произошло в последнее десятилетие.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-059",
+    "word": "negligible",
+    "partOfSpeech": "adjective",
+    "translation": "ничтожно малый",
+    "transcription": "/ˈneɡlɪdʒəbl/",
+    "example": "The amount of energy from solar power was negligible in 1990.",
+    "exampleTranslation": "В 1990 году доля солнечной энергии была ничтожно мала.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-060",
+    "word": "respectively",
+    "partOfSpeech": "adverb",
+    "translation": "соответственно",
+    "transcription": "/rɪˈspektɪvli/",
+    "example": "Tea and coffee made up forty and thirty per cent respectively.",
+    "exampleTranslation": "На чай и кофе приходилось сорок и тридцать процентов соответственно.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-061",
+    "word": "in contrast to",
+    "partOfSpeech": "phrase",
+    "translation": "в отличие от",
+    "transcription": "/ɪn ˈkɒntrɑːst tə/",
+    "example": "In contrast to Japan, India had a very young population.",
+    "exampleTranslation": "В отличие от Японии, в Индии было очень молодое население.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-062",
+    "word": "whereas",
+    "partOfSpeech": "conjunction",
+    "translation": "тогда как",
+    "transcription": "/ˌweərˈæz/",
+    "example": "Older people preferred radio, whereas teenagers chose video.",
+    "exampleTranslation": "Пожилые люди предпочитали радио, тогда как подростки выбирали видео.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-063",
+    "word": "similarly",
+    "partOfSpeech": "adverb",
+    "translation": "аналогично",
+    "transcription": "/ˈsɪmələli/",
+    "example": "Similarly, the number of bus passengers fell in the same year.",
+    "exampleTranslation": "Аналогично в том же году снизилось число пассажиров автобусов.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-064",
+    "word": "compared with",
+    "partOfSpeech": "phrase",
+    "translation": "по сравнению с",
+    "transcription": "/kəmˈpeəd wɪð/",
+    "example": "Compared with 1990, twice as many families owned two cars.",
+    "exampleTranslation": "По сравнению с 1990 годом вдвое больше семей имело две машины.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-065",
+    "word": "exceed",
+    "partOfSpeech": "verb",
+    "translation": "превышать",
+    "transcription": "/ɪkˈsiːd/",
+    "example": "Imports exceeded exports for the first time in 2008.",
+    "exampleTranslation": "В 2008 году импорт впервые превысил экспорт.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-066",
+    "word": "overtake the figure for",
+    "partOfSpeech": "phrase",
+    "translation": "обогнать по показателю",
+    "transcription": "/ˌəʊvəˈteɪk ðə ˈfɪɡə fɔː/",
+    "example": "By 2015 mobile sales had overtaken the figure for landlines.",
+    "exampleTranslation": "К 2015 году продажи мобильных обогнали показатель стационарных телефонов.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-067",
+    "word": "outnumber",
+    "partOfSpeech": "verb",
+    "translation": "превосходить численно",
+    "transcription": "/ˌaʊtˈnʌmbə/",
+    "example": "Female students outnumbered male students in most subjects.",
+    "exampleTranslation": "На большинстве специальностей студенток было больше, чем студентов.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-068",
+    "word": "rank first",
+    "partOfSpeech": "phrase",
+    "translation": "занимать первое место",
+    "transcription": "/ræŋk fɜːst/",
+    "example": "Norway ranked first in the table with a score of ninety.",
+    "exampleTranslation": "Норвегия заняла первое место в таблице с результатом девяносто баллов.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-069",
+    "word": "be predicted to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "по прогнозам, должен",
+    "transcription": "/bi prɪˈdɪktɪd tə/",
+    "example": "The number of elderly people is predicted to rise until 2050.",
+    "exampleTranslation": "По прогнозам, число пожилых людей будет расти до 2050 года.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-070",
+    "word": "be expected to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "ожидается, что",
+    "transcription": "/bi ɪkˈspektɪd tə/",
+    "example": "Demand for water is expected to grow by a third.",
+    "exampleTranslation": "Ожидается, что спрос на воду вырастет на треть.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-071",
+    "word": "projection",
+    "partOfSpeech": "noun",
+    "translation": "прогноз (расчётный)",
+    "transcription": "/prəˈdʒekʃn/",
+    "example": "The projection for 2040 suggests a much smaller workforce.",
+    "exampleTranslation": "Согласно прогнозу на 2040 год, работников станет гораздо меньше.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-072",
+    "word": "overall",
+    "partOfSpeech": "adverb",
+    "translation": "в целом",
+    "transcription": "/ˌəʊvərˈɔːl/",
+    "example": "Overall, spending on leisure rose while spending on food fell.",
+    "exampleTranslation": "В целом расходы на досуг выросли, а расходы на еду снизились.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-073",
+    "word": "throughout the period",
+    "partOfSpeech": "phrase",
+    "translation": "на протяжении всего периода",
+    "transcription": "/θruːˈaʊt ðə ˈpɪəriəd/",
+    "example": "The United States remained the leader throughout the period.",
+    "exampleTranslation": "На протяжении всего периода лидером оставались Соединённые Штаты.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-074",
+    "word": "the first stage",
+    "partOfSpeech": "phrase",
+    "translation": "первый этап",
+    "transcription": "/ðə ˌfɜːst ˈsteɪdʒ/",
+    "example": "In the first stage, the clay is dug out of the ground.",
+    "exampleTranslation": "На первом этапе глину выкапывают из земли.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-075",
+    "word": "subsequently",
+    "partOfSpeech": "adverb",
+    "translation": "впоследствии, затем",
+    "transcription": "/ˈsʌbsɪkwəntli/",
+    "example": "The bricks are dried and subsequently heated in a large oven.",
+    "exampleTranslation": "Кирпичи сушат, а затем обжигают в большой печи.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-076",
+    "word": "raw material",
+    "partOfSpeech": "noun",
+    "translation": "сырьё",
+    "transcription": "/ˌrɔː məˈtɪəriəl/",
+    "example": "The raw material is delivered to the factory by lorry.",
+    "exampleTranslation": "Сырьё доставляют на фабрику грузовиками с соседнего карьера.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-077",
+    "word": "step",
+    "partOfSpeech": "noun",
+    "translation": "шаг, этап",
+    "transcription": "/step/",
+    "example": "The next step is to remove the seeds from the cotton.",
+    "exampleTranslation": "Следующий шаг — отделить семена от хлопка.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-078",
+    "word": "at the same time",
+    "partOfSpeech": "phrase",
+    "translation": "в то же время",
+    "transcription": "/ət ðə ˌseɪm ˈtaɪm/",
+    "example": "At the same time, the number of small farms fell by half.",
+    "exampleTranslation": "В то же время число мелких ферм сократилось вдвое.",
+    "level": "B1"
+  },
+  {
+    "id": "charts-079",
+    "word": "prior to",
+    "partOfSpeech": "phrase",
+    "translation": "до, перед",
+    "transcription": "/ˈpraɪə tə/",
+    "example": "The beans are washed in cold water prior to roasting.",
+    "exampleTranslation": "Перед обжаркой зёрна моют в холодной воде.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-080",
+    "word": "once",
+    "partOfSpeech": "conjunction",
+    "translation": "как только, после того как",
+    "transcription": "/wʌns/",
+    "example": "Once the mixture has cooled, it is poured into bottles.",
+    "exampleTranslation": "Как только смесь остынет, её разливают по бутылкам.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-081",
+    "word": "eventually",
+    "partOfSpeech": "adverb",
+    "translation": "в итоге, со временем",
+    "transcription": "/ɪˈventʃuəli/",
+    "example": "The young fish eventually return to the river to lay eggs.",
+    "exampleTranslation": "Со временем молодые рыбы возвращаются в реку, чтобы отложить икру.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-082",
+    "word": "consist of",
+    "partOfSpeech": "phrasal verb",
+    "translation": "состоять из",
+    "transcription": "/kənˈsɪst əv/",
+    "example": "The process consists of seven stages, beginning with the harvest.",
+    "exampleTranslation": "Процесс состоит из семи этапов и начинается со сбора урожая.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-083",
+    "word": "involve",
+    "partOfSpeech": "verb",
+    "translation": "включать в себя",
+    "transcription": "/ɪnˈvɒlv/",
+    "example": "The final stage involves packing the tea into small boxes.",
+    "exampleTranslation": "Последний этап включает упаковку чая в маленькие коробки.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-084",
+    "word": "be followed by",
+    "partOfSpeech": "phrasal verb",
+    "translation": "сопровождаться далее, сменяться",
+    "transcription": "/bi ˈfɒləʊd baɪ/",
+    "example": "A slow rise was followed by a sudden fall in 2009.",
+    "exampleTranslation": "За медленным ростом в 2009 году последовало внезапное падение.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-085",
+    "word": "be transported to",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть доставленным в",
+    "transcription": "/bi trænˈspɔːtɪd tə/",
+    "example": "The fresh milk is transported to the dairy within a day.",
+    "exampleTranslation": "Свежее молоко в течение суток доставляют на молокозавод.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-086",
+    "word": "be heated",
+    "partOfSpeech": "verb",
+    "translation": "нагреваться (в процессе)",
+    "transcription": "/bi ˈhiːtɪd/",
+    "example": "The sand is heated until it turns into liquid glass.",
+    "exampleTranslation": "Песок нагревают, пока он не превратится в жидкое стекло.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-087",
+    "word": "be mixed with",
+    "partOfSpeech": "phrasal verb",
+    "translation": "смешиваться с",
+    "transcription": "/bi mɪkst wɪð/",
+    "example": "The powder is mixed with water to form a thick paste.",
+    "exampleTranslation": "Порошок смешивают с водой до густой пасты.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-088",
+    "word": "be crushed",
+    "partOfSpeech": "verb",
+    "translation": "измельчаться",
+    "transcription": "/bi krʌʃt/",
+    "example": "The olives are crushed soon after they are picked.",
+    "exampleTranslation": "Оливки измельчают вскоре после сбора, чтобы сохранить вкус.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-089",
+    "word": "be filtered",
+    "partOfSpeech": "verb",
+    "translation": "фильтроваться",
+    "transcription": "/bi ˈfɪltəd/",
+    "example": "The liquid is filtered twice before it leaves the tank.",
+    "exampleTranslation": "Прежде чем покинуть резервуар, жидкость дважды фильтруется.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-090",
+    "word": "be packaged",
+    "partOfSpeech": "verb",
+    "translation": "упаковываться",
+    "transcription": "/bi ˈpækɪdʒd/",
+    "example": "The biscuits are packaged by machine and sent to shops.",
+    "exampleTranslation": "Печенье упаковывают на автомате и отправляют в магазины.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-091",
+    "word": "be stored",
+    "partOfSpeech": "verb",
+    "translation": "храниться",
+    "transcription": "/bi stɔːd/",
+    "example": "The cheese is stored in a cool cellar for six months.",
+    "exampleTranslation": "Сыр полгода хранится в прохладном подвале.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-092",
+    "word": "evaporate",
+    "partOfSpeech": "verb",
+    "translation": "испаряться",
+    "transcription": "/ɪˈvæpəreɪt/",
+    "example": "Water evaporates from the sea and rises into the air.",
+    "exampleTranslation": "Вода испаряется с поверхности моря и поднимается в воздух.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-093",
+    "word": "condense",
+    "partOfSpeech": "verb",
+    "translation": "конденсироваться",
+    "transcription": "/kənˈdens/",
+    "example": "The steam condenses into drops when it touches the cold lid.",
+    "exampleTranslation": "Касаясь холодной крышки, пар конденсируется в капли.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-094",
+    "word": "life cycle",
+    "partOfSpeech": "noun",
+    "translation": "жизненный цикл",
+    "transcription": "/ˈlaɪf ˌsaɪkl/",
+    "example": "The diagram shows four stages in the life cycle of a butterfly.",
+    "exampleTranslation": "На схеме показаны четыре стадии жизненного цикла бабочки.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-095",
+    "word": "end product",
+    "partOfSpeech": "noun",
+    "translation": "конечный продукт",
+    "transcription": "/ˌend ˈprɒdʌkt/",
+    "example": "The end product is a strong sheet of brown paper.",
+    "exampleTranslation": "Конечный продукт — прочный лист коричневой бумаги.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-096",
+    "word": "annual",
+    "partOfSpeech": "adjective",
+    "translation": "ежегодный, годовой",
+    "transcription": "/ˈænjuəl/",
+    "example": "The annual income of farmers changed little over the decade.",
+    "exampleTranslation": "Годовой доход фермеров за десятилетие изменился мало.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-097",
+    "word": "trend",
+    "partOfSpeech": "noun",
+    "translation": "тенденция",
+    "transcription": "/trend/",
+    "example": "The opposite trend can be seen in the figures for Brazil.",
+    "exampleTranslation": "В показателях Бразилии видна противоположная тенденция.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-098",
+    "word": "rate",
+    "partOfSpeech": "noun",
+    "translation": "темп, уровень",
+    "transcription": "/reɪt/",
+    "example": "The number of phones grew at a faster rate than expected.",
+    "exampleTranslation": "Количество телефонов росло более быстрыми темпами, чем ожидалось.",
+    "level": "B2"
+  },
+  {
+    "id": "charts-099",
+    "word": "output",
+    "partOfSpeech": "noun",
+    "translation": "объём производства",
+    "transcription": "/ˈaʊtpʊt/",
+    "example": "The output of the mine fell to half its earlier level.",
+    "exampleTranslation": "Объём добычи на шахте упал вдвое по сравнению с прежним уровнем.",
+    "level": "C1"
+  },
+  {
+    "id": "charts-100",
+    "word": "gap",
+    "partOfSpeech": "noun",
+    "translation": "разрыв",
+    "transcription": "/ɡæp/",
+    "example": "The gap between the two countries narrowed after 2005.",
+    "exampleTranslation": "После 2005 года разрыв между двумя странами сократился.",
+    "level": "B2"
+  }
+]

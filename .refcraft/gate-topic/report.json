@@ -1,0 +1,24 @@
+{
+ "fails": [
+  {
+   "id": "font-not-loaded",
+   "where": "Jost Variable",
+   "fix": "self-host or link the font; the page is showing a fallback",
+   "width": "1440x900"
+  },
+  {
+   "id": "font-not-loaded",
+   "where": "Source Sans 3 Variable",
+   "fix": "self-host or link the font; the page is showing a fallback",
+   "width": "1440x900"
+  }
+ ],
+ "warns": [
+  {
+   "id": "tap-size",
+   "where": "div.mx-auto button.sr-only.focus:not-sr-only",
+   "fix": "touch targets at least 40x40px",
+   "width": "390x844"
+  }
+ ]
+}

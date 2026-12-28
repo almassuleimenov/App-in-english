@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "shopping-001",
+    "word": "consumer",
+    "partOfSpeech": "noun",
+    "translation": "потребитель",
+    "transcription": "/kənˈsjuːmə/",
+    "example": "The average consumer now compares prices online before buying.",
+    "exampleTranslation": "Сейчас среднестатистический потребитель перед покупкой сравнивает цены в интернете.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-002",
+    "word": "consumerism",
+    "partOfSpeech": "noun",
+    "translation": "консьюмеризм, культура потребления",
+    "transcription": "/kənˈsjuːmərɪzəm/",
+    "example": "Consumerism encourages people to replace things that still work.",
+    "exampleTranslation": "Культура потребления подталкивает людей менять вещи, которые ещё исправны.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-003",
+    "word": "consumer goods",
+    "partOfSpeech": "noun",
+    "translation": "потребительские товары",
+    "transcription": "/kənˈsjuːmə ɡʊdz/",
+    "example": "Demand for consumer goods always rises before the holidays.",
+    "exampleTranslation": "Перед праздниками спрос на потребительские товары всегда растёт.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-004",
+    "word": "shopping centre",
+    "partOfSpeech": "noun",
+    "translation": "торговый центр",
+    "transcription": "/ˈʃɒpɪŋ ˌsentə/",
+    "example": "The new shopping centre has more than two hundred shops.",
+    "exampleTranslation": "В новом торговом центре более двухсот магазинов.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-005",
+    "word": "department store",
+    "partOfSpeech": "noun",
+    "translation": "универмаг",
+    "transcription": "/dɪˈpɑːtmənt stɔː/",
+    "example": "She bought the lamp in a department store on Oxford Street.",
+    "exampleTranslation": "Она купила лампу в универмаге на Оксфорд-стрит.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-006",
+    "word": "corner shop",
+    "partOfSpeech": "noun",
+    "translation": "магазинчик у дома",
+    "transcription": "/ˌkɔːnə ˈʃɒp/",
+    "example": "The corner shop sells everything from milk to light bulbs.",
+    "exampleTranslation": "В магазинчике у дома продаётся всё, от молока до лампочек.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-007",
+    "word": "chain store",
+    "partOfSpeech": "noun",
+    "translation": "сетевой магазин",
+    "transcription": "/ˈtʃeɪn stɔː/",
+    "example": "Every town seems to have the same chain store.",
+    "exampleTranslation": "Кажется, в каждом городе есть один и тот же сетевой магазин.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-008",
+    "word": "retailer",
+    "partOfSpeech": "noun",
+    "translation": "розничный продавец, магазин",
+    "transcription": "/ˈriːteɪlə/",
+    "example": "The clothing retailer plans to close thirty branches this year.",
+    "exampleTranslation": "В этом году магазин одежды планирует закрыть тридцать филиалов.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-009",
+    "word": "wholesale",
+    "partOfSpeech": "adjective",
+    "translation": "оптовый",
+    "transcription": "/ˈhəʊlseɪl/",
+    "example": "Restaurants buy their vegetables at wholesale prices before dawn.",
+    "exampleTranslation": "Рестораны закупают овощи по оптовым ценам ещё до рассвета.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-010",
+    "word": "online shopping",
+    "partOfSpeech": "noun",
+    "translation": "покупки в интернете",
+    "transcription": "/ˌɒnlaɪn ˈʃɒpɪŋ/",
+    "example": "Online shopping saves time but creates a lot of packaging.",
+    "exampleTranslation": "Покупки в интернете экономят время, но создают много упаковочного мусора.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-011",
+    "word": "bargain",
+    "partOfSpeech": "noun",
+    "translation": "выгодная покупка",
+    "transcription": "/ˈbɑːɡən/",
+    "example": "This leather jacket was a bargain at only forty pounds.",
+    "exampleTranslation": "Эта кожаная куртка всего за сорок фунтов оказалась выгодной покупкой.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-012",
+    "word": "discount",
+    "partOfSpeech": "noun",
+    "translation": "скидка",
+    "transcription": "/ˈdɪskaʊnt/",
+    "example": "Students receive a ten per cent discount on all books.",
+    "exampleTranslation": "Студенты получают десятипроцентную скидку на все книги.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-013",
+    "word": "special offer",
+    "partOfSpeech": "noun",
+    "translation": "специальное предложение",
+    "transcription": "/ˌspeʃl ˈɒfə/",
+    "example": "The special offer ends on Sunday, so order soon.",
+    "exampleTranslation": "Специальное предложение действует до воскресенья, поэтому поторопитесь с заказом.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-014",
+    "word": "value for money",
+    "partOfSpeech": "phrase",
+    "translation": "хорошее соотношение цены и качества",
+    "transcription": "/ˌvæljuː fə ˈmʌni/",
+    "example": "The set lunch is excellent value for money.",
+    "exampleTranslation": "Комплексный обед полностью стоит своих денег в этом кафе.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-015",
+    "word": "overpriced",
+    "partOfSpeech": "adjective",
+    "translation": "слишком дорогой",
+    "transcription": "/ˌəʊvəˈpraɪst/",
+    "example": "Food at the airport is overpriced and rarely fresh.",
+    "exampleTranslation": "Еда в аэропорту слишком дорогая и редко бывает свежей.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-016",
+    "word": "reasonable price",
+    "partOfSpeech": "noun",
+    "translation": "приемлемая цена",
+    "transcription": "/ˌriːznəbl ˈpraɪs/",
+    "example": "You can still find a good winter coat at a reasonable price.",
+    "exampleTranslation": "Хорошее зимнее пальто всё ещё можно найти по приемлемой цене.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-017",
+    "word": "afford",
+    "partOfSpeech": "verb",
+    "translation": "позволить себе",
+    "transcription": "/əˈfɔːd/",
+    "example": "We cannot afford a new sofa until next summer.",
+    "exampleTranslation": "До следующего лета мы не можем позволить себе новый диван.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-018",
+    "word": "purchase",
+    "partOfSpeech": "verb",
+    "translation": "приобретать",
+    "transcription": "/ˈpɜːtʃəs/",
+    "example": "Customers may purchase up to four tickets at a time.",
+    "exampleTranslation": "Покупатели могут приобрести не больше четырёх билетов за раз.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-019",
+    "word": "receipt",
+    "partOfSpeech": "noun",
+    "translation": "чек",
+    "transcription": "/rɪˈsiːt/",
+    "example": "Keep the receipt in case the shoes do not fit.",
+    "exampleTranslation": "Сохраните чек на случай, если туфли не подойдут.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-020",
+    "word": "refund",
+    "partOfSpeech": "noun",
+    "translation": "возврат денег",
+    "transcription": "/ˈriːfʌnd/",
+    "example": "The shop refused to give me a full refund.",
+    "exampleTranslation": "В магазине отказались вернуть мне полную стоимость покупки.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-021",
+    "word": "exchange",
+    "partOfSpeech": "verb",
+    "translation": "обменять",
+    "transcription": "/ɪksˈtʃeɪndʒ/",
+    "example": "Can I exchange this shirt for a larger size?",
+    "exampleTranslation": "Можно обменять эту рубашку на размер побольше?",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-022",
+    "word": "faulty",
+    "partOfSpeech": "adjective",
+    "translation": "неисправный, бракованный",
+    "transcription": "/ˈfɔːlti/",
+    "example": "The kettle was faulty, so I took it back.",
+    "exampleTranslation": "Чайник оказался бракованным, поэтому я вернул его в магазин.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-023",
+    "word": "warranty",
+    "partOfSpeech": "noun",
+    "translation": "гарантия (на товар)",
+    "transcription": "/ˈwɒrənti/",
+    "example": "The washing machine comes with a five-year warranty.",
+    "exampleTranslation": "На эту стиральную машину даётся гарантия пять лет.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-024",
+    "word": "checkout",
+    "partOfSpeech": "noun",
+    "translation": "касса",
+    "transcription": "/ˈtʃekaʊt/",
+    "example": "There was a long queue at every checkout on Saturday.",
+    "exampleTranslation": "В субботу к каждой кассе стояла длинная очередь.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-025",
+    "word": "queue",
+    "partOfSpeech": "noun",
+    "translation": "очередь",
+    "transcription": "/kjuː/",
+    "example": "The queue for the new phone stretched round the block.",
+    "exampleTranslation": "Очередь за новым телефоном растянулась вокруг квартала.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-026",
+    "word": "shop assistant",
+    "partOfSpeech": "noun",
+    "translation": "продавец-консультант",
+    "transcription": "/ˈʃɒp əˌsɪstənt/",
+    "example": "The shop assistant helped me to choose a gift for my nephew.",
+    "exampleTranslation": "Продавец помог мне выбрать подарок для племянника.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-027",
+    "word": "customer service",
+    "partOfSpeech": "noun",
+    "translation": "обслуживание покупателей",
+    "transcription": "/ˌkʌstəmə ˈsɜːvɪs/",
+    "example": "Friendly customer service keeps people coming back to small shops.",
+    "exampleTranslation": "Благодаря дружелюбному обслуживанию люди возвращаются в маленькие магазины.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-028",
+    "word": "complaint",
+    "partOfSpeech": "noun",
+    "translation": "жалоба",
+    "transcription": "/kəmˈpleɪnt/",
+    "example": "The manager dealt with my complaint quickly and politely.",
+    "exampleTranslation": "Управляющий быстро и вежливо разобрался с моей жалобой.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-029",
+    "word": "brand",
+    "partOfSpeech": "noun",
+    "translation": "марка, бренд",
+    "transcription": "/brænd/",
+    "example": "This brand of coffee is sold in eighty countries.",
+    "exampleTranslation": "Кофе этой марки продаётся в восьмидесяти странах мира.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-030",
+    "word": "brand loyalty",
+    "partOfSpeech": "noun",
+    "translation": "приверженность бренду",
+    "transcription": "/ˌbrænd ˈlɔɪəlti/",
+    "example": "Free gifts are often used to build brand loyalty.",
+    "exampleTranslation": "Чтобы сформировать приверженность бренду, часто дарят подарки.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-031",
+    "word": "luxury goods",
+    "partOfSpeech": "noun",
+    "translation": "предметы роскоши",
+    "transcription": "/ˈlʌkʃəri ɡʊdz/",
+    "example": "Sales of luxury goods fell sharply during the crisis.",
+    "exampleTranslation": "Во время кризиса продажи предметов роскоши резко упали.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-032",
+    "word": "necessity",
+    "partOfSpeech": "noun",
+    "translation": "предмет первой необходимости",
+    "transcription": "/nəˈsesəti/",
+    "example": "A mobile phone is now a necessity rather than a luxury.",
+    "exampleTranslation": "Мобильный телефон теперь не роскошь, а необходимость.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-033",
+    "word": "advertising",
+    "partOfSpeech": "noun",
+    "translation": "реклама",
+    "transcription": "/ˈædvətaɪzɪŋ/",
+    "example": "Advertising aimed at young children is banned in Sweden.",
+    "exampleTranslation": "Реклама, рассчитанная на маленьких детей, в Швеции запрещена.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-034",
+    "word": "advertisement",
+    "partOfSpeech": "noun",
+    "translation": "рекламное объявление",
+    "transcription": "/ədˈvɜːtɪsmənt/",
+    "example": "The advertisement promised results that were simply impossible.",
+    "exampleTranslation": "Рекламное объявление обещало результаты, которые были просто невозможны.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-035",
+    "word": "misleading",
+    "partOfSpeech": "adjective",
+    "translation": "вводящий в заблуждение",
+    "transcription": "/ˌmɪsˈliːdɪŋ/",
+    "example": "The label is misleading because the juice contains added sugar.",
+    "exampleTranslation": "Этикетка вводит в заблуждение: в соке есть добавленный сахар.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-036",
+    "word": "persuade",
+    "partOfSpeech": "verb",
+    "translation": "убеждать",
+    "transcription": "/pəˈsweɪd/",
+    "example": "Bright packaging can persuade shoppers to try something new.",
+    "exampleTranslation": "Яркая упаковка может убедить покупателей попробовать что-то новое.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-037",
+    "word": "impulse buying",
+    "partOfSpeech": "noun",
+    "translation": "импульсивные покупки",
+    "transcription": "/ˈɪmpʌls ˌbaɪɪŋ/",
+    "example": "Sweets are placed near the till to encourage impulse buying.",
+    "exampleTranslation": "Сладости кладут у кассы, чтобы подтолкнуть к импульсивным покупкам.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-038",
+    "word": "shopaholic",
+    "partOfSpeech": "noun",
+    "translation": "шопоголик",
+    "transcription": "/ˌʃɒpəˈhɒlɪk/",
+    "example": "My cousin is a shopaholic with sixty pairs of trainers.",
+    "exampleTranslation": "Мой двоюродный брат — шопоголик, у него шестьдесят пар кроссовок.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-039",
+    "word": "window shopping",
+    "partOfSpeech": "noun",
+    "translation": "рассматривание витрин",
+    "transcription": "/ˈwɪndəʊ ˌʃɒpɪŋ/",
+    "example": "Window shopping is a cheap way to spend an afternoon.",
+    "exampleTranslation": "Разглядывать витрины — недорогой способ провести полдня в городе.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-040",
+    "word": "shop around",
+    "partOfSpeech": "phrasal verb",
+    "translation": "сравнивать цены в разных магазинах",
+    "transcription": "/ʃɒp əˈraʊnd/",
+    "example": "It pays to shop around before you buy car insurance.",
+    "exampleTranslation": "Прежде чем купить автостраховку, полезно сравнить предложения.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-041",
+    "word": "sell out",
+    "partOfSpeech": "phrasal verb",
+    "translation": "быть распроданным",
+    "transcription": "/sel aʊt/",
+    "example": "Tickets for the final usually sell out within minutes.",
+    "exampleTranslation": "Билеты на финал обычно распродают за несколько минут.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-042",
+    "word": "out of stock",
+    "partOfSpeech": "phrase",
+    "translation": "нет в наличии",
+    "transcription": "/aʊt əv stɒk/",
+    "example": "The size you want is out of stock until Monday.",
+    "exampleTranslation": "Нужного вам размера не будет в наличии до понедельника.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-043",
+    "word": "second-hand",
+    "partOfSpeech": "adjective",
+    "translation": "подержанный",
+    "transcription": "/ˌsekənd ˈhænd/",
+    "example": "She furnished the whole flat with second-hand furniture.",
+    "exampleTranslation": "Она обставила всю квартиру подержанной мебелью из объявлений.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-044",
+    "word": "charity shop",
+    "partOfSpeech": "noun",
+    "translation": "благотворительный магазин",
+    "transcription": "/ˈtʃærəti ʃɒp/",
+    "example": "I found this lovely teapot in a charity shop.",
+    "exampleTranslation": "Этот чудесный чайник я нашла в благотворительном магазине.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-045",
+    "word": "flea market",
+    "partOfSpeech": "noun",
+    "translation": "блошиный рынок",
+    "transcription": "/ˈfliː ˌmɑːkɪt/",
+    "example": "Collectors get to the flea market before six in the morning.",
+    "exampleTranslation": "Коллекционеры приходят на блошиный рынок ещё до шести утра.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-046",
+    "word": "haggle",
+    "partOfSpeech": "verb",
+    "translation": "торговаться",
+    "transcription": "/ˈhæɡl/",
+    "example": "Tourists are expected to haggle over the price of carpets.",
+    "exampleTranslation": "Предполагается, что туристы будут торговаться о цене ковров.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-047",
+    "word": "cash",
+    "partOfSpeech": "noun",
+    "translation": "наличные",
+    "transcription": "/kæʃ/",
+    "example": "Some small cafés and market stalls still accept only cash.",
+    "exampleTranslation": "Некоторые маленькие кафе и рыночные ларьки до сих пор принимают только наличные.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-048",
+    "word": "contactless payment",
+    "partOfSpeech": "noun",
+    "translation": "бесконтактная оплата",
+    "transcription": "/ˌkɒntæktləs ˈpeɪmənt/",
+    "example": "Contactless payment has made buying a coffee almost too easy.",
+    "exampleTranslation": "С бесконтактной оплатой купить кофе стало чуть ли не слишком легко.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-049",
+    "word": "credit card",
+    "partOfSpeech": "noun",
+    "translation": "кредитная карта",
+    "transcription": "/ˈkredɪt kɑːd/",
+    "example": "He paid for the flights with his credit card.",
+    "exampleTranslation": "За авиабилеты он заплатил своей кредитной картой.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-050",
+    "word": "debt",
+    "partOfSpeech": "noun",
+    "translation": "долг",
+    "transcription": "/det/",
+    "example": "Many families fall into debt after an expensive Christmas.",
+    "exampleTranslation": "После дорогого Рождества многие семьи оказываются в долгах.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-051",
+    "word": "save up for",
+    "partOfSpeech": "phrasal verb",
+    "translation": "копить на",
+    "transcription": "/seɪv ʌp fɔː/",
+    "example": "It took me a year to save up for this guitar.",
+    "exampleTranslation": "Чтобы накопить на эту гитару, мне понадобился год.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-052",
+    "word": "budget",
+    "partOfSpeech": "noun",
+    "translation": "бюджет",
+    "transcription": "/ˈbʌdʒɪt/",
+    "example": "Decide on a budget before you start looking at cars.",
+    "exampleTranslation": "Прежде чем смотреть машины, определитесь с бюджетом.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-053",
+    "word": "spending habits",
+    "partOfSpeech": "noun",
+    "translation": "привычки в расходах",
+    "transcription": "/ˈspendɪŋ ˌhæbɪts/",
+    "example": "An app that tracks your spending habits can be a real shock.",
+    "exampleTranslation": "Приложение, которое следит за вашими расходами, может вас по-настоящему шокировать.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-054",
+    "word": "disposable income",
+    "partOfSpeech": "noun",
+    "translation": "свободные деньги, располагаемый доход",
+    "transcription": "/dɪˌspəʊzəbl ˈɪnkʌm/",
+    "example": "Young couples without children often have more disposable income.",
+    "exampleTranslation": "У молодых пар без детей часто больше свободных денег.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-055",
+    "word": "purchasing power",
+    "partOfSpeech": "noun",
+    "translation": "покупательная способность",
+    "transcription": "/ˈpɜːtʃəsɪŋ ˌpaʊə/",
+    "example": "Higher prices have reduced the purchasing power of pensioners.",
+    "exampleTranslation": "Рост цен снизил покупательную способность пенсионеров.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-056",
+    "word": "demand",
+    "partOfSpeech": "noun",
+    "translation": "спрос",
+    "transcription": "/dɪˈmɑːnd/",
+    "example": "Demand for bicycles doubled in the spring of that year.",
+    "exampleTranslation": "Весной того года спрос на велосипеды удвоился.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-057",
+    "word": "supply",
+    "partOfSpeech": "noun",
+    "translation": "предложение, запас",
+    "transcription": "/səˈplaɪ/",
+    "example": "The supply of fresh fish depends on the weather.",
+    "exampleTranslation": "Поставки свежей рыбы полностью зависят от погоды на море.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-058",
+    "word": "throwaway society",
+    "partOfSpeech": "noun",
+    "translation": "общество одноразового потребления",
+    "transcription": "/ˈθrəʊəweɪ səˌsaɪəti/",
+    "example": "In our throwaway society, few people repair broken toasters.",
+    "exampleTranslation": "В нашем обществе одноразового потребления мало кто чинит сломанные тостеры.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-059",
+    "word": "materialistic",
+    "partOfSpeech": "adjective",
+    "translation": "меркантильный, помешанный на вещах",
+    "transcription": "/məˌtɪəriəˈlɪstɪk/",
+    "example": "Some people think that advertising makes children more materialistic.",
+    "exampleTranslation": "Некоторые считают, что из-за рекламы детей больше волнуют вещи.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-060",
+    "word": "status symbol",
+    "partOfSpeech": "noun",
+    "translation": "символ статуса",
+    "transcription": "/ˈsteɪtəs ˌsɪmbl/",
+    "example": "For him, the watch was a status symbol, not a tool.",
+    "exampleTranslation": "Для него часы были символом статуса, а не полезной вещью.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-061",
+    "word": "keep up with trends",
+    "partOfSpeech": "phrase",
+    "translation": "следить за тенденциями",
+    "transcription": "/kiːp ʌp wɪð trendz/",
+    "example": "Small shops find it difficult to keep up with trends.",
+    "exampleTranslation": "Маленьким магазинам трудно поспевать за модными тенденциями.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-062",
+    "word": "fair trade",
+    "partOfSpeech": "noun",
+    "translation": "справедливая торговля",
+    "transcription": "/ˌfeə ˈtreɪd/",
+    "example": "Fair trade guarantees farmers a decent price for their coffee.",
+    "exampleTranslation": "Справедливая торговля гарантирует фермерам достойную цену за кофе.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-063",
+    "word": "ethical consumer",
+    "partOfSpeech": "noun",
+    "translation": "сознательный потребитель",
+    "transcription": "/ˌeθɪkl kənˈsjuːmə/",
+    "example": "An ethical consumer wants to know who made the product.",
+    "exampleTranslation": "Сознательный потребитель хочет знать, кто сделал этот товар.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-064",
+    "word": "locally produced",
+    "partOfSpeech": "adjective",
+    "translation": "местного производства",
+    "transcription": "/ˌləʊkəli prəˈdjuːst/",
+    "example": "The market sells locally produced cheese, bread and honey.",
+    "exampleTranslation": "На рынке продают сыр, хлеб и мёд местного производства.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-065",
+    "word": "packaging",
+    "partOfSpeech": "noun",
+    "translation": "упаковка",
+    "transcription": "/ˈpækɪdʒɪŋ/",
+    "example": "The toy came in far too much packaging.",
+    "exampleTranslation": "Игрушка пришла в слишком большом количестве упаковки.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-066",
+    "word": "delivery",
+    "partOfSpeech": "noun",
+    "translation": "доставка",
+    "transcription": "/dɪˈlɪvəri/",
+    "example": "Delivery is free if you spend over thirty pounds.",
+    "exampleTranslation": "При заказе от тридцати фунтов доставка бесплатная.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-067",
+    "word": "subscription",
+    "partOfSpeech": "noun",
+    "translation": "подписка",
+    "transcription": "/səbˈskrɪpʃn/",
+    "example": "She forgot to cancel her subscription after the free trial.",
+    "exampleTranslation": "После бесплатного пробного периода она забыла отменить подписку.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-068",
+    "word": "customer review",
+    "partOfSpeech": "noun",
+    "translation": "отзыв покупателя",
+    "transcription": "/ˌkʌstəmə rɪˈvjuː/",
+    "example": "One bad customer review can put people off a product.",
+    "exampleTranslation": "Один плохой отзыв покупателя может отпугнуть людей от товара.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-069",
+    "word": "counterfeit",
+    "partOfSpeech": "adjective",
+    "translation": "поддельный",
+    "transcription": "/ˈkaʊntəfɪt/",
+    "example": "Police seized thousands of counterfeit handbags at the port.",
+    "exampleTranslation": "В порту полиция изъяла тысячи поддельных сумок.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-070",
+    "word": "durable",
+    "partOfSpeech": "adjective",
+    "translation": "прочный, долговечный",
+    "transcription": "/ˈdjʊərəbl/",
+    "example": "Wooden toys are more durable than plastic ones.",
+    "exampleTranslation": "Деревянные игрушки прочнее и служат дольше пластиковых.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-071",
+    "word": "high-quality",
+    "partOfSpeech": "adjective",
+    "translation": "высококачественный",
+    "transcription": "/ˌhaɪ ˈkwɒləti/",
+    "example": "The workshop makes high-quality knives that last a lifetime.",
+    "exampleTranslation": "Мастерская делает высококачественные ножи, которые служат всю жизнь.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-072",
+    "word": "product range",
+    "partOfSpeech": "noun",
+    "translation": "ассортимент",
+    "transcription": "/ˈprɒdʌkt reɪndʒ/",
+    "example": "The supermarket has extended its product range to include books.",
+    "exampleTranslation": "Супермаркет расширил ассортимент: теперь там продаются и книги.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-073",
+    "word": "customer satisfaction",
+    "partOfSpeech": "noun",
+    "translation": "удовлетворённость покупателей",
+    "transcription": "/ˌkʌstəmə ˌsætɪsˈfækʃn/",
+    "example": "Every email ends with a short survey about customer satisfaction.",
+    "exampleTranslation": "Каждое письмо заканчивается коротким опросом о том, доволен ли покупатель.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-074",
+    "word": "loyalty card",
+    "partOfSpeech": "noun",
+    "translation": "карта постоянного покупателя",
+    "transcription": "/ˈlɔɪəlti kɑːd/",
+    "example": "My loyalty card gives me a free coffee after nine purchases.",
+    "exampleTranslation": "По карте постоянного покупателя я получаю бесплатный кофе после девяти покупок.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-075",
+    "word": "price tag",
+    "partOfSpeech": "noun",
+    "translation": "ценник",
+    "transcription": "/ˈpraɪs tæɡ/",
+    "example": "He looked at the price tag and quickly put it back.",
+    "exampleTranslation": "Он взглянул на ценник и быстро положил вещь обратно.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-076",
+    "word": "sales tax",
+    "partOfSpeech": "noun",
+    "translation": "налог с продаж",
+    "transcription": "/ˈseɪlz tæks/",
+    "example": "The price on the shelf does not include sales tax.",
+    "exampleTranslation": "Цена на полке указана без учёта налога с продаж.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-077",
+    "word": "at a loss",
+    "partOfSpeech": "phrase",
+    "translation": "в убыток",
+    "transcription": "/ət ə lɒs/",
+    "example": "Supermarkets sometimes sell milk at a loss to attract customers.",
+    "exampleTranslation": "Чтобы привлечь покупателей, супермаркеты иногда продают молоко в убыток.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-078",
+    "word": "cut-price",
+    "partOfSpeech": "adjective",
+    "translation": "продаваемый по сниженной цене",
+    "transcription": "/ˌkʌt ˈpraɪs/",
+    "example": "The shop is full of cut-price electronics from last year.",
+    "exampleTranslation": "В магазине полно прошлогодней электроники по сниженным ценам.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-079",
+    "word": "splash out on",
+    "partOfSpeech": "phrasal verb",
+    "translation": "раскошелиться на",
+    "transcription": "/splæʃ aʊt ɒn/",
+    "example": "We decided to splash out on a weekend by the sea.",
+    "exampleTranslation": "Мы решили раскошелиться на выходные у моря.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-080",
+    "word": "cost a fortune",
+    "partOfSpeech": "phrase",
+    "translation": "стоить целое состояние",
+    "transcription": "/kɒst ə ˈfɔːtʃuːn/",
+    "example": "The wedding dress must have cost a fortune.",
+    "exampleTranslation": "Свадебное платье, должно быть, стоило целое состояние её родителям.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-081",
+    "word": "rip-off",
+    "partOfSpeech": "noun",
+    "translation": "обдираловка",
+    "transcription": "/ˈrɪp ɒf/",
+    "example": "Ten pounds for a sandwich is a complete rip-off.",
+    "exampleTranslation": "Десять фунтов за бутерброд — это настоящая обдираловка.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-082",
+    "word": "retail therapy",
+    "partOfSpeech": "noun",
+    "translation": "шопинг для поднятия настроения",
+    "transcription": "/ˌriːteɪl ˈθerəpi/",
+    "example": "After a bad week, she goes for some retail therapy.",
+    "exampleTranslation": "После тяжёлой недели она поднимает себе настроение покупками.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-083",
+    "word": "essential items",
+    "partOfSpeech": "noun",
+    "translation": "товары первой необходимости",
+    "transcription": "/ɪˌsenʃl ˈaɪtəmz/",
+    "example": "During the storm, shops sold only essential items.",
+    "exampleTranslation": "Во время бури магазины продавали только товары первой необходимости.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-084",
+    "word": "grocery shopping",
+    "partOfSpeech": "noun",
+    "translation": "покупка продуктов",
+    "transcription": "/ˈɡrəʊsəri ˌʃɒpɪŋ/",
+    "example": "I do my grocery shopping late in the evening.",
+    "exampleTranslation": "За продуктами я хожу поздно вечером, когда нет очередей.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-085",
+    "word": "shopping list",
+    "partOfSpeech": "noun",
+    "translation": "список покупок",
+    "transcription": "/ˈʃɒpɪŋ lɪst/",
+    "example": "With a shopping list you waste less food and money.",
+    "exampleTranslation": "Со списком покупок вы тратите впустую меньше еды и денег.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-086",
+    "word": "shoplifting",
+    "partOfSpeech": "noun",
+    "translation": "кража в магазине",
+    "transcription": "/ˈʃɒplɪftɪŋ/",
+    "example": "Cameras were installed after several cases of shoplifting.",
+    "exampleTranslation": "Камеры установили после нескольких случаев краж в магазине.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-087",
+    "word": "customer base",
+    "partOfSpeech": "noun",
+    "translation": "клиентская база",
+    "transcription": "/ˈkʌstəmə beɪs/",
+    "example": "The bakery slowly built up a loyal customer base.",
+    "exampleTranslation": "Пекарня постепенно собрала круг постоянных покупателей в своём районе.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-088",
+    "word": "stall",
+    "partOfSpeech": "noun",
+    "translation": "прилавок, ларёк",
+    "transcription": "/stɔːl/",
+    "example": "He runs a flower stall outside the railway station.",
+    "exampleTranslation": "У него цветочный ларёк возле железнодорожного вокзала.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-089",
+    "word": "vending machine",
+    "partOfSpeech": "noun",
+    "translation": "торговый автомат",
+    "transcription": "/ˈvendɪŋ məˌʃiːn/",
+    "example": "The vending machine in the corridor swallowed my last coin.",
+    "exampleTranslation": "Торговый автомат в коридоре проглотил мою последнюю монету.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-090",
+    "word": "aisle",
+    "partOfSpeech": "noun",
+    "translation": "проход между полками",
+    "transcription": "/aɪl/",
+    "example": "You will find pasta in the third aisle on the left.",
+    "exampleTranslation": "Макароны вы найдёте в третьем проходе слева.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-091",
+    "word": "trolley",
+    "partOfSpeech": "noun",
+    "translation": "тележка",
+    "transcription": "/ˈtrɒli/",
+    "example": "She filled her trolley with food for the whole week.",
+    "exampleTranslation": "Она наполнила тележку продуктами на целую неделю вперёд.",
+    "level": "B1"
+  },
+  {
+    "id": "shopping-092",
+    "word": "self-service",
+    "partOfSpeech": "adjective",
+    "translation": "самообслуживания",
+    "transcription": "/ˌself ˈsɜːvɪs/",
+    "example": "Self-service tills are quicker when you only buy a few things.",
+    "exampleTranslation": "Если покупок мало, на кассах самообслуживания быстрее.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-093",
+    "word": "expiry date",
+    "partOfSpeech": "noun",
+    "translation": "срок годности",
+    "transcription": "/ɪkˈspaɪəri deɪt/",
+    "example": "Always check the expiry date before you buy yoghurt.",
+    "exampleTranslation": "Перед покупкой йогурта всегда проверяйте срок годности.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-094",
+    "word": "buy in bulk",
+    "partOfSpeech": "phrase",
+    "translation": "покупать оптом, впрок",
+    "transcription": "/baɪ ɪn bʌlk/",
+    "example": "It is cheaper to buy in bulk if you have storage space.",
+    "exampleTranslation": "Если есть где хранить, дешевле покупать большими партиями.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-095",
+    "word": "consumer rights",
+    "partOfSpeech": "noun",
+    "translation": "права потребителей",
+    "transcription": "/kənˌsjuːmə ˈraɪts/",
+    "example": "The website explains consumer rights in simple language.",
+    "exampleTranslation": "Этот сайт простым языком объясняет права потребителей.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-096",
+    "word": "product placement",
+    "partOfSpeech": "noun",
+    "translation": "скрытая реклама (в фильмах)",
+    "transcription": "/ˈprɒdʌkt ˌpleɪsmənt/",
+    "example": "Product placement in films is less obvious than ordinary adverts.",
+    "exampleTranslation": "Скрытая реклама в фильмах менее заметна, чем обычные ролики.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-097",
+    "word": "celebrity endorsement",
+    "partOfSpeech": "noun",
+    "translation": "реклама с участием знаменитостей",
+    "transcription": "/səˌlebrəti ɪnˈdɔːsmənt/",
+    "example": "A single celebrity endorsement can double sales overnight.",
+    "exampleTranslation": "Одна реклама со знаменитостью может за сутки удвоить продажи.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-098",
+    "word": "wasteful",
+    "partOfSpeech": "adjective",
+    "translation": "расточительный",
+    "transcription": "/ˈweɪstfl/",
+    "example": "It seems wasteful to throw away clothes after one season.",
+    "exampleTranslation": "Выбрасывать одежду после одного сезона кажется расточительством.",
+    "level": "B2"
+  },
+  {
+    "id": "shopping-099",
+    "word": "frugal",
+    "partOfSpeech": "adjective",
+    "translation": "экономный, бережливый",
+    "transcription": "/ˈfruːɡl/",
+    "example": "My frugal grandmother never threw away a piece of string.",
+    "exampleTranslation": "Моя бережливая бабушка никогда не выбрасывала даже обрывка верёвки.",
+    "level": "C1"
+  },
+  {
+    "id": "shopping-100",
+    "word": "overspend",
+    "partOfSpeech": "verb",
+    "translation": "тратить слишком много",
+    "transcription": "/ˌəʊvəˈspend/",
+    "example": "People tend to overspend when they pay by card.",
+    "exampleTranslation": "Люди склонны тратить слишком много, когда платят картой.",
+    "level": "C1"
+  }
+]

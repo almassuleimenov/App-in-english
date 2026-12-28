@@ -1,0 +1,712 @@
+{
+  "project": {
+    "name": "Карточки IELTS",
+    "brief": "Мобильное PWA: 1700 слов карточками",
+    "audience": "Русскоязычные, готовятся к IELTS",
+    "tone": [
+      "спокойно",
+      "крупно",
+      "осязаемо"
+    ]
+  },
+  "references": [
+    {
+      "name": "Off Mute",
+      "url": "https://offmute.basedesign.com/",
+      "found_on": "minimal.gallery",
+      "why_fits": "Список уроков держится на шрифте и тонких линиях",
+      "take": [
+        "палитра",
+        "плотность списка"
+      ],
+      "genre": "education",
+      "outside_industry": false,
+      "tokens_file": ".refcraft/refs/offmute.json",
+      "observed_motion": "Строки меняют цвет за 0.5s, больше ничего не движется"
+    },
+    {
+      "name": "Sort",
+      "url": "https://sort.to/",
+      "found_on": "minimal.gallery",
+      "why_fits": "Приложение для чтения: одна антиква на спокойном фоне",
+      "take": [
+        "шрифт STIX Two Text"
+      ],
+      "genre": "app",
+      "outside_industry": false,
+      "tokens_file": ".refcraft/refs/sort.json"
+    },
+    {
+      "name": "Which countries signed the Paris Agreement",
+      "url": "http://which-countries-signed-paris-agreement.com/",
+      "found_on": "minimal.gallery",
+      "why_fits": "Узкий жирный шрифт в 100px помещает длинное в узкую колонку",
+      "take": [
+        "масштаб шрифта"
+      ],
+      "genre": "editorial",
+      "outside_industry": true,
+      "tokens_file": ".refcraft/refs/paris.json"
+    },
+    {
+      "name": "The Daily Dispatch",
+      "url": "https://www.dailydispatch.app/",
+      "found_on": "minimal.gallery",
+      "why_fits": "Лист бумаги лежит на тёмном столе под углом",
+      "take": [
+        "предмет на поле"
+      ],
+      "genre": "app",
+      "outside_industry": false,
+      "tokens_file": ".refcraft/refs/dispatch.json"
+    },
+    {
+      "name": "bencho",
+      "url": "https://bencho.dev/",
+      "found_on": "bencho.dev",
+      "why_fits": "Замеренные кривые микровзаимодействий",
+      "take": [
+        "движение"
+      ],
+      "genre": "ui library",
+      "outside_industry": true,
+      "tokens_file": ".refcraft/refs/bencho.json"
+    },
+    {
+      "name": "Ed-U-Cards alphabet flash cards",
+      "url": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards",
+      "found_on": "Fonts In Use",
+      "why_fits": "Настоящие учебные карточки, около 1968 года",
+      "take": [
+        "палитра",
+        "композиция"
+      ],
+      "genre": "print",
+      "outside_industry": true,
+      "medium": "object",
+      "structure": "Кремовая карточка с закруглёнными углами, две крупные буквы внизу слева, один рисунок",
+      "why_works": "Слово читается раньше всего остального",
+      "translates_to": "Кремовая карточка, слово внизу слева, три чистые краски. Цвета сняты с фотографии предмета"
+    },
+    {
+      "name": "Good Cards (Skat)",
+      "url": "https://fontsinuse.com/uses/38187/good-cards",
+      "found_on": "Fonts In Use",
+      "why_fits": "Колода карт, где всё держится на двух красках",
+      "take": [
+        "соотношение цветов"
+      ],
+      "genre": "print",
+      "outside_industry": true,
+      "medium": "packaging",
+      "structure": "Две краски на светлом, крупные фигуры в край",
+      "why_works": "Узнаётся с метра",
+      "translates_to": "Стопка одного цвета на поле второго"
+    },
+    {
+      "name": "2021 Weekly Index calendar",
+      "url": "https://fontsinuse.com/uses/37271/2021-weekly-index-calendar",
+      "found_on": "Fonts In Use",
+      "why_fits": "Стопка тонких листов со списком слева и числами справа",
+      "take": [
+        "выравнивание чисел"
+      ],
+      "genre": "print",
+      "outside_industry": true,
+      "medium": "object",
+      "structure": "Слова слева, числа справа на одной линейке",
+      "why_works": "Строка находится взглядом сразу",
+      "translates_to": "Название темы и счёт «37 / 100»"
+    }
+  ],
+  "directions": [
+    {
+      "id": "calm",
+      "name": "Читальный зал",
+      "why": "Белые карточки на светло-сером, книжная антиква. Ничего не отвлекает от слова.",
+      "risk": "Самый тихий: легко спутать с другими минималистичными приложениями.",
+      "composition": "Стопка в центре",
+      "first_screen": ".refcraft/styles/calm.html",
+      "palette": [
+        {
+          "name": "table",
+          "value": "#f1f1f1",
+          "role": "background",
+          "source": "https://offmute.basedesign.com/"
+        },
+        {
+          "name": "ink",
+          "value": "#000000",
+          "role": "text",
+          "source": "https://offmute.basedesign.com/"
+        },
+        {
+          "name": "card",
+          "value": "#ffffff",
+          "role": "surface",
+          "source": "https://index-space.org/"
+        },
+        {
+          "name": "night",
+          "value": "#17181a",
+          "role": "dark background",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "known",
+          "value": "#1a7444",
+          "role": "success",
+          "source": "wada:313"
+        },
+        {
+          "name": "unknown",
+          "value": "#cc1236",
+          "role": "error",
+          "source": "wada:313"
+        }
+      ],
+      "type": [
+        {
+          "role": "display",
+          "family": "STIX Two Text",
+          "weights": [
+            400,
+            700
+          ],
+          "size": "40px",
+          "tracking": "-0.1px",
+          "leading": "48px",
+          "fallback": "serif",
+          "license": "SIL OFL",
+          "source": "https://sort.to/"
+        },
+        {
+          "role": "body",
+          "family": "Source Sans 3",
+          "weights": [
+            400,
+            600
+          ],
+          "size": "16px",
+          "tracking": "0",
+          "leading": "1.45",
+          "fallback": "sans-serif",
+          "license": "SIL OFL — замена Inter: есть полный IPA",
+          "source": "https://sort.to/"
+        }
+      ],
+      "motion": [
+        {
+          "name": "press",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "duration": "160ms",
+          "use": "кнопки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "flip",
+          "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "duration": "480ms",
+          "use": "переворот карточки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "settle",
+          "value": "cubic-bezier(0.33, 1, 0.68, 1)",
+          "duration": "250ms",
+          "use": "возврат, оседание стопки",
+          "source": "https://offmute.basedesign.com/"
+        }
+      ],
+      "layout": {
+        "content-width": "480px",
+        "section-padding": "20px",
+        "radius": "16px",
+        "grid": "2 cols, 14px gap",
+        "source": "https://sort.to/"
+      },
+      "idea": {
+        "title": "Колода тает",
+        "fact": "Ровно 100 слов в каждой теме; слово «Не знаю» возвращается через 5–10 карточек",
+        "description": "Каждая тема лежит стопкой, один край стопки равен десяти невыученным словам. «Знаю» снимает карточку, «Не знаю» возвращает её вглубь.",
+        "why_it_fits": "Остаток видно без чтения цифр",
+        "source": "concept"
+      }
+    },
+    {
+      "id": "bold",
+      "name": "Две краски",
+      "why": "Синяя колода на тёплом поле. Узкий жирный шрифт даёт слову почти всю ширину экрана, и даже длинные слова остаются огромными.",
+      "risk": "Цвет громкий: за час занятий может утомить сильнее остальных.",
+      "composition": "Колода во весь экран",
+      "first_screen": ".refcraft/styles/bold.html",
+      "palette": [
+        {
+          "name": "table",
+          "value": "#fdc57e",
+          "role": "background",
+          "source": "wada:344"
+        },
+        {
+          "name": "ink",
+          "value": "#111314",
+          "role": "text",
+          "source": "wada:344"
+        },
+        {
+          "name": "card",
+          "value": "#1c4286",
+          "role": "accent, surface",
+          "source": "wada:344"
+        },
+        {
+          "name": "known",
+          "value": "#1a7444",
+          "role": "success",
+          "source": "wada:313"
+        },
+        {
+          "name": "unknown",
+          "value": "#cc1236",
+          "role": "error",
+          "source": "wada:313"
+        }
+      ],
+      "type": [
+        {
+          "role": "display",
+          "family": "Sofia Sans Extra Condensed",
+          "weights": [
+            800
+          ],
+          "size": "100px",
+          "tracking": "-2px",
+          "leading": "0.86",
+          "fallback": "sans-serif",
+          "license": "SIL OFL — замена Oswald",
+          "source": "http://which-countries-signed-paris-agreement.com/"
+        },
+        {
+          "role": "body",
+          "family": "Source Sans 3",
+          "weights": [
+            400,
+            600
+          ],
+          "size": "18px",
+          "tracking": "0",
+          "leading": "1.35",
+          "fallback": "sans-serif",
+          "license": "SIL OFL",
+          "source": "http://which-countries-signed-paris-agreement.com/"
+        }
+      ],
+      "motion": [
+        {
+          "name": "press",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "duration": "160ms",
+          "use": "кнопки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "flip",
+          "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "duration": "480ms",
+          "use": "переворот карточки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "settle",
+          "value": "cubic-bezier(0.33, 1, 0.68, 1)",
+          "duration": "250ms",
+          "use": "возврат, оседание стопки",
+          "source": "https://offmute.basedesign.com/"
+        }
+      ],
+      "layout": {
+        "content-width": "480px",
+        "section-padding": "14px",
+        "radius": "14px",
+        "grid": "2 cols, 8px gap",
+        "source": "https://fontsinuse.com/uses/38187/good-cards"
+      },
+      "idea": {
+        "title": "Колода тает",
+        "fact": "Ровно 100 слов в каждой теме; слово «Не знаю» возвращается через 5–10 карточек",
+        "description": "Каждая тема лежит стопкой, один край стопки равен десяти невыученным словам. «Знаю» снимает карточку, «Не знаю» возвращает её вглубь.",
+        "why_it_fits": "Остаток видно без чтения цифр",
+        "source": "concept"
+      }
+    },
+    {
+      "id": "unexpected",
+      "name": "Карточки 1968 года",
+      "why": "Цвета и раскладка с настоящих учебных карточек Ed-U-Cards: кремовый картон, голубое поле, чистый красный, слово внизу слева.",
+      "risk": "Есть привкус ретро и детской азбуки. Карточка ниже остальных, длинному примеру в ней теснее.",
+      "composition": "Горизонтальная карточка на столе",
+      "first_screen": ".refcraft/styles/unexpected.html",
+      "palette": [
+        {
+          "name": "table",
+          "value": "#40a2ea",
+          "role": "background",
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "ink",
+          "value": "#000000",
+          "role": "text",
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "card",
+          "value": "#fffee0",
+          "role": "surface",
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "spot",
+          "value": "#e80603",
+          "role": "accent",
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "known",
+          "value": "#1a7444",
+          "role": "success",
+          "source": "wada:313"
+        },
+        {
+          "name": "unknown",
+          "value": "#cc1236",
+          "role": "error",
+          "source": "wada:313"
+        },
+        {
+          "name": "night",
+          "value": "#17181a",
+          "role": "dark-theme table",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "board",
+          "value": "#434341",
+          "role": "dark-theme card",
+          "source": "https://fontsinuse.com/uses/38187/good-cards"
+        }
+      ],
+      "type": [
+        {
+          "role": "display",
+          "family": "Jost",
+          "weights": [
+            400,
+            600
+          ],
+          "size": "66px",
+          "tracking": "-0.04em",
+          "leading": "1.0",
+          "fallback": "sans-serif",
+          "license": "SIL OFL — замена Tempo",
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "role": "body",
+          "family": "Source Sans 3",
+          "weights": [
+            400,
+            600
+          ],
+          "size": "18px",
+          "tracking": "0",
+          "leading": "1.35",
+          "fallback": "sans-serif",
+          "license": "SIL OFL",
+          "source": "https://www.dailydispatch.app/"
+        }
+      ],
+      "motion": [
+        {
+          "name": "press",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "duration": "160ms",
+          "use": "кнопки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "flip",
+          "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "duration": "480ms",
+          "use": "переворот карточки",
+          "source": "https://bencho.dev/"
+        },
+        {
+          "name": "settle",
+          "value": "cubic-bezier(0.33, 1, 0.68, 1)",
+          "duration": "250ms",
+          "use": "возврат, оседание стопки",
+          "source": "https://offmute.basedesign.com/"
+        }
+      ],
+      "layout": {
+        "content-width": "480px",
+        "section-padding": "20px",
+        "radius": "14px",
+        "grid": "2 cols, 18px gap",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      "idea": {
+        "title": "Колода тает",
+        "fact": "Ровно 100 слов в каждой теме; слово «Не знаю» возвращается через 5–10 карточек",
+        "description": "Каждая тема лежит стопкой, один край стопки равен десяти невыученным словам. «Знаю» снимает карточку, «Не знаю» возвращает её вглубь.",
+        "why_it_fits": "Остаток видно без чтения цифр",
+        "source": "concept"
+      }
+    }
+  ],
+  "compositions": [
+    {
+      "name": "Стопка в центре",
+      "pacing_source": "https://sort.to/",
+      "sections": [
+        {
+          "name": "Общий счёт",
+          "kind": "statement",
+          "screens": 0.18,
+          "source": "https://sort.to/"
+        },
+        {
+          "name": "Темы",
+          "kind": "grid",
+          "screens": 2.2,
+          "source": "content"
+        },
+        {
+          "name": "Карточка",
+          "kind": "interactive",
+          "screens": 1,
+          "source": "content"
+        },
+        {
+          "name": "Итог",
+          "kind": "statement",
+          "screens": 1,
+          "source": "content"
+        }
+      ]
+    },
+    {
+      "name": "Колода во весь экран",
+      "pacing_source": "http://which-countries-signed-paris-agreement.com/",
+      "sections": [
+        {
+          "name": "Общий счёт",
+          "kind": "giant type",
+          "screens": 0.2,
+          "source": "http://which-countries-signed-paris-agreement.com/"
+        },
+        {
+          "name": "Темы",
+          "kind": "grid",
+          "screens": 2.4,
+          "source": "content"
+        },
+        {
+          "name": "Карточка",
+          "kind": "full-bleed interactive",
+          "screens": 1,
+          "source": "https://fontsinuse.com/uses/38187/good-cards"
+        },
+        {
+          "name": "Итог",
+          "kind": "giant type",
+          "screens": 1,
+          "source": "http://which-countries-signed-paris-agreement.com/"
+        }
+      ]
+    },
+    {
+      "name": "Горизонтальная карточка на столе",
+      "pacing_source": "https://www.dailydispatch.app/",
+      "sections": [
+        {
+          "name": "Общий счёт",
+          "kind": "statement",
+          "screens": 0.18,
+          "source": "https://fontsinuse.com/uses/37271/2021-weekly-index-calendar"
+        },
+        {
+          "name": "Темы",
+          "kind": "gallery",
+          "screens": 2.1,
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "Карточка",
+          "kind": "interactive",
+          "screens": 1,
+          "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+        },
+        {
+          "name": "Итог",
+          "kind": "split",
+          "screens": 1,
+          "source": "content"
+        }
+      ]
+    }
+  ],
+  "direction": {
+    "palette": [
+      {
+        "name": "table",
+        "value": "#40a2ea",
+        "role": "background",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "ink",
+        "value": "#000000",
+        "role": "text",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "card",
+        "value": "#fffee0",
+        "role": "surface",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "spot",
+        "value": "#e80603",
+        "role": "accent",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "known",
+        "value": "#1a7444",
+        "role": "success",
+        "source": "wada:313"
+      },
+      {
+        "name": "unknown",
+        "value": "#e80603",
+        "role": "error",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "night",
+        "value": "#17181a",
+        "role": "dark-theme table",
+        "source": "https://bencho.dev/"
+      },
+      {
+        "name": "board",
+        "value": "#434341",
+        "role": "dark-theme card",
+        "source": "https://fontsinuse.com/uses/38187/good-cards"
+      }
+    ],
+    "type": [
+      {
+        "role": "display",
+        "family": "Jost Variable",
+        "weights": [
+          400,
+          600
+        ],
+        "size": "66px",
+        "tracking": "-0.04em",
+        "leading": "1.0",
+        "fallback": "sans-serif",
+        "license": "SIL OFL — замена Tempo",
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards",
+        "note": "имя семейства в CSS пакета Fontsource, та же гарнитура одним переменным файлом"
+      },
+      {
+        "role": "body",
+        "family": "Source Sans 3 Variable",
+        "weights": [
+          400,
+          600
+        ],
+        "size": "18px",
+        "tracking": "0",
+        "leading": "1.35",
+        "fallback": "sans-serif",
+        "license": "SIL OFL",
+        "source": "https://www.dailydispatch.app/",
+        "note": "имя семейства в CSS пакета Fontsource, та же гарнитура одним переменным файлом"
+      }
+    ],
+    "motion": [
+      {
+        "name": "press",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "duration": "160ms",
+        "use": "кнопки",
+        "source": "https://bencho.dev/"
+      },
+      {
+        "name": "flip",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "duration": "480ms",
+        "use": "переворот карточки",
+        "source": "https://bencho.dev/"
+      },
+      {
+        "name": "settle",
+        "value": "cubic-bezier(0.33, 1, 0.68, 1)",
+        "duration": "250ms",
+        "use": "возврат, оседание стопки",
+        "source": "https://offmute.basedesign.com/"
+      }
+    ],
+    "layout": {
+      "content-width": "480px",
+      "section-padding": "20px",
+      "radius": "14px",
+      "grid": "2 cols, 18px gap",
+      "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+    },
+    "idea": {
+      "title": "Колода тает",
+      "fact": "Ровно 100 слов в каждой теме; слово «Не знаю» возвращается через 5–10 карточек",
+      "description": "Каждая тема лежит стопкой, один край стопки равен десяти невыученным словам. «Знаю» снимает карточку, «Не знаю» возвращает её вглубь.",
+      "why_it_fits": "Остаток видно без чтения цифр",
+      "source": "concept"
+    }
+  },
+  "composition": {
+    "name": "Горизонтальная карточка на столе",
+    "pacing_source": "https://www.dailydispatch.app/",
+    "sections": [
+      {
+        "name": "Общий счёт",
+        "kind": "statement",
+        "screens": 0.18,
+        "source": "https://fontsinuse.com/uses/37271/2021-weekly-index-calendar"
+      },
+      {
+        "name": "Темы",
+        "kind": "gallery",
+        "screens": 2.1,
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "Карточка",
+        "kind": "interactive",
+        "screens": 1,
+        "source": "https://fontsinuse.com/uses/18792/ed-u-cards-alphabet-flash-cards"
+      },
+      {
+        "name": "Итог",
+        "kind": "split",
+        "screens": 1,
+        "source": "content"
+      }
+    ]
+  },
+  "chosen_direction": "unexpected"
+}

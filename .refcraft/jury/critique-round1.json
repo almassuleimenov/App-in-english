@@ -1,0 +1,98 @@
+{
+  "lineup": {
+    "ranking": ["A", "E", "D", "B", "C"],
+    "notes": {
+      "A": "Strongest: the hand-cut 'Design Quiz' lettering and one oversized wavy play button leave no doubt about the character or the next tap.",
+      "E": "Custom wordmark, a specific character and a keyboard inside the picture explain the product at once; the pale layout below the wordmark is ordinary.",
+      "D": "Blue, cream and black with paper decks is recognisable at thumbnail size and the word card is confident; weakened by a repetitive tile grid and red fragments sticking out from behind the card.",
+      "B": "The scattered portraits have nerve, but the thumbnails are tiny, 'FILTROS' and 'BUSCAR' collide with pictures, and the first screen is nearly empty.",
+      "C": "Clean and legible, but the blurred gradient and stacked heading-text-screenshot blocks are those of any current software page."
+    },
+    "looks_machine_made": [
+      { "entry": "C", "because": "Blurred blue gradient behind a translucent rounded panel, then identical heading / two grey lines / rounded screenshot on a gradient blocks." },
+      { "entry": "D", "because": "Only the topic list: every tile has the same thin stock outline icon in the top-right corner (graduation cap, leaf, heart with pulse, chip, briefcase). The card screen does not look machine-made." }
+    ]
+  },
+  "remembered": "A big black English word at the bottom of a cream paper card, on a stack, against flat blue.",
+  "scores": {
+    "design": {
+      "score": 6,
+      "evidence": "The card front is excellent: one word in heavy geometric type, bottom-left, on a deck with believable edges, and three flat colors. The finish is not at that level: three red fragments stick out from behind the card after 'Не знаю', the fourth-row left tile on the topic list is wider than all the others and closes the gutter, and two slightly different reds do five different jobs. The dark theme becomes grey cards on near-black, and the deck edges almost disappear."
+    },
+    "usability": {
+      "score": 7,
+      "evidence": "Two large answer buttons in thumb reach duplicate the swipe, undo is always in the same corner, and progress is numeric. But the back of the card drops both the English headword and the sound button, the session never names the topic, and the topic list gives no way to resume: 100 words are counted at the top while all visible tiles say 0 / 100."
+    },
+    "creativity": {
+      "score": 6,
+      "evidence": "The paper deck runs through every screen: topics are decks, the session is a deck, the result is a thick pile beside a thin one. That is a real, sustained idea, but it is the expected one for flashcards, and nothing visible belongs to IELTS or to Russian speakers in particular."
+    },
+    "content": {
+      "score": 7,
+      "evidence": "Natural example sentences with good translations ('Ecotourism brings money to villages without harming the forest.'), transcription, and plain button labels. Weaker: the clumsy hint 'Нажмите на карточку: там перевод' and the result heading 'Ответы с первого раза', which reads like a table caption."
+    }
+  },
+  "issues": [
+    {
+      "severity": "blocker",
+      "where": "Card after 'Не знаю', right edge, light and dark",
+      "what": "Three red rounded fragments stick out from behind the deck at mid-height, cut off by the card, with no label or function. Their height differs between the light and dark frames.",
+      "why": "It appears on the screen seen after every missed word and reads as a rendering fault or a hidden button.",
+      "fix": "Remove them. The large 'Дальше' button and the revealed translation already show that the answer was registered."
+    },
+    {
+      "severity": "major",
+      "where": "Card back, both normal and after 'Не знаю'",
+      "what": "The English headword is gone. The English transcription sits directly under the Russian word, as if it were the pronunciation of 'экотуризм'. The sound button is gone too.",
+      "why": "Someone who has just missed a word needs spelling, sound and meaning together; here they must find the word inside a sentence and cannot replay it.",
+      "fix": "Set the top group in this order: English word at about 32 px, transcription below it with the sound button in the same top-right position as on the front, then the Russian translation at 28 px. Leave the example at the bottom."
+    },
+    {
+      "severity": "major",
+      "where": "Topic list, fourth row, left tile",
+      "what": "The tile is about 10 px wider than the three above it, so the gutter disappears and it touches its right neighbour; its icon is out of line with the column.",
+      "why": "The list is a strict grid, so one wrong width looks broken and is visible without scrolling.",
+      "fix": "Lock both columns to equal width and let the long topic title break by syllable or drop to a smaller size inside the tile."
+    },
+    {
+      "severity": "major",
+      "where": "Topic list, top of the screen",
+      "what": "The header says 100 words are learned, but every tile in view says 0 / 100, and nothing marks the topic in progress or last opened. All tiles look equal.",
+      "why": "This is opened daily and the usual intention is to continue; the visitor has to scroll through 17 near-identical tiles to find their place.",
+      "fix": "Under the progress bar, place one full-width deck with the last opened topic, its count and 'Продолжить'. Follow with the two-column grid, finished topics last."
+    },
+    {
+      "severity": "major",
+      "where": "Use of red on all light screens",
+      "what": "Red marks the sound button, topic icons, the key word in the example, 'Не знаю' and the main result button, in two close but different shades.",
+      "why": "Red cannot mean 'I don't know' when it also means 'listen' and 'this is the word'. The sound button is also the loudest object on the front and competes with the word.",
+      "fix": "Keep one red, only for 'Не знаю' and repeating missed words. Make the sound button a black icon on cream with a thin black outline, icons black, and the key word bold black with a blue background as in the dark theme."
+    },
+    {
+      "severity": "major",
+      "where": "Result screen",
+      "what": "Two equal tall cards are mostly blank above the numbers, the heading is a caption, not a result, and neither the topic nor the three missed words are named.",
+      "why": "After 100 cards the most useful information is which words to repeat, and it is absent despite the large empty area.",
+      "fix": "Use the topic name as the heading, with '97 из 100 с первого раза' below. Reduce the 'Знаю' pile to a third of the width, widen the 'Не знаю' card and list the missed words on it, up to five and then 'и ещё N'. Label the button 'Повторить 3 слова'."
+    },
+    {
+      "severity": "minor",
+      "where": "Hint above the buttons on the first card",
+      "what": "'Нажмите на карточку: там перевод' is stiff, and none of the frames shown mentions swiping.",
+      "why": "Swiping is the fastest way through 100 cards, and a newcomer would discover it only by accident.",
+      "fix": "On the first card write 'Нажмите, чтобы увидеть перевод'. On the second write 'Смахните вправо, если знаете, влево, если нет'. Then never show hints again."
+    }
+  ],
+  "remove": [
+    "The three red fragments behind the right edge of the card",
+    "Topic icons on the tiles: the title already says it, and they are the most generic element in the app",
+    "The filled red circle behind the sound icon",
+    "The full '100 / 100' progress bar on the result screen, which repeats what the two piles show"
+  ],
+  "keep": [
+    "The card front: one very large word at bottom-left with empty paper above it",
+    "The slightly uneven paper deck as the single object for topics, session and result",
+    "The flat blue, cream and black palette in the light theme"
+  ],
+  "one_change": "Rebuild the card back so the English word, its sound and transcription, and the Russian meaning stand together at the top, with nothing sticking out from behind the card."
+}

@@ -1,0 +1,443 @@
+{
+ "tokens": {
+  "url": "https://performproduce.com/?ref=minimal.gallery",
+  "title": "Perform—Produce",
+  "viewport": "1280x900",
+  "pageHeight": 143548,
+  "generator": null,
+  "previewImage": "https://performproduce.com/assets/cover.jpeg",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff66",
+     12059220
+    ],
+    [
+     "#eaeaea",
+     4608000
+    ],
+    [
+     "#ffe7da",
+     2304000
+    ],
+    [
+     "#d2ab8e",
+     2304000
+    ],
+    [
+     "#b2cfe6",
+     2304000
+    ],
+    [
+     "#fcf7bb",
+     2304000
+    ],
+    [
+     "#e1f0e1",
+     2304000
+    ],
+    [
+     "#ffffff",
+     1244160
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     3623490
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": null,
+    "h2": {
+     "sample": "The Designer as Machine",
+     "family": "\"OPS Placard\", sans-serif",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "181px"
+    },
+    "h3": {
+     "sample": "A Conversation About Pantone® Colors, Prop Comedy, and Marce",
+     "family": "\"OPS Placard\", sans-serif",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "481px"
+    },
+    "body": {
+     "sample": "Contents",
+     "family": "\"OPS Placard\", sans-serif",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "99px"
+    },
+    "link": null,
+    "button": null,
+    "small": {
+     "sample": "←Measuring the lines of a crosswalk in Providence, RI. The d",
+     "family": "\"OPS Placard\", sans-serif",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "481px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "OPS Placard 400",
+     119480
+    ],
+    [
+     "OPS Placard 400 italic",
+     1303
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "30px",
+     120783
+    ]
+   ],
+   "loadedFaces": [
+    "OPS Placard normal normal",
+    "OPS Placard normal italic"
+   ],
+   "fontFaces": [
+    {
+     "family": "OPS Placard",
+     "weight": "",
+     "src": "/static/media/opsplacard-regular_RW.91a31416b1ac31e0dab8.ttf",
+     "sheet": "https://performproduce.com/static/css/main.efea09e1.css"
+    },
+    {
+     "family": "OPS Placard",
+     "weight": "",
+     "src": "/static/media/opsplacard-italic.82515c1a5ebbcd208ffe.ttf",
+     "sheet": "https://performproduce.com/static/css/main.efea09e1.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "90px",
+     35
+    ],
+    [
+     "36px",
+     29
+    ],
+    [
+     "19px",
+     20
+    ],
+    [
+     "6px",
+     18
+    ],
+    [
+     "15px",
+     18
+    ],
+    [
+     "9px",
+     18
+    ],
+    [
+     "50px",
+     10
+    ],
+    [
+     "8px",
+     9
+    ],
+    [
+     "108px",
+     7
+    ],
+    [
+     "30px",
+     2
+    ],
+    [
+     "346px",
+     2
+    ],
+    [
+     "325px",
+     2
+    ],
+    [
+     "35px",
+     1
+    ],
+    [
+     "136px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "681px",
+     38
+    ],
+    [
+     "1180px",
+     31
+    ],
+    [
+     "880px",
+     18
+    ],
+    [
+     "780px",
+     1
+    ]
+   ],
+   "grids": [
+    "12 cols, gap 18.8px",
+    "9 cols, gap 18.8px"
+   ],
+   "sections": [
+    {
+     "tag": "footer.sc-guDLey",
+     "h": 180,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [],
+   "easings": [],
+   "transitionedProperties": [],
+   "runningAnimations": [],
+   "keyframes": [],
+   "hoverRules": [
+    ".eQfdtZ:hover { text-decoration: underline 2px; text-underline-offset: 0.07em; text-decoration-skip-ink: none; }",
+    ".eQfdtZ:hover { text-decoration-thickness: 1.5px; }",
+    ".eBuWQN:hover { text-decoration: underline 2px; text-underline-offset: 0.07em; text-decoration-skip-ink: none; }",
+    ".eBuWQN:hover { text-decoration-thickness: 1.5px; }",
+    ".iFPjHu div a:hover { font-style: italic; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://performproduce.com/?ref=minimal.gallery",
+  "page": {
+   "screens": 159.5,
+   "sections": 9,
+   "avgSectionScreens": 17.67
+  },
+  "hero": {
+   "kind": "stacked list of 4",
+   "screens": 0.94,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0,
+   "align": "start"
+  },
+  "nav": null,
+  "fixedOrSticky": [
+   "menu.sc-guDLey 1280x122 @top",
+   "h2.sc-dmyCSP 181x72 @bottom",
+   "h2.sc-dmyCSP 181x72 @bottom",
+   "h2.sc-dmyCSP 181x72 @bottom",
+   "div.sc-dmyCSP 1180x744 @bottom",
+   "h2.sc-dmyCSP 181x108 @bottom"
+  ],
+  "outline": [
+   "0. stacked list of 4 · 0.94 screens · full-bleed",
+   "1. stacked list of 14 · 9.25 screens · full-bleed · \"The Designer as Machine\"",
+   "2. heading + grid of 5 equal items · 30.86 screens · full-bleed · \"Exchange: Bridget Moser\"",
+   "3. stacked list of 3 · 16.98 screens · full-bleed · \"The Performing Body\"",
+   "4. heading + grid of 6 equal items · 47.79 screens · full-bleed · \"Exchange: J. Dakota Brown\"",
+   "5. stacked list of 6 · 3.86 screens · full-bleed · \"On the Value of Exchange\"",
+   "6. heading + grid of 3 equal items · 34.89 screens · full-bleed · \"Exchange: Micah Lexier\"",
+   "7. heading + grid of 3 equal items · 14.3 screens · full-bleed · \"Instruction: Doug Scott\"",
+   "8. footer · 0.2 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.sc-guDLey",
+    "kind": "stacked list of 4",
+    "repeat": 4,
+    "screens": 0.94,
+    "fullBleed": true,
+    "bg": "rgb(255, 255, 255)",
+    "cols": 1,
+    "items": 4,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 672,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "section#the-designer-as-machine",
+    "kind": "stacked list of 14",
+    "repeat": 4,
+    "screens": 9.25,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 14,
+    "mediaCount": 6,
+    "imageShare": 0.05,
+    "textChars": 8699,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "The Designer as Machine"
+   },
+   {
+    "i": 2,
+    "el": "section#exchange-bridget-moser",
+    "kind": "heading + grid of 5 equal items",
+    "repeat": 5,
+    "screens": 30.86,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 6,
+    "items": 123,
+    "mediaCount": 1,
+    "imageShare": 0.01,
+    "textChars": 28701,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "Exchange: Bridget Moser"
+   },
+   {
+    "i": 3,
+    "el": "section#the-performing-body",
+    "kind": "stacked list of 3",
+    "repeat": 28,
+    "screens": 16.98,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 32,
+    "imageShare": 0.13,
+    "textChars": 19,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "The Performing Body"
+   },
+   {
+    "i": 4,
+    "el": "section#exchange-j-dakota-brown",
+    "kind": "heading + grid of 6 equal items",
+    "repeat": 6,
+    "screens": 47.79,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 6,
+    "items": 105,
+    "mediaCount": 1,
+    "imageShare": 0,
+    "textChars": 47410,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "Exchange: J. Dakota Brown"
+   },
+   {
+    "i": 5,
+    "el": "section#on-the-value-of-exchange",
+    "kind": "stacked list of 6",
+    "repeat": 3,
+    "screens": 3.86,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 6,
+    "mediaCount": 2,
+    "imageShare": 0.04,
+    "textChars": 3665,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "On the Value of Exchange"
+   },
+   {
+    "i": 6,
+    "el": "section#exchange-micah-lexier",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 34.89,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 6,
+    "items": 49,
+    "mediaCount": 20,
+    "imageShare": 0.15,
+    "textChars": 22406,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "Exchange: Micah Lexier"
+   },
+   {
+    "i": 7,
+    "el": "section#instruction-doug-scotts-rulers",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 14.3,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 7,
+    "items": 38,
+    "mediaCount": 9,
+    "imageShare": 0.15,
+    "textChars": 8631,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "Instruction: Doug Scott"
+   },
+   {
+    "i": 8,
+    "el": "footer.sc-guDLey",
+    "kind": "footer",
+    "repeat": 0,
+    "screens": 0.2,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 260,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ },
+ "url": "https://performproduce.com/?ref=minimal.gallery"
+}

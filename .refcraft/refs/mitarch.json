@@ -1,0 +1,436 @@
+{
+ "tokens": {
+  "url": "https://architecture.mit.edu/?ref=minimal.gallery",
+  "title": "Home | Architecture",
+  "viewport": "1280x900",
+  "pageHeight": 900,
+  "generator": null,
+  "previewImage": null,
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff",
+     1736524
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     17977
+    ],
+    [
+     "#0f0f0f",
+     5542
+    ]
+   ],
+   "borders": [
+    [
+     "#4a4a4a",
+     9
+    ],
+    [
+     "#000000",
+     1
+    ]
+   ]
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": null,
+    "h2": {
+     "sample": "Main navigation",
+     "family": "gt-am",
+     "weight": "700",
+     "size": "28px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "1px"
+    },
+    "h3": null,
+    "body": null,
+    "link": {
+     "sample": "Home",
+     "family": "gt-am",
+     "weight": "400",
+     "size": "18px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "407px"
+    },
+    "button": null,
+    "small": {
+     "sample": "Search",
+     "family": "gt-am",
+     "weight": "400",
+     "size": "18px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "407px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "gt-am 400",
+     1418
+    ],
+    [
+     "gt-al 500",
+     57
+    ],
+    [
+     "gt-am 700",
+     25
+    ],
+    [
+     "system-ui 800",
+     18
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "13px",
+     967
+    ],
+    [
+     "18px",
+     277
+    ],
+    [
+     "16px",
+     172
+    ],
+    [
+     "42px",
+     57
+    ],
+    [
+     "22px",
+     18
+    ],
+    [
+     "28px",
+     15
+    ],
+    [
+     "0px",
+     12
+    ]
+   ],
+   "loadedFaces": [
+    "gt-am 400 normal",
+    "gt-am 700 normal",
+    "gt-al 500 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "gt-am",
+     "weight": "400",
+     "src": "/themes/basis/css/fonts/gt-america/regular.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-am",
+     "weight": "400",
+     "src": "/themes/basis/css/fonts/gt-america/regular-italic.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-am",
+     "weight": "700",
+     "src": "/themes/basis/css/fonts/gt-america/bold.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-am",
+     "weight": "700",
+     "src": "/themes/basis/css/fonts/gt-america/bold-italic.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-al",
+     "weight": "400",
+     "src": "/themes/basis/css/fonts/gt-alpina/regular.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-al",
+     "weight": "400",
+     "src": "/themes/basis/css/fonts/gt-alpina/regular-italic.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-al",
+     "weight": "500",
+     "src": "/themes/basis/css/fonts/gt-alpina/medium.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "gt-al",
+     "weight": "500",
+     "src": "/themes/basis/css/fonts/gt-alpina/medium-italic.woff2",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    },
+    {
+     "family": "FontAwesome",
+     "weight": "normal",
+     "src": "/themes/basis/css/fonts/fontawesome/fontawesome-webfont.woff2?v=4.7.0",
+     "sheet": "https://architecture.mit.edu/sites/default/files/css/css_39rihiDnpyu8J17ptRuL6AmB78-6-Bq-ugRt_Kh3bYw.css?delta=1&language=en&theme=basis&include=eJxVjkEOwyAMBD9Ew3N6rJZgOTQORphISV9f1BRVvc2OvbIDLJln0QC5WTslZXazwOz0AUaDNzIDk42cNfaZVvKx7gUy4YnjT8QEUb5U1rpB0oscHa2fWMfSNzpWZaHHbOQv7HRHo16rqyuo4Iqy2Oj9zLTnsgdJtlB0dlqj7fP4G6qpVFQ"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "50%",
+     12
+    ],
+    [
+     "4px",
+     3
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 0, 0, 0.25) 10px 0px 5px -2px",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "7px",
+     57
+    ],
+    [
+     "10px",
+     42
+    ],
+    [
+     "20px",
+     20
+    ],
+    [
+     "14px",
+     10
+    ],
+    [
+     "6px",
+     6
+    ],
+    [
+     "25px",
+     4
+    ],
+    [
+     "18px",
+     2
+    ],
+    [
+     "40px",
+     2
+    ],
+    [
+     "30px",
+     1
+    ],
+    [
+     "24px",
+     1
+    ],
+    [
+     "15px",
+     1
+    ],
+    [
+     "27px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "850px",
+     39
+    ],
+    [
+     "1240px",
+     26
+    ],
+    [
+     "890px",
+     13
+    ],
+    [
+     "1200px",
+     1
+    ],
+    [
+     "1180px",
+     1
+    ]
+   ],
+   "grids": [],
+   "sections": [
+    {
+     "tag": "div.layout-content",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.8s",
+     9
+    ],
+    [
+     "0.5s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     10
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     3
+    ],
+    [
+     "top",
+     3
+    ],
+    [
+     "left",
+     3
+    ],
+    [
+     "all",
+     1
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "spin 28s linear",
+     3
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "animate-stripes",
+     "steps": "0%{background-position: 0px 0px, 0px 0px;} 100%{background-position: 0px 0px, -80px 0px;}"
+    },
+    {
+     "name": "animate-stripes",
+     "steps": "0%{background-position: 0px 0px, 0px 0px;} 100%{background-position: 0px 0px, -80px 0px;}"
+    },
+    {
+     "name": "fa-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "fa-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "spin",
+     "steps": "100%{transform: rotate(360deg);}"
+    }
+   ],
+   "hoverRules": [
+    ".ui-checkboxradio-radio-label.ui-checkboxradio-checked .ui-icon, .ui-checkboxrad { background-image: none; width: 8px; height: 8px; border-width: 4px; border-style: solid; }",
+    ".ui-button, .ui-button:link, .ui-button:visited, .ui-button:hover, .ui-button:ac { text-decoration: none; }",
+    ".ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-s { border: 1px solid rgb(197, 197, 197); background: rgb(246, 246, 246); font-weight: normal; color: rgb(69, 69, 69); }",
+    ".ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state { border: 1px solid rgb(204, 204, 204); background: rgb(237, 237, 237); font-weight: normal; color: rgb(43, 43, 43); }",
+    ".ui-state-hover a, .ui-state-hover a:hover, .ui-state-hover a:link, .ui-state-ho { color: rgb(43, 43, 43); text-decoration: none; }",
+    ".ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-sta { border: 1px solid rgb(0, 62, 255); background: rgb(0, 127, 255); font-weight: normal; color: rgb(255, 255, 255); }",
+    ".ui-state-hover .ui-icon, .ui-state-focus .ui-icon, .ui-button:hover .ui-icon, . { background-image: url(\"/core/assets/vendor/jquery.ui/themes/base/images/ui-icons_555555_256x240.png\"); }",
+    "a:active, a:hover { outline: 0px; }",
+    ".tabs a:focus, .tabs a:hover { background-color: rgb(245, 245, 245); }",
+    ".jcarousel-control-next:hover, .jcarousel-control-prev:hover {  }",
+    ".jcarousel-control-prev:hover span, .jcarousel-control-next:hover span { display: block; }",
+    ".paragraph--type--large-link-list-item:hover .link-image-text { transition: opacity 0.5s ease-in; opacity: 1; }",
+    ".paragraph--type--large-link-list-item:hover .field--name-field-url a { font-size: 52px; transition: font-size 0.5s; }",
+    ".card-link:hover { box-shadow: rgba(253, 249, 159, 0.5) 5px 5px 10px; cursor: pointer; }",
+    ".gsc-results .gsc-cursor-box .gsc-cursor-page:hover { color: rgb(86, 86, 86); }",
+    ".simplesamlphp-auth-login-link:hover { background: rgb(142, 142, 142); }",
+    ".manual-login:hover { text-decoration: underline; }",
+    ".field--name-field-publications a:hover { text-decoration: underline; }",
+    ".breadcrumb li a:hover, .breadcrumb li:last-child a { text-decoration: underline; }",
+    ".anchor-menu ul.menu li a:hover, .anchor-menu ul.menu li a.on { text-decoration: underline; }",
+    ".paragraph--type--image-with-caption.vertical-slideshow:hover .cycle-button, .pa { display: block; }",
+    ".donut-link:hover .spin { animation-play-state: paused; }",
+    ".fb-slideshow-prev:hover, .fb-slideshow-next:hover, .fb-slideshow-toggle:hover { background: rgba(255, 255, 255, 0.2); }",
+    ".webform-access-denied a:hover { text-decoration-thickness: 2px; }",
+    ".paragraph--type--large-link-list-item:hover .field--name-field-url a { font-size: 28px; }",
+    "#main-menu-wrapper ul.menu a:hover { text-decoration: underline 1px rgb(239, 65, 48); text-underline-offset: 1px; }",
+    "#side-menu-wrapper ul.menu a:hover, #side-menu-wrapper ul.menu span:hover { text-decoration-color: rgb(239, 65, 48); text-underline-offset: 3px; text-decoration-thickness: 1px; }",
+    "#side-menu-wrapper ul.menu li li a:hover { font-size: 14px; transition-duration: 0.5s; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://architecture.mit.edu/?ref=minimal.gallery",
+  "page": {
+   "screens": 1,
+   "sections": 1,
+   "avgSectionScreens": 1
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 1,
+   "headingPx": 42,
+   "heading": "Exhibit",
+   "imageShare": 1.05,
+   "align": "n/a"
+  },
+  "nav": {
+   "position": "static",
+   "links": 61,
+   "burgerOnDesktop": false,
+   "height": 2383
+  },
+  "fixedOrSticky": [
+   "div.container 467x900 @top"
+  ],
+  "outline": [
+   "0. full-bleed media · 1 screens · full-bleed · \"Exhibit\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.node__content",
+    "kind": "full-bleed media",
+    "repeat": 12,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 4,
+    "imageShare": 1.05,
+    "textChars": 720,
+    "align": "n/a",
+    "headingPx": 42,
+    "heading": "Exhibit"
+   }
+  ]
+ },
+ "url": "https://architecture.mit.edu/?ref=minimal.gallery"
+}

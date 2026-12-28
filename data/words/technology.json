@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "technology-001",
+    "word": "artificial intelligence",
+    "partOfSpeech": "noun",
+    "translation": "искусственный интеллект",
+    "transcription": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+    "example": "Doctors use artificial intelligence to spot disease on medical scans.",
+    "exampleTranslation": "Врачи используют искусственный интеллект, чтобы находить болезни на медицинских снимках.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-002",
+    "word": "automation",
+    "partOfSpeech": "noun",
+    "translation": "автоматизация",
+    "transcription": "/ˌɔːtəˈmeɪʃn/",
+    "example": "Automation has replaced hundreds of workers at the car plant.",
+    "exampleTranslation": "Автоматизация заменила сотни рабочих на автомобильном заводе.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-003",
+    "word": "innovation",
+    "partOfSpeech": "noun",
+    "translation": "нововведение, инновация",
+    "transcription": "/ˌɪnəˈveɪʃn/",
+    "example": "The bicycle was a simple innovation that changed everyday travel.",
+    "exampleTranslation": "Велосипед был простым нововведением, которое изменило повседневные поездки.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-004",
+    "word": "breakthrough",
+    "partOfSpeech": "noun",
+    "translation": "прорыв (в науке)",
+    "transcription": "/ˈbreɪkθruː/",
+    "example": "The discovery was a major breakthrough in battery technology.",
+    "exampleTranslation": "Это открытие стало крупным прорывом в технологии аккумуляторов.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-005",
+    "word": "cutting-edge",
+    "partOfSpeech": "adjective",
+    "translation": "передовой, новейший",
+    "transcription": "/ˌkʌtɪŋ ˈedʒ/",
+    "example": "The laboratory is equipped with cutting-edge microscopes and computers.",
+    "exampleTranslation": "Лаборатория оснащена новейшими микроскопами и компьютерами.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-006",
+    "word": "state-of-the-art",
+    "partOfSpeech": "adjective",
+    "translation": "ультрасовременный",
+    "transcription": "/ˌsteɪt əv ði ˈɑːt/",
+    "example": "The hospital has opened a state-of-the-art operating theatre.",
+    "exampleTranslation": "В больнице открыли ультрасовременную операционную для сложных случаев.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-007",
+    "word": "obsolete",
+    "partOfSpeech": "adjective",
+    "translation": "устаревший, вышедший из употребления",
+    "transcription": "/ˈɒbsəliːt/",
+    "example": "Mobile phones become obsolete within only a few years.",
+    "exampleTranslation": "Мобильные телефоны устаревают всего за несколько лет.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-008",
+    "word": "digital literacy",
+    "partOfSpeech": "noun",
+    "translation": "цифровая грамотность",
+    "transcription": "/ˌdɪdʒɪtl ˈlɪtərəsi/",
+    "example": "Libraries run free classes in digital literacy for pensioners.",
+    "exampleTranslation": "Библиотеки проводят для пенсионеров бесплатные занятия по цифровой грамотности.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-009",
+    "word": "digital divide",
+    "partOfSpeech": "noun",
+    "translation": "цифровое неравенство",
+    "transcription": "/ˌdɪdʒɪtl dɪˈvaɪd/",
+    "example": "Cheap internet access could help to close the digital divide.",
+    "exampleTranslation": "Дешёвый доступ в интернет мог бы сократить цифровое неравенство.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-010",
+    "word": "data privacy",
+    "partOfSpeech": "noun",
+    "translation": "конфиденциальность данных",
+    "transcription": "/ˌdeɪtə ˈprɪvəsi/",
+    "example": "Users are increasingly worried about data privacy on social platforms.",
+    "exampleTranslation": "Пользователей всё больше беспокоит конфиденциальность данных в социальных сетях.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-011",
+    "word": "cybercrime",
+    "partOfSpeech": "noun",
+    "translation": "киберпреступность",
+    "transcription": "/ˈsaɪbəkraɪm/",
+    "example": "Small businesses are often the easiest targets for cybercrime.",
+    "exampleTranslation": "Малый бизнес часто становится самой лёгкой мишенью для киберпреступников.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-012",
+    "word": "identity theft",
+    "partOfSpeech": "noun",
+    "translation": "кража личных данных",
+    "transcription": "/aɪˈdentəti θeft/",
+    "example": "Shredding old bank letters can protect you from identity theft.",
+    "exampleTranslation": "Уничтожение старых банковских писем может защитить вас от кражи личных данных.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-013",
+    "word": "hacker",
+    "partOfSpeech": "noun",
+    "translation": "хакер",
+    "transcription": "/ˈhækə/",
+    "example": "A teenage hacker gained access to thousands of email accounts.",
+    "exampleTranslation": "Хакер-подросток получил доступ к тысячам почтовых ящиков.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-014",
+    "word": "password",
+    "partOfSpeech": "noun",
+    "translation": "пароль",
+    "transcription": "/ˈpɑːswɜːd/",
+    "example": "Choose a password that nobody could easily guess.",
+    "exampleTranslation": "Выберите пароль, который никто не смог бы легко угадать.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-015",
+    "word": "device",
+    "partOfSpeech": "noun",
+    "translation": "устройство",
+    "transcription": "/dɪˈvaɪs/",
+    "example": "The device measures your heart rate while you sleep.",
+    "exampleTranslation": "Устройство измеряет ваш пульс, пока вы спите.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-016",
+    "word": "gadget",
+    "partOfSpeech": "noun",
+    "translation": "гаджет, приспособление",
+    "transcription": "/ˈɡædʒɪt/",
+    "example": "He buys every new gadget as soon as it appears.",
+    "exampleTranslation": "Он покупает каждый новый гаджет, как только тот появляется.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-017",
+    "word": "appliance",
+    "partOfSpeech": "noun",
+    "translation": "бытовой прибор",
+    "transcription": "/əˈplaɪəns/",
+    "example": "Switch off every kitchen appliance before you go on holiday.",
+    "exampleTranslation": "Перед отъездом в отпуск выключите все кухонные приборы.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-018",
+    "word": "labour-saving",
+    "partOfSpeech": "adjective",
+    "translation": "облегчающий труд",
+    "transcription": "/ˈleɪbə ˌseɪvɪŋ/",
+    "example": "The dishwasher is probably my favourite labour-saving machine.",
+    "exampleTranslation": "Посудомойка, наверное, моя любимая техника из тех, что экономят силы.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-019",
+    "word": "wireless",
+    "partOfSpeech": "adjective",
+    "translation": "беспроводной",
+    "transcription": "/ˈwaɪələs/",
+    "example": "All the classrooms now have wireless internet access.",
+    "exampleTranslation": "Теперь во всех классах есть беспроводной доступ в интернет.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-020",
+    "word": "broadband",
+    "partOfSpeech": "noun",
+    "translation": "широкополосный интернет",
+    "transcription": "/ˈbrɔːdbænd/",
+    "example": "Many villages still do not have reliable broadband.",
+    "exampleTranslation": "Во многих деревнях до сих пор нет надёжного широкополосного интернета.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-021",
+    "word": "download",
+    "partOfSpeech": "verb",
+    "translation": "скачивать",
+    "transcription": "/ˌdaʊnˈləʊd/",
+    "example": "You can download the app free of charge from our website.",
+    "exampleTranslation": "Вы можете бесплатно скачать приложение с нашего сайта.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-022",
+    "word": "software",
+    "partOfSpeech": "noun",
+    "translation": "программное обеспечение",
+    "transcription": "/ˈsɒftweə/",
+    "example": "The new software helps shops to predict what customers will buy.",
+    "exampleTranslation": "Новая программа помогает магазинам предсказывать, что купят клиенты.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-023",
+    "word": "hardware",
+    "partOfSpeech": "noun",
+    "translation": "аппаратное обеспечение, оборудование",
+    "transcription": "/ˈhɑːdweə/",
+    "example": "Upgrading the hardware would be cheaper than buying new computers.",
+    "exampleTranslation": "Обновить оборудование было бы дешевле, чем купить новые компьютеры.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-024",
+    "word": "algorithm",
+    "partOfSpeech": "noun",
+    "translation": "алгоритм",
+    "transcription": "/ˈælɡərɪðəm/",
+    "example": "An algorithm decides which videos appear on your screen.",
+    "exampleTranslation": "Какие видео появятся на вашем экране, решает алгоритм.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-025",
+    "word": "search engine",
+    "partOfSpeech": "noun",
+    "translation": "поисковая система",
+    "transcription": "/ˈsɜːtʃ ˌendʒɪn/",
+    "example": "Most people never look beyond the first page of a search engine.",
+    "exampleTranslation": "Большинство людей никогда не заглядывают дальше первой страницы поисковика.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-026",
+    "word": "social media",
+    "partOfSpeech": "noun",
+    "translation": "социальные сети",
+    "transcription": "/ˌsəʊʃl ˈmiːdiə/",
+    "example": "Young people often get their news from social media.",
+    "exampleTranslation": "Молодые люди часто узнают новости из социальных сетей.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-027",
+    "word": "screen time",
+    "partOfSpeech": "noun",
+    "translation": "время перед экраном",
+    "transcription": "/ˈskriːn taɪm/",
+    "example": "Paediatricians recommend limiting screen time for children under five.",
+    "exampleTranslation": "Педиатры советуют ограничивать время перед экраном детям до пяти лет.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-028",
+    "word": "online banking",
+    "partOfSpeech": "noun",
+    "translation": "онлайн-банкинг",
+    "transcription": "/ˌɒnlaɪn ˈbæŋkɪŋ/",
+    "example": "Online banking has led to the closure of many local branches.",
+    "exampleTranslation": "Онлайн-банкинг привёл к закрытию многих местных отделений.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-029",
+    "word": "virtual reality",
+    "partOfSpeech": "noun",
+    "translation": "виртуальная реальность",
+    "transcription": "/ˌvɜːtʃuəl riˈæləti/",
+    "example": "Trainee pilots practise emergency landings in virtual reality.",
+    "exampleTranslation": "Будущие пилоты отрабатывают аварийные посадки в виртуальной реальности.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-030",
+    "word": "three-dimensional printing",
+    "partOfSpeech": "noun",
+    "translation": "трёхмерная печать",
+    "transcription": "/ˌθriː daɪˌmenʃənl ˈprɪntɪŋ/",
+    "example": "Three-dimensional printing allows hospitals to make cheap artificial hands.",
+    "exampleTranslation": "Трёхмерная печать позволяет больницам изготавливать дешёвые протезы рук.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-031",
+    "word": "robotics",
+    "partOfSpeech": "noun",
+    "translation": "робототехника",
+    "transcription": "/rəʊˈbɒtɪks/",
+    "example": "She teaches robotics to teenagers at a summer camp.",
+    "exampleTranslation": "Она преподаёт робототехнику подросткам в летнем лагере.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-032",
+    "word": "driverless car",
+    "partOfSpeech": "noun",
+    "translation": "беспилотный автомобиль",
+    "transcription": "/ˌdraɪvələs ˈkɑː/",
+    "example": "A driverless car can react faster than most human beings.",
+    "exampleTranslation": "Беспилотный автомобиль может реагировать быстрее большинства людей.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-033",
+    "word": "satellite",
+    "partOfSpeech": "noun",
+    "translation": "спутник",
+    "transcription": "/ˈsætəlaɪt/",
+    "example": "The satellite sends back detailed pictures of the Earth's surface.",
+    "exampleTranslation": "Спутник передаёт подробные снимки поверхности Земли.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-034",
+    "word": "space exploration",
+    "partOfSpeech": "noun",
+    "translation": "освоение космоса",
+    "transcription": "/ˈspeɪs ˌekspləˌreɪʃn/",
+    "example": "Some taxpayers believe that space exploration is a waste of money.",
+    "exampleTranslation": "Некоторые налогоплательщики считают освоение космоса пустой тратой денег.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-035",
+    "word": "nanotechnology",
+    "partOfSpeech": "noun",
+    "translation": "нанотехнологии",
+    "transcription": "/ˌnænəʊtekˈnɒlədʒi/",
+    "example": "Nanotechnology is used in sun creams, paints and sports equipment.",
+    "exampleTranslation": "Нанотехнологии используют в солнцезащитных кремах, красках и спортивном снаряжении.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-036",
+    "word": "genetic engineering",
+    "partOfSpeech": "noun",
+    "translation": "генная инженерия",
+    "transcription": "/dʒəˌnetɪk ˌendʒɪˈnɪərɪŋ/",
+    "example": "Genetic engineering may one day remove inherited diseases altogether.",
+    "exampleTranslation": "Возможно, однажды генная инженерия полностью избавит нас от наследственных болезней.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-037",
+    "word": "researcher",
+    "partOfSpeech": "noun",
+    "translation": "исследователь",
+    "transcription": "/rɪˈsɜːtʃə/",
+    "example": "A young researcher noticed the error in the original data.",
+    "exampleTranslation": "Ошибку в исходных данных заметил молодой исследователь.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-038",
+    "word": "experiment",
+    "partOfSpeech": "noun",
+    "translation": "эксперимент",
+    "transcription": "/ɪkˈsperɪmənt/",
+    "example": "The experiment was repeated several times to confirm the results.",
+    "exampleTranslation": "Чтобы подтвердить результаты, эксперимент повторили несколько раз.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-039",
+    "word": "laboratory",
+    "partOfSpeech": "noun",
+    "translation": "лаборатория",
+    "transcription": "/ləˈbɒrətri/",
+    "example": "Samples are sent to the laboratory for detailed testing.",
+    "exampleTranslation": "Образцы отправляют в лабораторию на подробный анализ.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-040",
+    "word": "patent",
+    "partOfSpeech": "noun",
+    "translation": "патент",
+    "transcription": "/ˈpætnt/",
+    "example": "The company holds a patent on the folding mechanism.",
+    "exampleTranslation": "Компания владеет патентом на складной механизм этого устройства.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-041",
+    "word": "prototype",
+    "partOfSpeech": "noun",
+    "translation": "опытный образец, прототип",
+    "transcription": "/ˈprəʊtətaɪp/",
+    "example": "Engineers tested the first prototype on an empty runway.",
+    "exampleTranslation": "Инженеры испытали первый прототип на пустой взлётной полосе.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-042",
+    "word": "invention",
+    "partOfSpeech": "noun",
+    "translation": "изобретение",
+    "transcription": "/ɪnˈvenʃn/",
+    "example": "The invention of the printing press transformed European society.",
+    "exampleTranslation": "Изобретение печатного станка полностью изменило европейское общество.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-043",
+    "word": "pioneer",
+    "partOfSpeech": "noun",
+    "translation": "первопроходец",
+    "transcription": "/ˌpaɪəˈnɪə/",
+    "example": "Ada Lovelace was a pioneer of modern computing.",
+    "exampleTranslation": "Ада Лавлейс была одной из первопроходцев современной вычислительной техники.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-044",
+    "word": "revolutionise",
+    "partOfSpeech": "verb",
+    "translation": "совершить переворот в",
+    "transcription": "/ˌrevəˈluːʃənaɪz/",
+    "example": "Smartphones have revolutionised the way we shop and travel.",
+    "exampleTranslation": "Смартфоны совершили переворот в том, как мы покупаем и путешествуем.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-045",
+    "word": "transform",
+    "partOfSpeech": "verb",
+    "translation": "преобразовать, коренным образом изменить",
+    "transcription": "/trænsˈfɔːm/",
+    "example": "Cheap sensors could transform the way farmers water their fields.",
+    "exampleTranslation": "Дешёвые датчики могли бы изменить то, как фермеры поливают поля.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-046",
+    "word": "keep pace with",
+    "partOfSpeech": "phrase",
+    "translation": "поспевать за",
+    "transcription": "/kiːp peɪs wɪð/",
+    "example": "The law cannot always keep pace with new technology.",
+    "exampleTranslation": "Закон не всегда поспевает за новыми технологиями.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-047",
+    "word": "rapid advances",
+    "partOfSpeech": "noun",
+    "translation": "стремительное развитие",
+    "transcription": "/ˌræpɪd ədˈvɑːnsɪz/",
+    "example": "Rapid advances in medicine have made many operations much safer.",
+    "exampleTranslation": "Стремительное развитие медицины сделало многие операции намного безопаснее.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-048",
+    "word": "technological progress",
+    "partOfSpeech": "noun",
+    "translation": "технический прогресс",
+    "transcription": "/ˌteknəˌlɒdʒɪkl ˈprəʊɡres/",
+    "example": "Sadly, not everyone benefits equally from technological progress.",
+    "exampleTranslation": "К сожалению, не все в равной степени выигрывают от технического прогресса.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-049",
+    "word": "user-friendly",
+    "partOfSpeech": "adjective",
+    "translation": "удобный для пользователя",
+    "transcription": "/ˌjuːzə ˈfrendli/",
+    "example": "The new ticket machines are faster and much more user-friendly.",
+    "exampleTranslation": "Новые билетные автоматы быстрее и гораздо удобнее для пользователя.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-050",
+    "word": "interactive",
+    "partOfSpeech": "adjective",
+    "translation": "интерактивный",
+    "transcription": "/ˌɪntərˈæktɪv/",
+    "example": "Children learn faster with interactive displays than with printed signs.",
+    "exampleTranslation": "С интерактивными экранами дети учатся быстрее, чем с печатными табличками.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-051",
+    "word": "portable",
+    "partOfSpeech": "adjective",
+    "translation": "портативный",
+    "transcription": "/ˈpɔːtəbl/",
+    "example": "Nurses carry a portable scanner to reach patients in remote areas.",
+    "exampleTranslation": "Медсёстры берут с собой портативный сканер, чтобы обследовать пациентов в отдалённых районах.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-052",
+    "word": "reliable",
+    "partOfSpeech": "adjective",
+    "translation": "надёжный",
+    "transcription": "/rɪˈlaɪəbl/",
+    "example": "Older machines are slower but often more reliable.",
+    "exampleTranslation": "Старые машины медленнее, но часто более надёжны в работе.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-053",
+    "word": "malfunction",
+    "partOfSpeech": "noun",
+    "translation": "неисправность, сбой",
+    "transcription": "/ˌmælˈfʌŋkʃn/",
+    "example": "A computer malfunction delayed all flights from the airport.",
+    "exampleTranslation": "Сбой в компьютере задержал все рейсы из аэропорта.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-054",
+    "word": "break down",
+    "partOfSpeech": "phrasal verb",
+    "translation": "сломаться (о машине)",
+    "transcription": "/breɪk daʊn/",
+    "example": "The printer always seems to break down before an important meeting.",
+    "exampleTranslation": "Кажется, принтер всегда ломается перед важной встречей.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-055",
+    "word": "troubleshoot",
+    "partOfSpeech": "verb",
+    "translation": "находить и устранять неполадки",
+    "transcription": "/ˈtrʌblʃuːt/",
+    "example": "A technician can troubleshoot most problems over the telephone.",
+    "exampleTranslation": "Большинство неполадок техник может устранить по телефону.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-056",
+    "word": "upgrade",
+    "partOfSpeech": "verb",
+    "translation": "обновлять, модернизировать",
+    "transcription": "/ˌʌpˈɡreɪd/",
+    "example": "The council plans to upgrade the computers in every library.",
+    "exampleTranslation": "Совет планирует обновить компьютеры во всех библиотеках города.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-057",
+    "word": "install",
+    "partOfSpeech": "verb",
+    "translation": "устанавливать",
+    "transcription": "/ɪnˈstɔːl/",
+    "example": "It took ten minutes to install the software on my laptop.",
+    "exampleTranslation": "Чтобы установить программу на мой ноутбук, понадобилось десять минут.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-058",
+    "word": "back up",
+    "partOfSpeech": "phrasal verb",
+    "translation": "делать резервную копию",
+    "transcription": "/bæk ʌp/",
+    "example": "Always back up your photographs before you change phones.",
+    "exampleTranslation": "Перед сменой телефона всегда делайте резервную копию фотографий.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-059",
+    "word": "store data",
+    "partOfSpeech": "phrase",
+    "translation": "хранить данные",
+    "transcription": "/stɔː ˈdeɪtə/",
+    "example": "Banks store data in several secure locations around the country.",
+    "exampleTranslation": "Банки хранят данные в нескольких защищённых местах по стране.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-060",
+    "word": "cloud storage",
+    "partOfSpeech": "noun",
+    "translation": "облачное хранилище",
+    "transcription": "/ˈklaʊd ˌstɔːrɪdʒ/",
+    "example": "Cloud storage makes it easy to share large files.",
+    "exampleTranslation": "Облачное хранилище позволяет легко делиться большими файлами.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-061",
+    "word": "connectivity",
+    "partOfSpeech": "noun",
+    "translation": "возможность подключения, связь",
+    "transcription": "/ˌkɒnekˈtɪvəti/",
+    "example": "Poor connectivity makes remote work difficult on small islands.",
+    "exampleTranslation": "Плохая связь затрудняет удалённую работу на маленьких островах.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-062",
+    "word": "surveillance",
+    "partOfSpeech": "noun",
+    "translation": "наблюдение, слежка",
+    "transcription": "/sɜːˈveɪləns/",
+    "example": "Some citizens fear that constant surveillance limits their freedom.",
+    "exampleTranslation": "Некоторые граждане опасаются, что постоянная слежка ограничивает их свободу.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-063",
+    "word": "facial recognition",
+    "partOfSpeech": "noun",
+    "translation": "распознавание лиц",
+    "transcription": "/ˌfeɪʃl ˌrekəɡˈnɪʃn/",
+    "example": "The airport uses facial recognition to speed up passport checks.",
+    "exampleTranslation": "В аэропорту применяют распознавание лиц, чтобы ускорить паспортный контроль.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-064",
+    "word": "invasion of privacy",
+    "partOfSpeech": "phrase",
+    "translation": "вторжение в частную жизнь",
+    "transcription": "/ɪnˌveɪʒn əv ˈprɪvəsi/",
+    "example": "Reading an employee's private messages is an invasion of privacy.",
+    "exampleTranslation": "Чтение личных сообщений сотрудника — это вторжение в частную жизнь.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-065",
+    "word": "misinformation",
+    "partOfSpeech": "noun",
+    "translation": "недостоверная информация",
+    "transcription": "/ˌmɪsɪnfəˈmeɪʃn/",
+    "example": "Misinformation about the vaccine spread quickly on the internet.",
+    "exampleTranslation": "Недостоверная информация о вакцине быстро распространилась в интернете.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-066",
+    "word": "video call",
+    "partOfSpeech": "noun",
+    "translation": "видеозвонок",
+    "transcription": "/ˈvɪdiəʊ kɔːl/",
+    "example": "A weekly video call keeps her close to her grandchildren.",
+    "exampleTranslation": "Еженедельный видеозвонок помогает ей оставаться близкой с внуками.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-067",
+    "word": "instant messaging",
+    "partOfSpeech": "noun",
+    "translation": "мгновенный обмен сообщениями",
+    "transcription": "/ˌɪnstənt ˈmesɪdʒɪŋ/",
+    "example": "Instant messaging has replaced email in many small offices.",
+    "exampleTranslation": "Во многих небольших офисах мессенджеры заменили электронную почту.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-068",
+    "word": "touch screen",
+    "partOfSpeech": "noun",
+    "translation": "сенсорный экран",
+    "transcription": "/ˈtʌtʃ skriːn/",
+    "example": "The touch screen does not work well with wet fingers.",
+    "exampleTranslation": "Сенсорный экран плохо реагирует на мокрые пальцы.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-069",
+    "word": "computer literate",
+    "partOfSpeech": "adjective",
+    "translation": "умеющий пользоваться компьютером",
+    "transcription": "/kəmˌpjuːtə ˈlɪtərət/",
+    "example": "Applicants must be computer literate and willing to travel.",
+    "exampleTranslation": "Кандидаты должны уметь пользоваться компьютером и быть готовы к поездкам.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-070",
+    "word": "programming",
+    "partOfSpeech": "noun",
+    "translation": "программирование",
+    "transcription": "/ˈprəʊɡræmɪŋ/",
+    "example": "She learned programming by building simple games for her brother.",
+    "exampleTranslation": "Она научилась программированию, создавая простые игры для брата.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-071",
+    "word": "high-tech",
+    "partOfSpeech": "adjective",
+    "translation": "высокотехнологичный",
+    "transcription": "/ˌhaɪ ˈtek/",
+    "example": "Several high-tech companies have opened offices near the university.",
+    "exampleTranslation": "Рядом с университетом открыли офисы несколько высокотехнологичных компаний.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-072",
+    "word": "machinery",
+    "partOfSpeech": "noun",
+    "translation": "машины, оборудование",
+    "transcription": "/məˈʃiːnəri/",
+    "example": "Modern farm machinery can harvest a large field in hours.",
+    "exampleTranslation": "Современная сельхозтехника может убрать большое поле за несколько часов.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-073",
+    "word": "assembly line",
+    "partOfSpeech": "noun",
+    "translation": "конвейер, сборочная линия",
+    "transcription": "/əˈsembli laɪn/",
+    "example": "Robots now do the heaviest work on the assembly line.",
+    "exampleTranslation": "Самую тяжёлую работу на сборочной линии теперь выполняют роботы.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-074",
+    "word": "smart home",
+    "partOfSpeech": "noun",
+    "translation": "умный дом",
+    "transcription": "/ˌsmɑːt ˈhəʊm/",
+    "example": "In a smart home, the heating turns on before you arrive.",
+    "exampleTranslation": "В умном доме отопление включается до вашего прихода.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-075",
+    "word": "wearable technology",
+    "partOfSpeech": "noun",
+    "translation": "носимые устройства",
+    "transcription": "/ˌweərəbl tekˈnɒlədʒi/",
+    "example": "Wearable technology can warn people about irregular heartbeats.",
+    "exampleTranslation": "Носимые устройства могут предупреждать людей о нарушениях сердечного ритма.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-076",
+    "word": "rely heavily on",
+    "partOfSpeech": "phrase",
+    "translation": "сильно зависеть от",
+    "transcription": "/rɪˈlaɪ ˈhevɪli ɒn/",
+    "example": "Modern hospitals rely heavily on complex computer systems.",
+    "exampleTranslation": "Современные больницы сильно зависят от сложных компьютерных систем управления.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-077",
+    "word": "overreliance",
+    "partOfSpeech": "noun",
+    "translation": "чрезмерная зависимость",
+    "transcription": "/ˌəʊvərɪˈlaɪəns/",
+    "example": "Overreliance on calculators may weaken basic maths skills.",
+    "exampleTranslation": "Чрезмерная зависимость от калькуляторов может ослабить базовые навыки счёта.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-078",
+    "word": "make life easier",
+    "partOfSpeech": "phrase",
+    "translation": "облегчать жизнь",
+    "transcription": "/meɪk laɪf ˈiːziə/",
+    "example": "Contactless payment was designed to make life easier for travellers.",
+    "exampleTranslation": "Бесконтактную оплату придумали, чтобы облегчить жизнь путешественникам.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-079",
+    "word": "get in touch",
+    "partOfSpeech": "phrase",
+    "translation": "связаться",
+    "transcription": "/ɡet ɪn tʌtʃ/",
+    "example": "Social networks help old school friends to get in touch.",
+    "exampleTranslation": "Социальные сети помогают старым школьным друзьям снова связаться друг с другом.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-080",
+    "word": "access information",
+    "partOfSpeech": "phrase",
+    "translation": "получать доступ к информации",
+    "transcription": "/ˈækses ˌɪnfəˈmeɪʃn/",
+    "example": "People can now access information from anywhere in the world.",
+    "exampleTranslation": "Теперь люди могут получать информацию из любой точки мира.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-081",
+    "word": "online security",
+    "partOfSpeech": "noun",
+    "translation": "безопасность в интернете",
+    "transcription": "/ˌɒnlaɪn sɪˈkjʊərəti/",
+    "example": "Schools should teach children the basics of online security.",
+    "exampleTranslation": "Школы должны учить детей основам безопасности в интернете.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-082",
+    "word": "virus protection",
+    "partOfSpeech": "noun",
+    "translation": "защита от вирусов",
+    "transcription": "/ˈvaɪrəs prəˌtekʃn/",
+    "example": "This laptop comes with a year of free virus protection.",
+    "exampleTranslation": "К этому ноутбуку прилагается год бесплатной защиты от вирусов.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-083",
+    "word": "electronic waste",
+    "partOfSpeech": "noun",
+    "translation": "электронные отходы",
+    "transcription": "/ˌelekˌtrɒnɪk ˈweɪst/",
+    "example": "Electronic waste contains valuable metals such as gold and copper.",
+    "exampleTranslation": "Электронные отходы содержат ценные металлы, например золото и медь.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-084",
+    "word": "planned obsolescence",
+    "partOfSpeech": "noun",
+    "translation": "запланированное устаревание",
+    "transcription": "/ˌplænd ˌɒbsəˈlesns/",
+    "example": "Consumer groups often accuse phone makers of planned obsolescence.",
+    "exampleTranslation": "Союзы потребителей часто обвиняют производителей телефонов в запланированном устаревании.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-085",
+    "word": "rechargeable battery",
+    "partOfSpeech": "noun",
+    "translation": "аккумулятор",
+    "transcription": "/riːˌtʃɑːdʒəbl ˈbætəri/",
+    "example": "The torch runs for ten hours on a rechargeable battery.",
+    "exampleTranslation": "Фонарик работает от аккумулятора десять часов подряд.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-086",
+    "word": "power cut",
+    "partOfSpeech": "noun",
+    "translation": "отключение электричества",
+    "transcription": "/ˈpaʊə kʌt/",
+    "example": "A sudden power cut left the whole street in darkness.",
+    "exampleTranslation": "Из-за внезапного отключения электричества вся улица погрузилась в темноту.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-087",
+    "word": "remote control",
+    "partOfSpeech": "noun",
+    "translation": "пульт, дистанционное управление",
+    "transcription": "/rɪˌməʊt kənˈtrəʊl/",
+    "example": "The garage door opens at the press of a remote control.",
+    "exampleTranslation": "Гаражная дверь открывается нажатием кнопки на пульте управления.",
+    "level": "B1"
+  },
+  {
+    "id": "technology-088",
+    "word": "sensor",
+    "partOfSpeech": "noun",
+    "translation": "датчик",
+    "transcription": "/ˈsensə/",
+    "example": "A sensor turns the lights off when the room is empty.",
+    "exampleTranslation": "Датчик выключает свет, когда в комнате никого нет.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-089",
+    "word": "navigation system",
+    "partOfSpeech": "noun",
+    "translation": "навигационная система",
+    "transcription": "/ˌnævɪˈɡeɪʃn ˌsɪstəm/",
+    "example": "The navigation system sent us down a very narrow road.",
+    "exampleTranslation": "Навигатор отправил нас по очень узкой дороге.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-090",
+    "word": "data analysis",
+    "partOfSpeech": "noun",
+    "translation": "анализ данных",
+    "transcription": "/ˌdeɪtə əˈnæləsɪs/",
+    "example": "Careful data analysis revealed a surprising pattern in hospital visits.",
+    "exampleTranslation": "Тщательный анализ данных выявил удивительную закономерность в посещениях больниц.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-091",
+    "word": "simulation",
+    "partOfSpeech": "noun",
+    "translation": "моделирование, имитация",
+    "transcription": "/ˌsɪmjuˈleɪʃn/",
+    "example": "A computer simulation showed how the bridge would react to wind.",
+    "exampleTranslation": "Компьютерное моделирование показало, как мост поведёт себя при ветре.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-092",
+    "word": "implement",
+    "partOfSpeech": "verb",
+    "translation": "внедрять, осуществлять",
+    "transcription": "/ˈɪmplɪment/",
+    "example": "It took two years to implement the new system nationwide.",
+    "exampleTranslation": "На внедрение новой системы по всей стране ушло два года.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-093",
+    "word": "compatible",
+    "partOfSpeech": "adjective",
+    "translation": "совместимый",
+    "transcription": "/kəmˈpætəbl/",
+    "example": "The charger is not compatible with older versions of the phone.",
+    "exampleTranslation": "Зарядное устройство несовместимо со старыми версиями телефона.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-094",
+    "word": "sophisticated",
+    "partOfSpeech": "adjective",
+    "translation": "сложный, усовершенствованный",
+    "transcription": "/səˈfɪstɪkeɪtɪd/",
+    "example": "Criminals are using increasingly sophisticated methods to steal data.",
+    "exampleTranslation": "Преступники используют всё более изощрённые методы кражи данных.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-095",
+    "word": "groundbreaking",
+    "partOfSpeech": "adjective",
+    "translation": "новаторский",
+    "transcription": "/ˈɡraʊndbreɪkɪŋ/",
+    "example": "Her groundbreaking research led to a new treatment for blindness.",
+    "exampleTranslation": "Её новаторское исследование привело к новому методу лечения слепоты.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-096",
+    "word": "drawback",
+    "partOfSpeech": "noun",
+    "translation": "недостаток",
+    "transcription": "/ˈdrɔːbæk/",
+    "example": "The main drawback of electric cars is their limited range.",
+    "exampleTranslation": "Главный недостаток электромобилей — ограниченный запас хода.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-097",
+    "word": "ethical concerns",
+    "partOfSpeech": "noun",
+    "translation": "этические вопросы, опасения",
+    "transcription": "/ˌeθɪkl kənˈsɜːnz/",
+    "example": "Cloning animals raises serious ethical concerns among scientists.",
+    "exampleTranslation": "Клонирование животных вызывает у учёных серьёзные этические опасения.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-098",
+    "word": "replace human workers",
+    "partOfSpeech": "phrase",
+    "translation": "заменить людей на рабочих местах",
+    "transcription": "/rɪˈpleɪs ˈhjuːmən ˈwɜːkəz/",
+    "example": "Machines may soon replace human workers in most warehouses.",
+    "exampleTranslation": "Возможно, скоро машины заменят людей на большинстве складов.",
+    "level": "B2"
+  },
+  {
+    "id": "technology-099",
+    "word": "early adopter",
+    "partOfSpeech": "noun",
+    "translation": "тот, кто первым пробует новинки",
+    "transcription": "/ˌɜːli əˈdɒptə/",
+    "example": "As an early adopter, she owned an electric car in 2010.",
+    "exampleTranslation": "Она любит пробовать новинки первой и уже в 2010 году ездила на электромобиле.",
+    "level": "C1"
+  },
+  {
+    "id": "technology-100",
+    "word": "computerised",
+    "partOfSpeech": "adjective",
+    "translation": "компьютеризированный",
+    "transcription": "/kəmˈpjuːtəraɪzd/",
+    "example": "The library has a computerised system for finding rare books.",
+    "exampleTranslation": "В библиотеке есть компьютеризированная система поиска редких книг.",
+    "level": "B2"
+  }
+]

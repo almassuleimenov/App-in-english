@@ -1,0 +1,349 @@
+{
+ "tokens": {
+  "url": "https://new.computer/?ref=minimal.gallery",
+  "title": "New Computer",
+  "viewport": "1280x900",
+  "pageHeight": 969,
+  "generator": null,
+  "previewImage": "https://dot-landing-1ypq1naat-foobarbaz-inc.vercel.app/opengraph-image.png?c5b47b123f27770f",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#ffffff",
+     2304000
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     22164
+    ],
+    [
+     "#00000070",
+     494
+    ]
+   ],
+   "borders": [
+    [
+     "#00000070",
+     1
+    ]
+   ]
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "An update on New Computer and Dot",
+     "family": "__dieGroteskB_9157e4, __dieGroteskB_Fallback_9157e4",
+     "weight": "500",
+     "size": "24px",
+     "lineHeight": "42px",
+     "letterSpacing": "-0.2px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "770px"
+    },
+    "h2": null,
+    "h3": null,
+    "body": {
+     "sample": "© 2023-2026 New Computer",
+     "family": "__dieGroteskA_568871, __dieGroteskA_Fallback_568871",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "18px",
+     "letterSpacing": "0.35px",
+     "transform": "none",
+     "color": "#00000070",
+     "maxWidth": "179px"
+    },
+    "link": null,
+    "button": {
+     "sample": "X.com",
+     "family": "__dieGroteskA_568871, __dieGroteskA_Fallback_568871",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "18px",
+     "letterSpacing": "0.35px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "39px"
+    },
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "__dieGroteskA_568871 400",
+     1376
+    ],
+    [
+     "__dieGroteskB_9157e4 500",
+     33
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "16px",
+     1326
+    ],
+    [
+     "13px",
+     50
+    ],
+    [
+     "24px",
+     33
+    ]
+   ],
+   "loadedFaces": [
+    "__dieGroteskA_568871 400 normal",
+    "__dieGroteskA_Fallback_568871 normal normal",
+    "__dieGroteskB_9157e4 500 normal",
+    "__dieGroteskB_Fallback_9157e4 normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "100",
+     "src": "/_next/static/media/a3aa352548421ef5-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "200",
+     "src": "/_next/static/media/a0d355b6f853f7a5-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "300",
+     "src": "/_next/static/media/6875558a6bf8b473-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "400",
+     "src": "/_next/static/media/b8b602dde3b200a3-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "500",
+     "src": "/_next/static/media/ab4703abc2b7ee76-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "700",
+     "src": "/_next/static/media/a07a5ad7ad525d79-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "800",
+     "src": "/_next/static/media/816daa23d971c838-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_568871",
+     "weight": "900",
+     "src": "/_next/static/media/c045fae0e4d8b6b4-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskA_Fallback_568871",
+     "weight": "",
+     "src": null,
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskB_9157e4",
+     "weight": "100",
+     "src": "/_next/static/media/00ee4df6848c7e2c-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskB_9157e4",
+     "weight": "200",
+     "src": "/_next/static/media/2778644a25b4ed72-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskB_9157e4",
+     "weight": "300",
+     "src": "/_next/static/media/c3d1e5d50a43fcf3-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskB_9157e4",
+     "weight": "400",
+     "src": "/_next/static/media/ad67cbd119d4279d-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    },
+    {
+     "family": "__dieGroteskB_9157e4",
+     "weight": "500",
+     "src": "/_next/static/media/83bf899d7f85443c-s.p.otf",
+     "sheet": "https://new.computer/_next/static/css/80ea89f64bf93274.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "24px",
+     10
+    ],
+    [
+     "40px",
+     2
+    ],
+    [
+     "14px",
+     2
+    ],
+    [
+     "9px",
+     2
+    ],
+    [
+     "96px",
+     1
+    ],
+    [
+     "91px",
+     1
+    ],
+    [
+     "16px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "770px",
+     9
+    ],
+    [
+     "850px",
+     2
+    ]
+   ],
+   "grids": [],
+   "sections": [
+    {
+     "tag": "div.sc-9b60b242-30",
+     "h": 666,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.sc-125fba96-0",
+     "h": 303,
+     "padY": "91px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.2s",
+     2
+    ],
+    [
+     "1s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     2
+    ],
+    [
+     "ease-out",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "opacity",
+     3
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [],
+   "hoverRules": [
+    ".gmDNdp:hover { opacity: 0.68; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://new.computer/?ref=minimal.gallery",
+  "page": {
+   "screens": 1.1,
+   "sections": 2,
+   "avgSectionScreens": 0.54
+  },
+  "hero": {
+   "kind": "stacked list of 7",
+   "screens": 0.74,
+   "headingPx": 24,
+   "heading": "An update on New Computer and Dot",
+   "imageShare": 0,
+   "align": "start"
+  },
+  "nav": null,
+  "fixedOrSticky": [],
+  "outline": [
+   "0. stacked list of 7 · 0.74 screens · \"An update on New Computer and Dot\"",
+   "1. text block · 0.34 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.sc-9b60b242-30",
+    "kind": "stacked list of 7",
+    "repeat": 0,
+    "screens": 0.74,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 7,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1359,
+    "align": "start",
+    "headingPx": 24,
+    "heading": "An update on New Computer and Dot"
+   },
+   {
+    "i": 1,
+    "el": "div.sc-125fba96-0",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.34,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 48,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ },
+ "url": "https://new.computer/?ref=minimal.gallery"
+}

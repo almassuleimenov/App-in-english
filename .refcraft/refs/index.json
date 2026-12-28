@@ -1,0 +1,579 @@
+{
+ "tokens": {
+  "url": "https://www.index-space.org/",
+  "title": "Index Space",
+  "viewport": "1280x900",
+  "pageHeight": 5873,
+  "generator": null,
+  "previewImage": "https://index-sanity.b-cdn.net/images/yb96fmyv/production/0ec2b664440020a14efab8c6dcf8f0f04cd40114-2000x1050.jpg?w=1200&h=630&q=100&fit=crop&auto=format",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#0000000d",
+     20941681
+    ],
+    [
+     "#ffffff",
+     2309376
+    ],
+    [
+     "#ffffa5",
+     254112
+    ],
+    [
+     "#9ee6c4",
+     186897
+    ],
+    [
+     "#000000",
+     315
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#000000",
+     144660
+    ],
+    [
+     "#00000099",
+     7360
+    ]
+   ],
+   "borders": [
+    [
+     "#000000",
+     49
+    ],
+    [
+     "#00000099",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--spacing-nav-height": "var(--spacing-nav-height-desktop)",
+   "--spacing-page-start-offset": "var(--spacing-site-60)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Index NYC is a shared studio, event space, and community cen",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "24px",
+     "lineHeight": "31.2px",
+     "letterSpacing": "0.24px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "513px"
+    },
+    "h2": {
+     "sample": "Index Chinatown",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "32px",
+     "lineHeight": "41.6px",
+     "letterSpacing": "0.32px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "258px"
+    },
+    "h3": {
+     "sample": "Creative Showcase Vol. 7",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "normal",
+     "letterSpacing": "0.13px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "193px"
+    },
+    "body": {
+     "sample": "120 Walker St, Fl 3 & 4",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "20.8px",
+     "letterSpacing": "0.16px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "165px"
+    },
+    "link": {
+     "sample": "Index",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "20.8px",
+     "letterSpacing": "0.16px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "56px"
+    },
+    "button": {
+     "sample": "More Information",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "20.8px",
+     "letterSpacing": "0.16px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "144px"
+    },
+    "small": {
+     "sample": "Creative Showcase Vol. 7",
+     "family": "kmrWaldenburg, \"kmrWaldenburg Fallback\", Helvetica, \"Helvetica Neue\", Arial, sans-serif, Helvetica, \"Helvetica Neue\", Arial, sans-serif",
+     "weight": "400",
+     "size": "13px",
+     "lineHeight": "normal",
+     "letterSpacing": "0.13px",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "193px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "kmrWaldenburg 400",
+     7855
+    ],
+    [
+     "kmrWaldenburg 500",
+     5
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "20px",
+     5544
+    ],
+    [
+     "16px",
+     1604
+    ],
+    [
+     "24px",
+     334
+    ],
+    [
+     "13px",
+     244
+    ],
+    [
+     "32px",
+     134
+    ]
+   ],
+   "loadedFaces": [
+    "kmrWaldenburg 400 normal",
+    "kmrWaldenburg 500 normal",
+    "kmrWaldenburg Fallback normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "kmrWaldenburg",
+     "weight": "400",
+     "src": "../media/kmrwaldenburg_regular-s.p.0okapkdur6xj..woff2?dpl=dpl_BBVpBQWdAigwC72REy4QETVQPZ9v",
+     "sheet": "https://www.index-space.org/_next/static/chunks/14_gmliyd~e6l.css?dpl=dpl_BBVpBQWdAigwC72REy4QETVQPZ9v"
+    },
+    {
+     "family": "kmrWaldenburg",
+     "weight": "500",
+     "src": "../media/kmrwaldenburg_medium-s.p.0dq66vp07m4ct.woff2?dpl=dpl_BBVpBQWdAigwC72REy4QETVQPZ9v",
+     "sheet": "https://www.index-space.org/_next/static/chunks/14_gmliyd~e6l.css?dpl=dpl_BBVpBQWdAigwC72REy4QETVQPZ9v"
+    },
+    {
+     "family": "kmrWaldenburg Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://www.index-space.org/_next/static/chunks/14_gmliyd~e6l.css?dpl=dpl_BBVpBQWdAigwC72REy4QETVQPZ9v"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "3.35544e+07px",
+     8
+    ],
+    [
+     "5px",
+     6
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "20px",
+     96
+    ],
+    [
+     "10px",
+     60
+    ],
+    [
+     "5px",
+     40
+    ],
+    [
+     "2px",
+     33
+    ],
+    [
+     "40px",
+     16
+    ],
+    [
+     "3px",
+     2
+    ],
+    [
+     "30px",
+     2
+    ],
+    [
+     "125px",
+     1
+    ],
+    [
+     "160px",
+     1
+    ],
+    [
+     "217px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "833px",
+     57
+    ],
+    [
+     "1047px",
+     43
+    ],
+    [
+     "620px",
+     7
+    ],
+    [
+     "678px",
+     7
+    ],
+    [
+     "813px",
+     2
+    ]
+   ],
+   "grids": [
+    "12 cols, gap 20px",
+    "8 cols, gap 20px",
+    "1 cols, gap normal"
+   ],
+   "sections": [
+    {
+     "tag": "script",
+     "h": 0,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.page-sections",
+     "h": 5444,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.border-t-normal",
+     "h": 143,
+     "padY": "30px 30px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [],
+   "easings": [],
+   "transitionedProperties": [],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "slide-in-left",
+     "steps": "0%{transform: translate(100%);} 100%{transform: translate(0px);}"
+    },
+    {
+     "name": "slide-out-right",
+     "steps": "0%{transform: translate(0px);} 100%{transform: translate(100%);}"
+    },
+    {
+     "name": "slide-in-up",
+     "steps": "0%{transform: translateY(100%);} 100%{transform: translateY(0px);}"
+    },
+    {
+     "name": "slide-out-down",
+     "steps": "0%{transform: translateY(var(--panel-exit-y,0));} 100%{transform: translateY(100%);}"
+    },
+    {
+     "name": "status-pulse",
+     "steps": "0%, 100%{opacity: 1;} 50%{opacity: 0;}"
+    }
+   ],
+   "hoverRules": [
+    ".hover-surface-overlay:hover, .card-hover-target:hover .card-hover-button-fill { background-image: linear-gradient(var(--color-surface-hover), var(--color-surface-hover)); }",
+    ".group-hover\\:underline:is(:where(.group):hover *) { text-decoration-line: underline; }",
+    ".group-hover\\/header\\:pointer-events-auto:is(:where(.group\\/header):hover *) { pointer-events: auto; }",
+    ".group-hover\\/header\\:opacity-100:is(:where(.group\\/header):hover *) { opacity: 1; }",
+    ".hover\\:bg-copy-muted:hover { background-color: var(--color-copy-muted); }",
+    ".hover\\:bg-site-background:hover { background-color: var(--site-background); }",
+    ".hover\\:bg-surface-control-hover:hover { background-color: var(--color-surface-control-hover); }",
+    ".hover\\:bg-surface-hover:hover { background-color: var(--color-surface-hover); }",
+    ".hover\\:no-underline:hover { text-decoration-line: none; }",
+    ".hover\\:underline:hover { text-decoration-line: underline; }",
+    ".hover\\:decoration-dashed:hover { text-decoration-style: dashed; }",
+    ".hover\\:opacity-70:hover { opacity: 0.7; }",
+    ".hover\\:opacity-80:hover { opacity: 0.8; }",
+    ".hover\\:border-normal:hover { border: 1px solid var(--color-border); }",
+    ".\\[\\&_a\\:hover\\]\\:opacity-70 a:hover { opacity: 0.7; }",
+    ".\\[\\&\\:has\\(a\\:hover\\)_a\\:not\\(\\:hover\\)\\]\\:text-copy-muted:has(a:hover) a:not(: { color: var(--color-copy-muted); }",
+    ".group:hover .resource-image-duotone, .group:focus-visible .resource-image-duoto { filter: none; mix-blend-mode: normal; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://www.index-space.org/",
+  "page": {
+   "screens": 6.5,
+   "sections": 11,
+   "avgSectionScreens": 0.44
+  },
+  "hero": {
+   "kind": "heading + grid of 20 equal items",
+   "screens": 0.73,
+   "headingPx": 24,
+   "heading": "Index NYC is a shared studio, event spac",
+   "imageShare": 13.36,
+   "align": "start"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 9,
+   "burgerOnDesktop": true,
+   "height": 65
+  },
+  "fixedOrSticky": [
+   "header.group/header 1280x65 @top"
+  ],
+  "outline": [
+   "0. nav bar · 0.07 screens · full-bleed",
+   "1. heading + grid of 20 equal items · 0.73 screens · \"Index NYC is a shared studio, event spac\"",
+   "2. grid of 3 equal items · 0.76 screens · \"Index Chinatown\"",
+   "3. grid of 6 equal items · 0.56 screens · \"Creative Showcase Vol. 7\"",
+   "4. stacked list of 3 · 0.4 screens · \"COPYING\"",
+   "5. grid of 3 equal items · 0.27 screens · \"A PERMANENT REQUEST FOR PROPOSALS\"",
+   "6. text block · 0.14 screens · \"Explore a new passion and hone your skil\"",
+   "7. heading + grid of 15 equal items · 0.56 screens · full-bleed",
+   "8. split text + media · 0.94 screens · \"Host a Private Event in One of Our Space\"",
+   "9. text block · 0.27 screens · \"garden3d\"",
+   "10. footer · 0.16 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "header.group/header",
+    "kind": "nav bar",
+    "repeat": 3,
+    "screens": 0.07,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 59,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "section.content-cols-12",
+    "kind": "heading + grid of 20 equal items",
+    "repeat": 20,
+    "screens": 0.73,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 20,
+    "imageShare": 13.36,
+    "textChars": 98,
+    "align": "start",
+    "headingPx": 24,
+    "heading": "Index NYC is a shared studio, event spac"
+   },
+   {
+    "i": 2,
+    "el": "section.content-cols-8",
+    "kind": "grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.76,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 703,
+    "align": "start",
+    "headingPx": 32,
+    "heading": "Index Chinatown"
+   },
+   {
+    "i": 3,
+    "el": "section.content-cols-6",
+    "kind": "grid of 6 equal items",
+    "repeat": 6,
+    "screens": 0.56,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 6,
+    "mediaCount": 5,
+    "imageShare": 0.59,
+    "textChars": 260,
+    "align": "start",
+    "headingPx": 13,
+    "heading": "Creative Showcase Vol. 7"
+   },
+   {
+    "i": 4,
+    "el": "section.content-cols-8",
+    "kind": "stacked list of 3",
+    "repeat": 0,
+    "screens": 0.4,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.06,
+    "textChars": 162,
+    "align": "start",
+    "headingPx": 20,
+    "heading": "COPYING"
+   },
+   {
+    "i": 5,
+    "el": "section.content-cols-10",
+    "kind": "grid of 3 equal items",
+    "repeat": 0,
+    "screens": 0.27,
+    "fullBleed": false,
+    "bg": "rgb(255, 255, 165)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 274,
+    "align": "center",
+    "headingPx": 16,
+    "heading": "A PERMANENT REQUEST FOR PROPOSALS"
+   },
+   {
+    "i": 6,
+    "el": "section.mx-auto",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.14,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 88,
+    "align": "center",
+    "headingPx": 32,
+    "heading": "Explore a new passion and hone your skil"
+   },
+   {
+    "i": 7,
+    "el": "section.full-bleed",
+    "kind": "heading + grid of 15 equal items",
+    "repeat": 15,
+    "screens": 0.56,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 5772,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 8,
+    "el": "section.grid",
+    "kind": "split text + media",
+    "repeat": 20,
+    "screens": 0.94,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 20,
+    "imageShare": 8.31,
+    "textChars": 257,
+    "align": "center",
+    "headingPx": 24,
+    "heading": "Host a Private Event in One of Our Space"
+   },
+   {
+    "i": 9,
+    "el": "section.content-cols-12",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.27,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 165,
+    "align": "start",
+    "headingPx": 32,
+    "heading": "garden3d"
+   },
+   {
+    "i": 10,
+    "el": "footer.border-t-normal",
+    "kind": "footer",
+    "repeat": 0,
+    "screens": 0.16,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 102,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ },
+ "url": "https://index-space.org/"
+}

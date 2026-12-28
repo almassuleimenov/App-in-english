@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "travel-001",
+    "word": "tourist attraction",
+    "partOfSpeech": "noun",
+    "translation": "достопримечательность",
+    "transcription": "/ˈtʊərɪst əˌtrækʃn/",
+    "example": "The castle is the most popular tourist attraction in the area.",
+    "exampleTranslation": "Замок — самая популярная достопримечательность в округе.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-002",
+    "word": "tourism industry",
+    "partOfSpeech": "noun",
+    "translation": "индустрия туризма",
+    "transcription": "/ˈtʊərɪzəm ˌɪndəstri/",
+    "example": "The tourism industry employs one in four people on the island.",
+    "exampleTranslation": "В индустрии туризма занят каждый четвёртый житель острова.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-003",
+    "word": "mass tourism",
+    "partOfSpeech": "noun",
+    "translation": "массовый туризм",
+    "transcription": "/ˌmæs ˈtʊərɪzəm/",
+    "example": "Mass tourism has changed the quiet fishing villages completely.",
+    "exampleTranslation": "Массовый туризм полностью изменил тихие рыбацкие деревни на побережье.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-004",
+    "word": "ecotourism",
+    "partOfSpeech": "noun",
+    "translation": "экотуризм",
+    "transcription": "/ˈiːkəʊtʊərɪzəm/",
+    "example": "Ecotourism brings money to villages without harming the forest.",
+    "exampleTranslation": "Экотуризм приносит деревням деньги и не вредит лесу.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-005",
+    "word": "holiday resort",
+    "partOfSpeech": "noun",
+    "translation": "курорт",
+    "transcription": "/ˈhɒlədeɪ rɪˌzɔːt/",
+    "example": "The holiday resort is almost empty between November and March.",
+    "exampleTranslation": "С ноября по март этот курорт почти пустует.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-006",
+    "word": "seaside",
+    "partOfSpeech": "noun",
+    "translation": "побережье, взморье",
+    "transcription": "/ˈsiːsaɪd/",
+    "example": "We used to spend every August at the seaside.",
+    "exampleTranslation": "Раньше каждый август мы проводили на море.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-007",
+    "word": "destination",
+    "partOfSpeech": "noun",
+    "translation": "место назначения, направление",
+    "transcription": "/ˌdestɪˈneɪʃn/",
+    "example": "Portugal has become a favourite destination for young families.",
+    "exampleTranslation": "Португалия стала любимым направлением молодых семей с детьми.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-008",
+    "word": "accommodation",
+    "partOfSpeech": "noun",
+    "translation": "жильё, размещение",
+    "transcription": "/əˌkɒməˈdeɪʃn/",
+    "example": "The price includes flights and accommodation but not meals.",
+    "exampleTranslation": "В цену входят перелёт и проживание, но не питание.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-009",
+    "word": "bed and breakfast",
+    "partOfSpeech": "noun",
+    "translation": "мини-гостиница с завтраком",
+    "transcription": "/ˌbed ən ˈbrekfəst/",
+    "example": "We stayed in a small bed and breakfast near the lake.",
+    "exampleTranslation": "Мы остановились в маленькой гостинице с завтраком у озера.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-010",
+    "word": "youth hostel",
+    "partOfSpeech": "noun",
+    "translation": "молодёжный хостел",
+    "transcription": "/ˈjuːθ ˌhɒstl/",
+    "example": "The youth hostel has a shared kitchen and a garden.",
+    "exampleTranslation": "В молодёжном хостеле есть общая кухня и сад.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-011",
+    "word": "self-catering",
+    "partOfSpeech": "adjective",
+    "translation": "с самостоятельным приготовлением еды",
+    "transcription": "/ˌself ˈkeɪtərɪŋ/",
+    "example": "Families often prefer self-catering apartments to expensive hotels.",
+    "exampleTranslation": "Семьи часто предпочитают квартиры с кухней дорогим гостиницам.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-012",
+    "word": "all-inclusive",
+    "partOfSpeech": "adjective",
+    "translation": "«всё включено»",
+    "transcription": "/ˌɔːl ɪnˈkluːsɪv/",
+    "example": "On all-inclusive holidays, few guests ever leave the hotel.",
+    "exampleTranslation": "На отдыхе по системе «всё включено» гости редко выходят из отеля.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-013",
+    "word": "package holiday",
+    "partOfSpeech": "noun",
+    "translation": "турпакет, путёвка",
+    "transcription": "/ˈpækɪdʒ ˌhɒlədeɪ/",
+    "example": "A package holiday is usually cheaper than booking everything separately.",
+    "exampleTranslation": "Готовый тур обычно дешевле, чем бронирование всего по отдельности.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-014",
+    "word": "travel agency",
+    "partOfSpeech": "noun",
+    "translation": "турагентство",
+    "transcription": "/ˈtrævl ˌeɪdʒənsi/",
+    "example": "The travel agency on the corner closed two years ago.",
+    "exampleTranslation": "Турагентство на углу закрылось ещё два года назад.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-015",
+    "word": "book in advance",
+    "partOfSpeech": "phrase",
+    "translation": "бронировать заранее",
+    "transcription": "/bʊk ɪn ədˈvɑːns/",
+    "example": "You should book in advance if you travel in summer.",
+    "exampleTranslation": "Если вы едете летом, бронируйте всё заранее.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-016",
+    "word": "high season",
+    "partOfSpeech": "noun",
+    "translation": "высокий сезон",
+    "transcription": "/ˌhaɪ ˈsiːzn/",
+    "example": "In high season, a simple room can cost twice as much.",
+    "exampleTranslation": "В высокий сезон простой номер может стоить вдвое дороже.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-017",
+    "word": "off-season",
+    "partOfSpeech": "adjective",
+    "translation": "несезонный",
+    "transcription": "/ˌɒf ˈsiːzn/",
+    "example": "Off-season travel is cheaper, quieter and often more pleasant.",
+    "exampleTranslation": "Путешествовать не в сезон дешевле, спокойнее и часто приятнее.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-018",
+    "word": "sightseeing",
+    "partOfSpeech": "noun",
+    "translation": "осмотр достопримечательностей",
+    "transcription": "/ˈsaɪtsiːɪŋ/",
+    "example": "After a day of sightseeing, our feet were aching.",
+    "exampleTranslation": "После целого дня осмотра достопримечательностей у нас болели ноги.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-019",
+    "word": "guided tour",
+    "partOfSpeech": "noun",
+    "translation": "экскурсия с гидом",
+    "transcription": "/ˌɡaɪdɪd ˈtʊə/",
+    "example": "The guided tour of the palace lasts about ninety minutes.",
+    "exampleTranslation": "Экскурсия по дворцу с гидом длится около полутора часов.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-020",
+    "word": "guidebook",
+    "partOfSpeech": "noun",
+    "translation": "путеводитель",
+    "transcription": "/ˈɡaɪdbʊk/",
+    "example": "According to the guidebook, the monastery opens at nine.",
+    "exampleTranslation": "Судя по путеводителю, монастырь открывается в девять часов утра.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-021",
+    "word": "tourist trap",
+    "partOfSpeech": "noun",
+    "translation": "туристическая ловушка",
+    "transcription": "/ˈtʊərɪst træp/",
+    "example": "The restaurant by the harbour is an expensive tourist trap.",
+    "exampleTranslation": "Ресторан у гавани — дорогая ловушка для туристов.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-022",
+    "word": "off the beaten track",
+    "partOfSpeech": "phrase",
+    "translation": "вдали от туристических маршрутов",
+    "transcription": "/ˌɒf ðə ˌbiːtn ˈtræk/",
+    "example": "We prefer villages that are off the beaten track.",
+    "exampleTranslation": "Мы предпочитаем деревни вдали от туристических маршрутов.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-023",
+    "word": "souvenir",
+    "partOfSpeech": "noun",
+    "translation": "сувенир",
+    "transcription": "/ˌsuːvəˈnɪə/",
+    "example": "She bought a wooden spoon as a souvenir of Romania.",
+    "exampleTranslation": "На память о Румынии она купила сувенир — деревянную ложку.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-024",
+    "word": "backpacker",
+    "partOfSpeech": "noun",
+    "translation": "турист с рюкзаком",
+    "transcription": "/ˈbækpækə/",
+    "example": "A backpacker from Canada shared our table at breakfast.",
+    "exampleTranslation": "За завтраком к нам подсел турист с рюкзаком из Канады.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-025",
+    "word": "backpacking",
+    "partOfSpeech": "noun",
+    "translation": "путешествие с рюкзаком",
+    "transcription": "/ˈbækpækɪŋ/",
+    "example": "They went backpacking around Vietnam after finishing university.",
+    "exampleTranslation": "После университета они отправились с рюкзаками по Вьетнаму.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-026",
+    "word": "itinerary",
+    "partOfSpeech": "noun",
+    "translation": "маршрут, план поездки",
+    "transcription": "/aɪˈtɪnərəri/",
+    "example": "Our itinerary leaves one free day in each city.",
+    "exampleTranslation": "В нашем маршруте на каждый город остаётся один свободный день.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-027",
+    "word": "journey",
+    "partOfSpeech": "noun",
+    "translation": "поездка, путешествие",
+    "transcription": "/ˈdʒɜːni/",
+    "example": "The journey through the mountains takes about seven hours.",
+    "exampleTranslation": "Поездка через горы занимает около семи часов.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-028",
+    "word": "voyage",
+    "partOfSpeech": "noun",
+    "translation": "морское путешествие",
+    "transcription": "/ˈvɔɪɪdʒ/",
+    "example": "The voyage from Southampton to New York lasted a week.",
+    "exampleTranslation": "Плавание из Саутгемптона в Нью-Йорк длилось неделю.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-029",
+    "word": "excursion",
+    "partOfSpeech": "noun",
+    "translation": "экскурсия, короткая поездка",
+    "transcription": "/ɪkˈskɜːʃn/",
+    "example": "The hotel organises an excursion to the caves on Tuesdays.",
+    "exampleTranslation": "По вторникам гостиница организует экскурсию в пещеры.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-030",
+    "word": "cruise",
+    "partOfSpeech": "noun",
+    "translation": "круиз",
+    "transcription": "/kruːz/",
+    "example": "They celebrated their anniversary with a cruise around Norway.",
+    "exampleTranslation": "Свою годовщину они отметили круизом вдоль берегов Норвегии.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-031",
+    "word": "city break",
+    "partOfSpeech": "noun",
+    "translation": "короткая поездка в город",
+    "transcription": "/ˈsɪti breɪk/",
+    "example": "Lisbon is a perfect choice for a weekend city break.",
+    "exampleTranslation": "Лиссабон идеально подходит для поездки на выходные.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-032",
+    "word": "solo traveller",
+    "partOfSpeech": "noun",
+    "translation": "человек, путешествующий в одиночку",
+    "transcription": "/ˌsəʊləʊ ˈtrævələ/",
+    "example": "A solo traveller often meets more local people than a couple.",
+    "exampleTranslation": "Путешественник-одиночка часто знакомится с местными чаще, чем пара.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-033",
+    "word": "wanderlust",
+    "partOfSpeech": "noun",
+    "translation": "тяга к путешествиям",
+    "transcription": "/ˈwɒndəlʌst/",
+    "example": "Her wanderlust has taken her to seventy different countries.",
+    "exampleTranslation": "Тяга к путешествиям привела её уже в семьдесят стран.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-034",
+    "word": "adventurous",
+    "partOfSpeech": "adjective",
+    "translation": "любящий приключения, смелый",
+    "transcription": "/ədˈventʃərəs/",
+    "example": "More adventurous visitors can explore the island by kayak.",
+    "exampleTranslation": "Самые смелые туристы могут исследовать остров на каяке.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-035",
+    "word": "explore",
+    "partOfSpeech": "verb",
+    "translation": "исследовать, осматривать",
+    "transcription": "/ɪkˈsplɔː/",
+    "example": "The best way to explore the old town is on foot.",
+    "exampleTranslation": "Лучше всего осматривать старый город пешком.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-036",
+    "word": "abroad",
+    "partOfSpeech": "adverb",
+    "translation": "за границей, за границу",
+    "transcription": "/əˈbrɔːd/",
+    "example": "Living abroad taught me to be patient with myself.",
+    "exampleTranslation": "Жизнь за границей научила меня терпеливо относиться к себе.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-037",
+    "word": "set off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "отправиться в путь",
+    "transcription": "/set ɒf/",
+    "example": "We set off before sunrise to avoid the heat.",
+    "exampleTranslation": "Чтобы не попасть в жару, мы отправились в путь до рассвета.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-038",
+    "word": "check in",
+    "partOfSpeech": "phrasal verb",
+    "translation": "зарегистрироваться, заселиться",
+    "transcription": "/tʃek ɪn/",
+    "example": "Guests can check in at any time after two o'clock.",
+    "exampleTranslation": "Гости могут заселиться в любое время после двух часов.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-039",
+    "word": "check out of",
+    "partOfSpeech": "phrasal verb",
+    "translation": "выехать из (гостиницы)",
+    "transcription": "/tʃek aʊt əv/",
+    "example": "We had to check out of the hotel before breakfast.",
+    "exampleTranslation": "Нам пришлось выехать из гостиницы ещё до завтрака.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-040",
+    "word": "get away",
+    "partOfSpeech": "phrasal verb",
+    "translation": "уехать отдохнуть, вырваться",
+    "transcription": "/ɡet əˈweɪ/",
+    "example": "I need to get away from the city for a few days.",
+    "exampleTranslation": "Мне нужно на несколько дней уехать из города.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-041",
+    "word": "see off",
+    "partOfSpeech": "phrasal verb",
+    "translation": "провожать",
+    "transcription": "/siː ɒf/",
+    "example": "The whole family came to the airport to see off my cousin.",
+    "exampleTranslation": "Вся семья приехала в аэропорт проводить моего двоюродного брата.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-042",
+    "word": "passport control",
+    "partOfSpeech": "noun",
+    "translation": "паспортный контроль",
+    "transcription": "/ˈpɑːspɔːt kənˌtrəʊl/",
+    "example": "It took us an hour to get through passport control.",
+    "exampleTranslation": "Паспортный контроль мы проходили целый час.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-043",
+    "word": "visa requirements",
+    "partOfSpeech": "noun",
+    "translation": "визовые требования",
+    "transcription": "/ˈviːzə rɪˌkwaɪəmənts/",
+    "example": "Check the visa requirements before you pay for your flight.",
+    "exampleTranslation": "Прежде чем оплачивать билет, проверьте визовые требования.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-044",
+    "word": "customs",
+    "partOfSpeech": "noun",
+    "translation": "таможня",
+    "transcription": "/ˈkʌstəmz/",
+    "example": "His suitcase was opened and searched at customs.",
+    "exampleTranslation": "На таможне его чемодан открыли и полностью досмотрели.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-045",
+    "word": "boarding pass",
+    "partOfSpeech": "noun",
+    "translation": "посадочный талон",
+    "transcription": "/ˈbɔːdɪŋ pɑːs/",
+    "example": "You can show the boarding pass on your phone.",
+    "exampleTranslation": "Посадочный талон можно показать прямо на экране телефона.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-046",
+    "word": "hand luggage",
+    "partOfSpeech": "noun",
+    "translation": "ручная кладь",
+    "transcription": "/ˈhænd ˌlʌɡɪdʒ/",
+    "example": "Liquids in hand luggage must be in small bottles.",
+    "exampleTranslation": "Жидкости в ручной клади должны быть в маленьких бутылочках.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-047",
+    "word": "baggage reclaim",
+    "partOfSpeech": "noun",
+    "translation": "выдача багажа",
+    "transcription": "/ˈbæɡɪdʒ rɪˌkleɪm/",
+    "example": "We waited at baggage reclaim until every suitcase had gone.",
+    "exampleTranslation": "Мы ждали у ленты выдачи багажа, пока не разобрали все чемоданы.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-048",
+    "word": "jet lag",
+    "partOfSpeech": "noun",
+    "translation": "нарушение суточного ритма после перелёта",
+    "transcription": "/ˈdʒet læɡ/",
+    "example": "It took him four days to get over the jet lag.",
+    "exampleTranslation": "Чтобы прийти в себя после смены часовых поясов, ему понадобилось четыре дня.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-049",
+    "word": "stopover",
+    "partOfSpeech": "noun",
+    "translation": "остановка в пути, пересадка",
+    "transcription": "/ˈstɒpəʊvə/",
+    "example": "We had a six-hour stopover in Istanbul on the way home.",
+    "exampleTranslation": "По пути домой у нас была шестичасовая пересадка в Стамбуле.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-050",
+    "word": "travel insurance",
+    "partOfSpeech": "noun",
+    "translation": "туристическая страховка",
+    "transcription": "/ˈtrævl ɪnˌʃʊərəns/",
+    "example": "Travel insurance paid for his operation in Spain.",
+    "exampleTranslation": "Туристическая страховка полностью покрыла его операцию в Испании.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-051",
+    "word": "foreign currency",
+    "partOfSpeech": "noun",
+    "translation": "иностранная валюта",
+    "transcription": "/ˌfɒrən ˈkʌrənsi/",
+    "example": "You can get foreign currency from machines at the airport.",
+    "exampleTranslation": "Иностранную валюту можно получить в банкоматах аэропорта.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-052",
+    "word": "exchange rate",
+    "partOfSpeech": "noun",
+    "translation": "обменный курс",
+    "transcription": "/ɪksˈtʃeɪndʒ reɪt/",
+    "example": "A good exchange rate makes the country cheap for visitors.",
+    "exampleTranslation": "Благодаря выгодному обменному курсу страна обходится туристам недорого.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-053",
+    "word": "breathtaking",
+    "partOfSpeech": "adjective",
+    "translation": "захватывающий дух",
+    "transcription": "/ˈbreθteɪkɪŋ/",
+    "example": "The view from the top of the cliff is breathtaking.",
+    "exampleTranslation": "От вида с вершины утёса захватывает дух.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-054",
+    "word": "spectacular",
+    "partOfSpeech": "adjective",
+    "translation": "впечатляющий, эффектный",
+    "transcription": "/spekˈtækjələ/",
+    "example": "The train passes through some spectacular mountain scenery.",
+    "exampleTranslation": "Поезд идёт мимо впечатляющих горных пейзажей.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-055",
+    "word": "scenery",
+    "partOfSpeech": "noun",
+    "translation": "пейзаж",
+    "transcription": "/ˈsiːnəri/",
+    "example": "People come here for the scenery rather than the food.",
+    "exampleTranslation": "Сюда приезжают скорее ради пейзажей, чем ради еды.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-056",
+    "word": "unspoilt",
+    "partOfSpeech": "adjective",
+    "translation": "нетронутый, первозданный",
+    "transcription": "/ˌʌnˈspɔɪlt/",
+    "example": "The north coast is still wild and completely unspoilt.",
+    "exampleTranslation": "Северное побережье до сих пор дикое и совершенно нетронутое.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-057",
+    "word": "remote",
+    "partOfSpeech": "adjective",
+    "translation": "отдалённый",
+    "transcription": "/rɪˈməʊt/",
+    "example": "The monastery is so remote that supplies arrive by boat.",
+    "exampleTranslation": "Монастырь такой отдалённый, что припасы туда доставляют на лодке.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-058",
+    "word": "exotic",
+    "partOfSpeech": "adjective",
+    "translation": "экзотический",
+    "transcription": "/ɪɡˈzɒtɪk/",
+    "example": "You do not have to visit exotic places to have an adventure.",
+    "exampleTranslation": "Чтобы пережить приключение, необязательно ехать в экзотические места.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-059",
+    "word": "sandy beach",
+    "partOfSpeech": "noun",
+    "translation": "песчаный пляж",
+    "transcription": "/ˌsændi ˈbiːtʃ/",
+    "example": "The hotel is five minutes from a long sandy beach.",
+    "exampleTranslation": "Гостиница в пяти минутах от длинного песчаного пляжа.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-060",
+    "word": "crowded",
+    "partOfSpeech": "adjective",
+    "translation": "многолюдный",
+    "transcription": "/ˈkraʊdɪd/",
+    "example": "The museum is less crowded on weekday mornings.",
+    "exampleTranslation": "По утрам в будни в музее не так многолюдно.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-061",
+    "word": "local cuisine",
+    "partOfSpeech": "noun",
+    "translation": "местная кухня",
+    "transcription": "/ˌləʊkl kwɪˈziːn/",
+    "example": "Taking a cookery class is a fun way to discover local cuisine.",
+    "exampleTranslation": "Кулинарный мастер-класс — весёлый способ познакомиться с местной кухней.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-062",
+    "word": "hospitality",
+    "partOfSpeech": "noun",
+    "translation": "гостеприимство",
+    "transcription": "/ˌhɒspɪˈtæləti/",
+    "example": "Travellers always remember the hospitality of the mountain people.",
+    "exampleTranslation": "Путешественники всегда вспоминают гостеприимство горцев с большой теплотой.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-063",
+    "word": "hospitality industry",
+    "partOfSpeech": "noun",
+    "translation": "гостиничный и ресторанный бизнес",
+    "transcription": "/ˌhɒspɪˈtæləti ˌɪndəstri/",
+    "example": "The hospitality industry lost thousands of workers that year.",
+    "exampleTranslation": "В том году из гостиничного и ресторанного бизнеса ушли тысячи работников.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-064",
+    "word": "seasonal work",
+    "partOfSpeech": "noun",
+    "translation": "сезонная работа",
+    "transcription": "/ˈsiːzənl wɜːk/",
+    "example": "Ski resorts offer seasonal work to students every winter.",
+    "exampleTranslation": "Каждую зиму горнолыжные курорты предлагают студентам сезонную работу.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-065",
+    "word": "boost the economy",
+    "partOfSpeech": "phrase",
+    "translation": "стимулировать экономику",
+    "transcription": "/buːst ði ɪˈkɒnəmi/",
+    "example": "A new airport would boost the economy of the whole region.",
+    "exampleTranslation": "Новый аэропорт оживил бы экономику всего региона.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-066",
+    "word": "source of income",
+    "partOfSpeech": "noun",
+    "translation": "источник дохода",
+    "transcription": "/ˌsɔːs əv ˈɪnkʌm/",
+    "example": "For many islanders, tourism is the only source of income.",
+    "exampleTranslation": "Для многих островитян туризм — единственный источник дохода.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-067",
+    "word": "holidaymaker",
+    "partOfSpeech": "noun",
+    "translation": "отдыхающий, отпускник",
+    "transcription": "/ˈhɒlədeɪmeɪkə/",
+    "example": "The average holidaymaker stays on the coast for ten days.",
+    "exampleTranslation": "Обычный отпускник проводит на побережье десять дней.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-068",
+    "word": "overcrowded",
+    "partOfSpeech": "adjective",
+    "translation": "переполненный",
+    "transcription": "/ˌəʊvəˈkraʊdɪd/",
+    "example": "The ruins are badly overcrowded when cruise ships arrive.",
+    "exampleTranslation": "Когда приходят круизные лайнеры, на руинах не протолкнуться.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-069",
+    "word": "world heritage site",
+    "partOfSpeech": "noun",
+    "translation": "объект всемирного наследия",
+    "transcription": "/ˌwɜːld ˈherɪtɪdʒ saɪt/",
+    "example": "The old city was declared a world heritage site in 1994.",
+    "exampleTranslation": "Старый город объявили объектом всемирного наследия в 1994 году.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-070",
+    "word": "time zone",
+    "partOfSpeech": "noun",
+    "translation": "часовой пояс",
+    "transcription": "/ˈtaɪm zəʊn/",
+    "example": "We crossed one time zone every two days on the train.",
+    "exampleTranslation": "В поезде мы каждые два дня пересекали очередной часовой пояс.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-071",
+    "word": "campsite",
+    "partOfSpeech": "noun",
+    "translation": "кемпинг",
+    "transcription": "/ˈkæmpsaɪt/",
+    "example": "The campsite has hot showers and a small shop.",
+    "exampleTranslation": "В кемпинге есть горячий душ и небольшой магазин.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-072",
+    "word": "trek",
+    "partOfSpeech": "noun",
+    "translation": "пеший поход, трудный переход",
+    "transcription": "/trek/",
+    "example": "The trek to the glacier takes three days.",
+    "exampleTranslation": "Пеший поход до самого ледника занимает три дня.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-073",
+    "word": "expedition",
+    "partOfSpeech": "noun",
+    "translation": "экспедиция",
+    "transcription": "/ˌekspəˈdɪʃn/",
+    "example": "The expedition spent two months crossing the frozen desert.",
+    "exampleTranslation": "Экспедиция два месяца пересекала ледяную пустыню.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-074",
+    "word": "staycation",
+    "partOfSpeech": "noun",
+    "translation": "отпуск дома или в своей стране",
+    "transcription": "/ˌsteɪˈkeɪʃn/",
+    "example": "With flights so expensive, we chose a staycation in Devon.",
+    "exampleTranslation": "Из-за дорогих авиабилетов мы решили провести отпуск на родине, в Девоне.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-075",
+    "word": "language school",
+    "partOfSpeech": "noun",
+    "translation": "языковая школа",
+    "transcription": "/ˈlæŋɡwɪdʒ skuːl/",
+    "example": "He met his wife at a language school in Malta.",
+    "exampleTranslation": "Со своей женой он познакомился в языковой школе на Мальте.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-076",
+    "word": "get lost",
+    "partOfSpeech": "phrase",
+    "translation": "заблудиться",
+    "transcription": "/ɡet lɒst/",
+    "example": "It is easy to get lost in the narrow streets of Venice.",
+    "exampleTranslation": "В узких улочках Венеции легко заблудиться.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-077",
+    "word": "ask for directions",
+    "partOfSpeech": "phrase",
+    "translation": "спросить дорогу",
+    "transcription": "/ɑːsk fə dəˈrekʃnz/",
+    "example": "My father hates having to ask for directions.",
+    "exampleTranslation": "Мой отец терпеть не может спрашивать дорогу у прохожих.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-078",
+    "word": "experience different cultures",
+    "partOfSpeech": "phrase",
+    "translation": "знакомиться с разными культурами",
+    "transcription": "/ɪkˌspɪəriəns ˌdɪfrənt ˈkʌltʃəz/",
+    "example": "Student exchanges allow teenagers to experience different cultures.",
+    "exampleTranslation": "Студенческие обмены позволяют подросткам познакомиться с разными культурами.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-079",
+    "word": "lifetime experience",
+    "partOfSpeech": "noun",
+    "translation": "впечатление на всю жизнь",
+    "transcription": "/ˌlaɪftaɪm ɪkˈspɪəriəns/",
+    "example": "Seeing the northern lights was a lifetime experience for us.",
+    "exampleTranslation": "Северное сияние стало для нас впечатлением на всю жизнь.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-080",
+    "word": "memorable",
+    "partOfSpeech": "adjective",
+    "translation": "незабываемый",
+    "transcription": "/ˈmemərəbl/",
+    "example": "The most memorable part of the trip was a village wedding.",
+    "exampleTranslation": "Самым незабываемым в поездке стала деревенская свадьба.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-081",
+    "word": "nomadic",
+    "partOfSpeech": "adjective",
+    "translation": "кочевой",
+    "transcription": "/nəʊˈmædɪk/",
+    "example": "Visitors can stay with nomadic families in felt tents.",
+    "exampleTranslation": "Туристы могут пожить с кочевыми семьями в войлочных юртах.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-082",
+    "word": "working holiday",
+    "partOfSpeech": "noun",
+    "translation": "поездка с подработкой",
+    "transcription": "/ˌwɜːkɪŋ ˈhɒlədeɪ/",
+    "example": "She picked grapes during her working holiday in Australia.",
+    "exampleTranslation": "Во время поездки с подработкой в Австралию она собирала виноград.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-083",
+    "word": "short-haul flight",
+    "partOfSpeech": "noun",
+    "translation": "ближнемагистральный рейс",
+    "transcription": "/ˌʃɔːt hɔːl ˈflaɪt/",
+    "example": "Taking the train instead of a short-haul flight cuts pollution.",
+    "exampleTranslation": "Если вместо короткого перелёта сесть на поезд, загрязнение будет меньше.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-084",
+    "word": "long-haul flight",
+    "partOfSpeech": "noun",
+    "translation": "дальний рейс",
+    "transcription": "/ˌlɒŋ hɔːl ˈflaɪt/",
+    "example": "Drink plenty of water during a long-haul flight.",
+    "exampleTranslation": "Во время дальнего перелёта пейте побольше воды.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-085",
+    "word": "aisle seat",
+    "partOfSpeech": "noun",
+    "translation": "место у прохода",
+    "transcription": "/ˈaɪl siːt/",
+    "example": "I always ask for an aisle seat because I have long legs.",
+    "exampleTranslation": "Я всегда прошу место у прохода, потому что у меня длинные ноги.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-086",
+    "word": "nature lover",
+    "partOfSpeech": "noun",
+    "translation": "любитель природы",
+    "transcription": "/ˈneɪtʃə ˌlʌvə/",
+    "example": "The islands are paradise for any nature lover.",
+    "exampleTranslation": "Эти острова — настоящий рай для любителя природы.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-087",
+    "word": "coastal",
+    "partOfSpeech": "adjective",
+    "translation": "прибрежный",
+    "transcription": "/ˈkəʊstl/",
+    "example": "The coastal path offers wonderful views of the bay.",
+    "exampleTranslation": "С прибрежной тропы открываются чудесные виды на залив.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-088",
+    "word": "mountain range",
+    "partOfSpeech": "noun",
+    "translation": "горный хребет",
+    "transcription": "/ˈmaʊntən reɪndʒ/",
+    "example": "The mountain range forms a natural border between two countries.",
+    "exampleTranslation": "Горный хребет образует естественную границу между двумя странами.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-089",
+    "word": "waterfall",
+    "partOfSpeech": "noun",
+    "translation": "водопад",
+    "transcription": "/ˈwɔːtəfɔːl/",
+    "example": "You can walk behind the waterfall in dry weather.",
+    "exampleTranslation": "В сухую погоду можно пройти прямо за водопадом.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-090",
+    "word": "ruins",
+    "partOfSpeech": "noun",
+    "translation": "руины",
+    "transcription": "/ˈruːɪnz/",
+    "example": "The ruins of the temple are lit up at night.",
+    "exampleTranslation": "По ночам руины древнего храма подсвечивают.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-091",
+    "word": "pilgrimage",
+    "partOfSpeech": "noun",
+    "translation": "паломничество",
+    "transcription": "/ˈpɪlɡrɪmɪdʒ/",
+    "example": "Thousands walk hundreds of miles on this pilgrimage every year.",
+    "exampleTranslation": "Каждый год тысячи людей проходят в этом паломничестве сотни миль.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-092",
+    "word": "border",
+    "partOfSpeech": "noun",
+    "translation": "граница",
+    "transcription": "/ˈbɔːdə/",
+    "example": "We crossed the border on foot late at night.",
+    "exampleTranslation": "Мы пересекли границу пешком поздно ночью.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-093",
+    "word": "embassy",
+    "partOfSpeech": "noun",
+    "translation": "посольство",
+    "transcription": "/ˈembəsi/",
+    "example": "Contact your embassy if you lose your passport abroad.",
+    "exampleTranslation": "Если вы потеряли паспорт за границей, обратитесь в посольство.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-094",
+    "word": "fully booked",
+    "partOfSpeech": "phrase",
+    "translation": "полностью забронирован",
+    "transcription": "/ˌfʊli ˈbʊkt/",
+    "example": "Every hotel in the town was fully booked that weekend.",
+    "exampleTranslation": "В те выходные все гостиницы в городе были заняты.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-095",
+    "word": "room service",
+    "partOfSpeech": "noun",
+    "translation": "обслуживание в номерах",
+    "transcription": "/ˈruːm ˌsɜːvɪs/",
+    "example": "We ordered breakfast from room service on our last morning.",
+    "exampleTranslation": "В последнее утро мы заказали завтрак в номер.",
+    "level": "B1"
+  },
+  {
+    "id": "travel-096",
+    "word": "tour operator",
+    "partOfSpeech": "noun",
+    "translation": "туроператор",
+    "transcription": "/ˈtʊər ˌɒpəreɪtə/",
+    "example": "The tour operator cancelled the trip because of the volcano.",
+    "exampleTranslation": "Из-за вулкана туроператор отменил поездку.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-097",
+    "word": "stunning",
+    "partOfSpeech": "adjective",
+    "translation": "потрясающий",
+    "transcription": "/ˈstʌnɪŋ/",
+    "example": "Our room had a stunning view of the desert.",
+    "exampleTranslation": "Из нашего номера открывался потрясающий вид на пустыню.",
+    "level": "B2"
+  },
+  {
+    "id": "travel-098",
+    "word": "rural tourism",
+    "partOfSpeech": "noun",
+    "translation": "сельский туризм",
+    "transcription": "/ˌrʊərəl ˈtʊərɪzəm/",
+    "example": "Rural tourism gives farmers a second way to make money.",
+    "exampleTranslation": "Сельский туризм даёт фермерам ещё один способ заработать.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-099",
+    "word": "responsible travel",
+    "partOfSpeech": "noun",
+    "translation": "ответственный туризм",
+    "transcription": "/rɪˌspɒnsəbl ˈtrævl/",
+    "example": "Responsible travel means leaving a place as you found it.",
+    "exampleTranslation": "Ответственный туризм — это когда вы оставляете место таким, каким оно было.",
+    "level": "C1"
+  },
+  {
+    "id": "travel-100",
+    "word": "overtourism",
+    "partOfSpeech": "noun",
+    "translation": "избыток туристов",
+    "transcription": "/ˌəʊvəˈtʊərɪzəm/",
+    "example": "Venice now charges an entry fee to fight overtourism.",
+    "exampleTranslation": "Чтобы бороться с избытком туристов, Венеция ввела плату за въезд.",
+    "level": "C1"
+  }
+]

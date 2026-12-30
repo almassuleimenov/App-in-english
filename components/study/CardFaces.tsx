@@ -1,6 +1,6 @@
 import { Volume2 } from "lucide-react";
 import type { CSSProperties } from "react";
-import { splitExample } from "@/lib/highlight";
+import { Example } from "@/components/Example";
 import { speak, useCanSpeak } from "@/lib/speech";
 import type { Word } from "@/lib/types";
 
@@ -42,7 +42,6 @@ export function FrontFace({ word, hidden }: { word: Word; hidden: boolean }) {
 }
 
 export function BackFace({ word, hidden }: { word: Word; hidden: boolean }) {
-  const parts = splitExample(word.example, word.word);
   return (
     <div className={`${FACE} rotate-y-180 overflow-y-auto overscroll-contain`} inert={hidden} data-testid="back">
       <div className="@container">
@@ -55,15 +54,7 @@ export function BackFace({ word, hidden }: { word: Word; hidden: boolean }) {
       </div>
       <p className="mt-2 text-xl short:mt-1 short:text-lg">{word.transcription}</p>
       <p lang="en" className="mt-auto pt-5 text-[1.375rem] leading-[1.28] font-semibold short:pt-3 short:text-xl short:leading-[1.25] tall:text-[1.75rem] tall:leading-[1.2]">
-        {parts ? (
-          <>
-            {parts.before}
-            <mark className="rounded-[3px] bg-(--mark-bg) box-decoration-clone shadow-[0.08em_0_0_var(--mark-bg),-0.08em_0_0_var(--mark-bg)] text-(--mark-ink)">{parts.match}</mark>
-            {parts.after}
-          </>
-        ) : (
-          word.example
-        )}
+        <Example word={word} />
       </p>
       <p className="mt-2.5 text-lg leading-[1.35] short:mt-1.5 short:text-base short:leading-[1.3] tall:text-xl">{word.exampleTranslation}</p>
     </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { StudyScreen } from "@/components/study/StudyScreen";
+import { TopicScreen } from "@/components/topic/TopicScreen";
 import { TOPICS, findTopic } from "@/lib/topics";
 import { loadWords } from "@/lib/words";
 
@@ -18,5 +18,5 @@ export async function generateMetadata({ params }: PageProps<"/topic/[slug]">): 
 export default async function TopicPage({ params }: PageProps<"/topic/[slug]">) {
   const topic = findTopic((await params).slug);
   if (!topic) notFound();
-  return <StudyScreen topic={topic} words={await loadWords(topic.slug)} />;
+  return <TopicScreen topic={topic} words={await loadWords(topic.slug)} />;
 }

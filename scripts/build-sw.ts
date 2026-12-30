@@ -4,7 +4,8 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, sep } from "node:path";
 
 const OUT = join(import.meta.dirname, "..", "out");
-const SKIP = /^(?:sw\.js|404\.html|_not-found.*)$|\.map$/;
+/** Файлы __next* нужны только для предзагрузки ссылок, а она выключена. */
+const SKIP = /^(?:sw\.js|404\.html|_not-found.*|(?:.*\/)?__next.*)$|\.map$/;
 
 /** Страницы кэшируются по чистому адресу: /topic/food вместо /topic/food.html. */
 function toUrl(file: string): string {

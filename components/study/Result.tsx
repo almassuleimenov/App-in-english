@@ -11,6 +11,7 @@ const LISTED = 4;
 
 interface ResultProps {
   title: string;
+  part: number;
   words: ReadonlyMap<string, Word>;
   backHref: string;
   firstAnswers: Readonly<Record<string, FirstAnswer>>;
@@ -33,7 +34,7 @@ function Pile({ count, label, className, children }: { count: number; label: str
   );
 }
 
-export function Result({ title, words, backHref, firstAnswers, onRepeat, onRestart }: ResultProps) {
+export function Result({ title, part, words, backHref, firstAnswers, onRepeat, onRestart }: ResultProps) {
   const [confirming, setConfirming] = useState(false);
   const hard = Object.keys(firstAnswers).filter((id) => firstAnswers[id] === "unknown");
   const easy = Object.keys(firstAnswers).length - hard.length;
@@ -42,7 +43,7 @@ export function Result({ title, words, backHref, firstAnswers, onRepeat, onResta
     <>
       <div className="mt-3">
         <h1 className="font-display text-[2rem] leading-[1.05] font-semibold tracking-[-0.02em] text-balance">{title}</h1>
-        <p className="mt-2 text-lg">Ответы с&nbsp;первого раза</p>
+        <p className="mt-2 text-lg">Часть {part}. Ответы с&nbsp;первого раза</p>
       </div>
       <div className="grid min-h-0 flex-1 grid-cols-2 items-center gap-5 px-1 pb-7">
         <Pile count={easy} label="Знаю" className="text-known dark:text-card-ink" />
@@ -71,10 +72,10 @@ export function Result({ title, words, backHref, firstAnswers, onRepeat, onResta
           onBlur={() => setConfirming(false)}
           className={`${ACTION} bg-card text-card-ink shadow-card`}
         >
-          {confirming ? "Обнулить прогресс темы?" : "Начать тему заново"}
+          {confirming ? "Обнулить прогресс части?" : "Начать часть заново"}
         </button>
         <Link href={backHref} prefetch={false} className={`${ACTION} grid place-items-center`}>
-          К темам
+          К частям
         </Link>
       </div>
     </>

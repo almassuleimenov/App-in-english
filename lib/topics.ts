@@ -1,4 +1,12 @@
 export const WORDS_PER_TOPIC = 100;
+export const WORDS_PER_PART = 20;
+
+/** Номера частей темы: 1–5. */
+export const PARTS = Array.from({ length: WORDS_PER_TOPIC / WORDS_PER_PART }, (_, i) => i + 1);
+
+export function partOf<T>(words: readonly T[], part: number): T[] {
+  return words.slice((part - 1) * WORDS_PER_PART, part * WORDS_PER_PART);
+}
 
 export const TOPICS = [
   { slug: "education", title: "Образование", titleEn: "Education" },

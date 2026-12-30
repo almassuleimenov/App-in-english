@@ -10,7 +10,7 @@ const angle = (page: Page) => card(page).getByTestId("back").evaluate((el) => ne
 
 async function open(page: Page, progress: Record<string, string> = {}) {
   await page.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [KEY, JSON.stringify(progress)]);
-  await page.goto("/topic/education");
+  await page.goto("/topic/education/1");
   await expect(card(page)).toBeVisible();
 }
 
@@ -44,7 +44,7 @@ test("свайп вправо: «Знаю», сразу следующая ка�
   await drag(page, 190);
   await expect(wordOf(page)).toHaveText(words[1].word);
   await expect.poll(() => saved(page)).toEqual({ "education-001": "known" });
-  await expect(page.getByText("1 / 100")).toBeVisible();
+  await expect(page.getByText("1 / 20")).toBeVisible();
 });
 
 test("свайп влево с лица: карточка остаётся и переворачивается, «Дальше» не меняет статус", async ({ page }) => {
@@ -115,11 +115,13 @@ test("прогресс сохраняется: выученное больше �
   await expect(wordOf(page)).toHaveText(words[1].word);
   await page.reload();
   await expect(wordOf(page)).toHaveText(words[1].word);
+  await page.getByRole("link", { name: "Назад к частям" }).click();
+  await expect(page.getByRole("link", { name: /Часть 1/ })).toContainText("1 / 20");
   await page.getByRole("link", { name: "Назад к темам" }).click();
   await expect(page.getByRole("link", { name: /Образование/ })).toContainText("1 / 100");
 });
 
-test("итог: счёт с первого раза, повтор сложных, новая тема", async ({ page }) => {
+test("итог: счёт с первого раза, повтор сложных, часть заново", async ({ page }) => {
   await open(page, knownExcept(["education-001", "education-002"]));
   await button(page, "Не знаю").click();
   await button(page, "Дальше").click();
@@ -128,24 +130,24 @@ test("итог: счёт с первого раза, повтор сложных
   await expect(wordOf(page)).toHaveText(words[0].word);
   await button(page, "Знаю").click();
   await expect(page.getByRole("heading", { name: "Образование" })).toBeVisible();
-  await expect(page.getByText("Ответы с первого раза")).toBeVisible();
+  await expect(page.getByText("Часть 1. Ответы с первого раза")).toBeVisible();
   await expect(page.getByRole("list", { name: "Трудные слова" }).getByRole("listitem")).toHaveText([words[0].word]);
   await expect(page.getByText("1Знаю", { exact: true })).toBeVisible();
   await expect(page.getByText("1Не знаю", { exact: true })).toBeVisible();
   await button(page, "Повторить сложные").click();
   await expect(wordOf(page)).toHaveText(words[0].word);
   await button(page, "Знаю").click();
-  await button(page, "Начать тему заново").click();
-  await button(page, "Обнулить прогресс темы?").click();
-  await expect(page.getByText("0 / 100")).toBeVisible();
-  await expect.poll(() => saved(page)).toEqual({});
+  await button(page, "Начать часть заново").click();
+  await button(page, "Обнулить прогресс части?").click();
+  await expect(page.getByText("0 / 20")).toBeVisible();
+  await expect.poll(async () => Object.keys(await saved(page))).toEqual(words.slice(20).map(({ id }) => id));
 });
 
-test("если выучены все 100 слов, предлагается повторить тему", async ({ page }) => {
+test("если выучены все 20 слов, предлагается повторить часть", async ({ page }) => {
   await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [KEY, JSON.stringify(knownExcept([]))]);
-  await page.goto("/topic/education");
-  await expect(page.getByRole("heading", { name: "Все 100 слов выучены" })).toBeVisible();
-  await button(page, "Повторить тему").click();
+  await page.goto("/topic/education/1");
+  await expect(page.getByRole("heading", { name: "Все 20 слов выучены" })).toBeVisible();
+  await button(page, "Повторить часть").click();
   await expect(wordOf(page)).toHaveText(words[0].word);
 });
 
@@ -193,7 +195,7 @@ test.describe("офлайн", () => {
     await page.reload();
     await page.getByRole("link", { name: /Графики и процессы/ }).click();
     await expect(page).toHaveURL(/topic\/charts/);
-    await page.goto("/topic/education");
+    await page.goto("/topic/education/5");
     await expect(card(page)).toBeVisible();
   });
 });
@@ -237,4 +239,40 @@ test("названия тем помещаются в плитки на 360 px",
   );
   expect(new Set(tiles.map(({ width }) => width)).size).toBe(1);
   expect(tiles.filter(({ wide }) => wide)).toEqual([]);
+});
+
+test("тема разделена на пять частей по 20 слов", async ({ page }) => {
+  await page.goto("/topic/education");
+  await expect(page.getByRole("list", { name: "Части темы" }).getByRole("link")).toHaveCount(5);
+  await expect(page.getByText("Здесь появятся слова")).toBeVisible();
+  await page.getByRole("link", { name: /Часть 2/ }).click();
+  await expect(wordOf(page)).toHaveText(words[20].word);
+  await button(page, "Знаю").click();
+  await expect(wordOf(page)).toHaveText(words[21].word);
+  await page.goBack();
+  await expect(page.getByRole("link", { name: /Часть 1/ })).toContainText("0 / 20");
+  await expect(page.getByRole("link", { name: /Часть 2/ })).toContainText("1 / 20");
+});
+
+test("изученные: только выученные слова, нажатие раскрывает перевод и пример", async ({ page }) => {
+  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [KEY, JSON.stringify({ [words[0].id]: "known", [words[1].id]: "learning", [words[45].id]: "known" })]);
+  await page.goto("/topic/education");
+  const rows = page.getByRole("region", { name: "Изученные" }).getByRole("listitem");
+  await expect(rows.locator("summary")).toHaveText([words[0].word, words[45].word]);
+  const row = rows.last();
+  await expect(row.getByText(words[45].translation, { exact: true })).toBeHidden();
+  await row.locator("summary").click();
+  await expect(row.getByText(words[45].translation, { exact: true })).toBeVisible();
+  await expect(row.locator("p")).toHaveText([words[45].translation, words[45].transcription, words[45].example, words[45].exampleTranslation]);
+  await row.locator("summary").click();
+  await expect(row.getByText(words[45].translation, { exact: true })).toBeHidden();
+});
+
+test("экран темы помещается по ширине 360 px со всеми раскрытыми словами", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [KEY, JSON.stringify(knownExcept([]))]);
+  await page.goto("/topic/education");
+  await expect(page.locator("summary")).toHaveCount(100);
+  await page.locator("details").evaluateAll((items) => items.forEach((item) => item.setAttribute("open", "")));
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
 });

@@ -10,10 +10,11 @@ import { Result } from "./Result";
 import { ReturnTabs } from "./ReturnTabs";
 import { ACTION, StudyLayout } from "./StudyLayout";
 import { SwipeCard } from "./SwipeCard";
-import { TopBar } from "./TopBar";
+import { TopBar, UndoButton } from "./TopBar";
 
 interface SessionProps {
   title: string;
+  part: number;
   backHref: string;
   words: ReadonlyMap<string, Word>;
   ids: readonly string[];
@@ -30,7 +31,7 @@ function firstHint({ flipped, answered, answers }: { flipped: boolean; answered:
   return answers === 0 ? "Перевод: нажмите на карточку" : "Смахните: вправо знаю, влево нет";
 }
 
-export function Session({ title, backHref, words, ids, total, onRepeat, onRestart }: SessionProps) {
+export function Session({ title, part, backHref, words, ids, total, onRepeat, onRestart }: SessionProps) {
   const [session, dispatch] = useReducer(sessionReducer, null, () => createSession(ids, readProgress(), total));
   const [firstVisit] = useState(() => Object.keys(readProgress()).length === 0);
   const { queue, flipped, pendingGap, statuses, firstAnswers, turn, enterFrom, exitTo, history } = session;
@@ -63,13 +64,17 @@ export function Session({ title, backHref, words, ids, total, onRepeat, onRestar
     return () => window.removeEventListener("keydown", onKey);
   });
 
-  const top = <TopBar backHref={backHref} done={total - queue.length} total={total} onUndo={undo} />;
+  const top = (
+    <TopBar backHref={backHref} backLabel="Назад к частям" done={total - queue.length} total={total}>
+      <UndoButton onUndo={undo} />
+    </TopBar>
+  );
 
   if (!word) {
     return (
       <StudyLayout>
         {top}
-        <Result title={title} words={words} backHref={backHref} firstAnswers={firstAnswers} onRepeat={onRepeat} onRestart={onRestart} />
+        <Result title={title} part={part} words={words} backHref={backHref} firstAnswers={firstAnswers} onRepeat={onRepeat} onRestart={onRestart} />
       </StudyLayout>
     );
   }
